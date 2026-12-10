@@ -1,0 +1,118 @@
+Symbian installer manifest
+==========================
+format        : SISX (Symbian OS 9.x SIS (SIS v3))
+source size   : 963964 bytes
+package name  : Snakes
+vendor        : Nokia
+uid           : 0x2000730f
+version       : 1.0.0
+languages     : [1, 2, 3, 4, 5, 10, 13, 29, 30, 31, 51, 59, 76, 83, 32, 33, 6, 7, 8, 9, 16, 18, 27, 39, 70, 14, 15, 17, 25, 26, 28, 37, 42, 45, 49, 54, 57, 67, 68, 78, 79, 93, 39, 58, 96, 50, 94]
+
+size     op/type    hash      path
+----------------------------------------------------------------------------------------------------
+237629   install    5cb835d9  sys/bin/6r45_1b.exe
+3579     install    0923f938  resource/apps/6r45_1b.mif
+5154     install    17135f3e  resource/apps/6r45_1b.mbm
+9124     install    6de4fbd8  resource/apps/6r45_1b.r01
+9666     install    87ed05c4  resource/apps/6r45_1b.r02
+9626     install    24911bb7  resource/apps/6r45_1b.r03
+9722     install    24e56ee8  resource/apps/6r45_1b.r04
+9611     install    4aadffed  resource/apps/6r45_1b.r05
+8709     install    df1d3f14  resource/apps/6r45_1b.r06
+9208     install    937a6671  resource/apps/6r45_1b.r07
+9020     install    ef5e718d  resource/apps/6r45_1b.r08
+9108     install    1116ed3b  resource/apps/6r45_1b.r09
+8815     install    4df024ac  resource/apps/6r45_1b.r10
+9267     install    d37c4f5d  resource/apps/6r45_1b.r13
+9330     install    18be4578  resource/apps/6r45_1b.r14
+8656     install    79b11a8c  resource/apps/6r45_1b.r15
+9136     install    4cac8c3f  resource/apps/6r45_1b.r16
+9188     install    ac5db4d9  resource/apps/6r45_1b.r17
+9278     install    a87fb5ec  resource/apps/6r45_1b.r18
+8910     install    5d591c47  resource/apps/6r45_1b.r25
+9468     install    f1e0ef5f  resource/apps/6r45_1b.r26
+9592     install    fa5bd2c8  resource/apps/6r45_1b.r27
+9272     install    cd9c39fb  resource/apps/6r45_1b.r28
+7168     install    b9425292  resource/apps/6r45_1b.r29
+7154     install    ebcf0c81  resource/apps/6r45_1b.r30
+7307     install    46056fe3  resource/apps/6r45_1b.r31
+8226     install    6ffcdc9e  resource/apps/6r45_1b.r32
+8837     install    e1e03323  resource/apps/6r45_1b.r33
+8768     install    71f4e77d  resource/apps/6r45_1b.r37
+9588     install    cc1c6d1e  resource/apps/6r45_1b.r39
+9404     install    1ffd3efd  resource/apps/6r45_1b.r42
+9391     install    c34c2373  resource/apps/6r45_1b.r45
+8696     install    2a01e805  resource/apps/6r45_1b.r49
+9124     install    6555397a  resource/apps/6r45_1b.r50
+9719     install    5e905ac7  resource/apps/6r45_1b.r51
+9666     install    ea316c0d  resource/apps/6r45_1b.r54
+8680     install    005dfcd7  resource/apps/6r45_1b.r57
+9484     install    e3c51b3b  resource/apps/6r45_1b.r59
+9703     install    6584b9a7  resource/apps/6r45_1b.r67
+9613     install    ef22a091  resource/apps/6r45_1b.r68
+9468     install    01db8b31  resource/apps/6r45_1b.r70
+9307     install    f8a9e0ed  resource/apps/6r45_1b.r76
+9559     install    68d1cd4c  resource/apps/6r45_1b.r78
+9148     install    42bdb7b1  resource/apps/6r45_1b.r79
+9423     install    b793a3b2  resource/apps/6r45_1b.r83
+9373     install    c9516218  resource/apps/6r45_1b.r93
+9124     install    e9605050  resource/apps/6r45_1b.r94
+9124     install    47f8db65  resource/apps/6r45_1b.r157
+9124     install    19f76f25  resource/apps/6r45_1b.r158
+9124     install    8aec1f31  resource/apps/6r45_1b.r160
+9124     install    f9a1ef60  resource/apps/6r45_1b.r161
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r01
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r02
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r03
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r04
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r05
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r06
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r07
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r08
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r09
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r10
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r13
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r14
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r15
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r16
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r17
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r18
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r25
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r26
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r27
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r28
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r29
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r30
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r31
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r32
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r33
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r37
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r39
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r42
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r45
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r49
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r50
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r51
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r54
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r57
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r59
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r67
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r68
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r70
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r76
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r78
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r79
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r83
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r93
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r94
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r157
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r158
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r160
+93       install    36667b08  private/10003a3f/import/apps/6r45_1b_reg.r161
+13256    install    45d0c44e  resource/apps/6r45-zz01.pakc
+57632    install    efce3bad  resource/apps/6r45-zz02.pakc
+106056   install    4f5a5aad  resource/apps/6r45-zz03.pakc
+72800    install    1d043765  resource/apps/6r45-zz04.pakc
+196864   install    d51f33f3  resource/apps/6r45-zz05.pakc
+
+files: 104 extracted, 0 skipped, 1134566 bytes

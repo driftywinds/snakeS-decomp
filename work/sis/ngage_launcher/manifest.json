@@ -1,0 +1,750 @@
+{
+  "format": "SIS (legacy)",
+  "format_detail": "Symbian SIS v2 (pre-9.1, e.g. S60 2nd/3rd and N-Gage installers)",
+  "file_size": 41495,
+  "header": {
+    "offset": 0,
+    "size": 100,
+    "uid1": 270521335,
+    "uid2": 268450322,
+    "uid3": 268436505,
+    "uid_checksum": 3084547962,
+    "uid_checksum_ok": true,
+    "checksum": 58064,
+    "num_languages": 5,
+    "num_package_lines": 39,
+    "num_dependencies": 1,
+    "language_chosen": 0,
+    "package_lines_done": 0,
+    "install_drive": 33,
+    "install_drive_char": "!",
+    "num_capabilities": 0,
+    "installer_version": 200,
+    "flags": 1,
+    "sis_type": 0,
+    "component_version": [
+      1,
+      0,
+      0
+    ],
+    "language_block": 100,
+    "package_lines_block": 110,
+    "dependencies_block": 2126,
+    "certificates_block": 2178,
+    "names_block": 3103,
+    "signature_block": 41367,
+    "capabilities_block": 3103,
+    "space_used": 0,
+    "maximum_space_needed": 67613
+  },
+  "languages": [
+    1,
+    2,
+    5,
+    3,
+    4
+  ],
+  "package_names": [
+    "Snakes",
+    "Snakes",
+    "Snakes",
+    "Snakes",
+    "Snakes"
+  ],
+  "dependencies": [
+    {
+      "uid": 270495624,
+      "version": [
+        0,
+        0,
+        0
+      ],
+      "names": [
+        "Series60ProductID",
+        "Series60ProductID",
+        "Series60ProductID",
+        "Series60ProductID",
+        "Series60ProductID"
+      ]
+    }
+  ],
+  "certificate_block": {
+    "offset": 2178,
+    "timestamp": {
+      "year": 2005,
+      "month": 0,
+      "day": 18,
+      "hour": 12,
+      "minute": 38,
+      "second": 20
+    },
+    "num_certificates": 1
+  },
+  "certificates": [
+    {
+      "index": 0,
+      "offset": 2194,
+      "length": 909,
+      "sha1": "89a58ee60797afdc3574c775d41565ef50e371ce",
+      "file": "cert0.der"
+    }
+  ],
+  "signature": {
+    "offset": 41367,
+    "length": 128,
+    "sha1": "ed3eb4f2f1c5c5ac81b5f4c5c2ce7e4d9b4c2e3a",
+    "file": "signature.bin"
+  },
+  "package_lines_end": 2126,
+  "files": [
+    {
+      "index": 0,
+      "package_line_type": "File",
+      "file_type": 3,
+      "file_type_name": "Run",
+      "device_path": "!:\\system\\apps\\6R45\\6R45.APP",
+      "path": "system/apps/6R45/6R45.APP",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "compressed_length": 15194,
+      "uncompressed_length": 36168,
+      "offset": 6455,
+      "compression": "zlib",
+      "size": 36168,
+      "sha1": "71be944527ab59d957ef5e336867f1644fd93404",
+      "md5": "b997f78cae1eb650bc437068d29cd697",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 1,
+      "package_line_type": "LanguageFile",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "c:\\system\\apps\\6R45\\sno.bin",
+      "path": "system/apps/6R45/sno.bin",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "variants": [
+        {
+          "compressed_length": 2527,
+          "offset": 21649,
+          "uncompressed_length": 2516
+        },
+        {
+          "compressed_length": 2527,
+          "offset": 24176,
+          "uncompressed_length": 2516
+        },
+        {
+          "compressed_length": 2527,
+          "offset": 26703,
+          "uncompressed_length": 2516
+        },
+        {
+          "compressed_length": 2527,
+          "offset": 29230,
+          "uncompressed_length": 2516
+        },
+        {
+          "compressed_length": 2527,
+          "offset": 31757,
+          "uncompressed_length": 2516
+        }
+      ],
+      "variant_extracted": 0,
+      "languages": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "compressed_length": 2527,
+      "uncompressed_length": 2516,
+      "offset": 21649,
+      "compression": "zlib",
+      "size": 2516,
+      "sha1": "82bf2ac7770ebb63620d39b064f5dd6aa64e7efc",
+      "md5": "5f7e88e9bd5f9ddae9ea2ab53b6e9a20",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 2,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_5.cfg",
+      "path": "system/apps/6R45_1/6R45_5.cfg",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 3,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_4.cfg",
+      "path": "system/apps/6R45_1/6R45_4.cfg",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 4,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_3.cfg",
+      "path": "system/apps/6R45_1/6R45_3.cfg",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 5,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_2.cfg",
+      "path": "system/apps/6R45_1/6R45_2.cfg",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 6,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.cfg",
+      "path": "system/apps/6R45_1/6R45_1.cfg",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 7,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\Arena.cfg",
+      "path": "system/apps/6R45_1/Arena.cfg",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 8,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45-ZZ05.PAK",
+      "path": "system/apps/6R45_1/6R45-ZZ05.PAK",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 9,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45-ZZ04.PAK",
+      "path": "system/apps/6R45_1/6R45-ZZ04.PAK",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 10,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45-ZZ03.PAK",
+      "path": "system/apps/6R45_1/6R45-ZZ03.PAK",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 11,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45-ZZ02.PAK",
+      "path": "system/apps/6R45_1/6R45-ZZ02.PAK",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 12,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45-ZZ01.PAK",
+      "path": "system/apps/6R45_1/6R45-ZZ01.PAK",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 13,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\LIGHTDRV.DLL",
+      "path": "system/apps/6R45_1/LIGHTDRV.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 14,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\ARENAFOUNDATION.DLL",
+      "path": "system/apps/6R45_1/ARENAFOUNDATION.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 15,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\SNAPCOMM.DLL",
+      "path": "system/apps/6R45_1/SNAPCOMM.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 16,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\SC_LIB.DLL",
+      "path": "system/apps/6R45_1/SC_LIB.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 17,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\SCXMLPARSER.DLL",
+      "path": "system/apps/6R45_1/SCXMLPARSER.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 18,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\SUSTANDARD.DLL",
+      "path": "system/apps/6R45_1/SUSTANDARD.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 19,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\GAMEUTILS.DLL",
+      "path": "system/apps/6R45_1/GAMEUTILS.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 20,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\GAMECOMMS.DLL",
+      "path": "system/apps/6R45_1/GAMECOMMS.DLL",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 21,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1_CAPTION.R05",
+      "path": "system/apps/6R45_1/6R45_1_CAPTION.R05",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 22,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1_CAPTION.R04",
+      "path": "system/apps/6R45_1/6R45_1_CAPTION.R04",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 23,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1_CAPTION.R03",
+      "path": "system/apps/6R45_1/6R45_1_CAPTION.R03",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 24,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1_CAPTION.R02",
+      "path": "system/apps/6R45_1/6R45_1_CAPTION.R02",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 25,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1_CAPTION.R01",
+      "path": "system/apps/6R45_1/6R45_1_CAPTION.R01",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 26,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.AIF",
+      "path": "system/apps/6R45_1/6R45_1.AIF",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 27,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.R05",
+      "path": "system/apps/6R45_1/6R45_1.R05",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 28,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.R04",
+      "path": "system/apps/6R45_1/6R45_1.R04",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 29,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.R03",
+      "path": "system/apps/6R45_1/6R45_1.R03",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 30,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.R02",
+      "path": "system/apps/6R45_1/6R45_1.R02",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 31,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.R01",
+      "path": "system/apps/6R45_1/6R45_1.R01",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 32,
+      "package_line_type": "File",
+      "file_type": 4,
+      "file_type_name": "Null",
+      "device_path": "!:\\system\\apps\\6R45_1\\6R45_1.APP",
+      "path": "system/apps/6R45_1/6R45_1.APP",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": false,
+      "note": "Null file (uninstall-only entry, no payload)"
+    },
+    {
+      "index": 33,
+      "package_line_type": "LanguageFile",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "!:\\system\\apps\\6R45\\6R45_CAPTION.RSC",
+      "path": "system/apps/6R45/6R45_CAPTION.RSC",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "variants": [
+        {
+          "compressed_length": 31,
+          "offset": 34284,
+          "uncompressed_length": 36
+        },
+        {
+          "compressed_length": 31,
+          "offset": 34315,
+          "uncompressed_length": 36
+        },
+        {
+          "compressed_length": 31,
+          "offset": 34346,
+          "uncompressed_length": 36
+        },
+        {
+          "compressed_length": 31,
+          "offset": 34377,
+          "uncompressed_length": 36
+        },
+        {
+          "compressed_length": 31,
+          "offset": 34408,
+          "uncompressed_length": 36
+        }
+      ],
+      "variant_extracted": 0,
+      "languages": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "compressed_length": 31,
+      "uncompressed_length": 36,
+      "offset": 34284,
+      "compression": "zlib",
+      "size": 36,
+      "sha1": "06f48bc3995bcf6c83225dec9d351d378c9237b9",
+      "md5": "41e45a78517ec24c86ef32d582e82f08",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 34,
+      "package_line_type": "LanguageFile",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "!:\\system\\apps\\6R45\\6R45.RSC",
+      "path": "system/apps/6R45/6R45.RSC",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "variants": [
+        {
+          "compressed_length": 486,
+          "offset": 34439,
+          "uncompressed_length": 1262
+        },
+        {
+          "compressed_length": 502,
+          "offset": 34925,
+          "uncompressed_length": 1284
+        },
+        {
+          "compressed_length": 507,
+          "offset": 35427,
+          "uncompressed_length": 1434
+        },
+        {
+          "compressed_length": 568,
+          "offset": 35934,
+          "uncompressed_length": 1482
+        },
+        {
+          "compressed_length": 509,
+          "offset": 36502,
+          "uncompressed_length": 1322
+        }
+      ],
+      "variant_extracted": 0,
+      "languages": [
+        1,
+        2,
+        5,
+        3,
+        4
+      ],
+      "compressed_length": 486,
+      "uncompressed_length": 1262,
+      "offset": 34439,
+      "compression": "zlib",
+      "size": 1262,
+      "sha1": "f4bb19500607fcf085e31911b6ee9ff13f01ff6f",
+      "md5": "f606cb54d942ff2927971e5aac517757",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 35,
+      "package_line_type": "File",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "!:\\system\\apps\\6R45\\LOGO.MBM",
+      "path": "system/apps/6R45/LOGO.MBM",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "compressed_length": 2349,
+      "uncompressed_length": 3739,
+      "offset": 37011,
+      "compression": "zlib",
+      "size": 3739,
+      "sha1": "7aa66c1339ab42e481fc773c44605aec2a387658",
+      "md5": "b869755001beccc0b459d729b947bd12",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 36,
+      "package_line_type": "File",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "!:\\system\\apps\\6R45\\6R45.MBM",
+      "path": "system/apps/6R45/6R45.MBM",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "compressed_length": 949,
+      "uncompressed_length": 3725,
+      "offset": 39360,
+      "compression": "zlib",
+      "size": 3725,
+      "sha1": "8b88d5332708b20574a032f3a7f52132cd52811b",
+      "md5": "b727bad4b54361ae14e60fd678e454de",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 37,
+      "package_line_type": "File",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "!:\\system\\apps\\6R45\\6R45.AIF",
+      "path": "system/apps/6R45/6R45.AIF",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "compressed_length": 1028,
+      "uncompressed_length": 4415,
+      "offset": 40309,
+      "compression": "zlib",
+      "size": 4415,
+      "sha1": "4ac92ce48e8b56911426b698d394e8fedb1c7ef0",
+      "md5": "88d3a4663f00a90b0466b118705f7fe3",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    },
+    {
+      "index": 38,
+      "package_line_type": "File",
+      "file_type": 0,
+      "file_type_name": "Simple",
+      "device_path": "!:\\system\\apps\\6R45\\game.id",
+      "path": "system/apps/6R45/game.id",
+      "mime": "",
+      "operation_options": 0,
+      "extracted": true,
+      "compressed_length": 30,
+      "uncompressed_length": 22,
+      "offset": 41337,
+      "compression": "zlib",
+      "size": 22,
+      "sha1": "abd160ec38dcb1b3dffec4052fc9fbdf51fdab8d",
+      "md5": "80aeb737d4616e38e7039638c2bb1e03",
+      "size_ok": true,
+      "hash_note": "legacy SIS v2 stores no per-file hash"
+    }
+  ],
+  "summary": {
+    "package_lines": 39,
+    "package_lines_parsed": 39,
+    "files_with_payloads": 8,
+    "extracted": 8,
+    "skipped": 31,
+    "extracted_bytes": 51883,
+    "sizes_ok": true,
+    "hashes_ok": null
+  },
+  "source_file": "6r45.sis",
+  "diagnostics": []
+}

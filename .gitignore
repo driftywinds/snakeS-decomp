@@ -14,10 +14,10 @@ __pycache__/
 /work/elf/
 /work/elf_launcher/
 /work/analysis/
-/work/sis/
 /work/assets/
 /work/disasm/
 /work/pak/_scratch/
 
 # kept in the repo: work/decompiled/ (the decompiled C), work/symbols/,
-# work/validation.txt, work/pak/ (extracted assets + inventory)
+# work/validation.txt, work/pak/ (extracted assets + inventory),
+# work/sis/ (extracted installers + manifests)

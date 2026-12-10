@@ -1,0 +1,50 @@
+Symbian installer manifest
+==========================
+format        : SIS (legacy) (Symbian SIS v2 (pre-9.1, e.g. S60 2nd/3rd and N-Gage installers))
+source size   : 41495 bytes
+languages     : [1, 2, 5, 3, 4]
+signature     : 128 bytes @0xa197 sha1=ed3eb4f2f1c5c5ac
+
+size     op/type    hash      path
+----------------------------------------------------------------------------------------------------
+36168    Run        71be9445  system/apps/6R45/6R45.APP
+2516     Simple     82bf2ac7  system/apps/6R45/sno.bin
+-        n/a        -         system/apps/6R45_1/6R45_5.cfg  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_4.cfg  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_3.cfg  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_2.cfg  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.cfg  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/Arena.cfg  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45-ZZ05.PAK  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45-ZZ04.PAK  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45-ZZ03.PAK  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45-ZZ02.PAK  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45-ZZ01.PAK  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/LIGHTDRV.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/ARENAFOUNDATION.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/SNAPCOMM.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/SC_LIB.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/SCXMLPARSER.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/SUSTANDARD.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/GAMEUTILS.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/GAMECOMMS.DLL  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1_CAPTION.R05  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1_CAPTION.R04  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1_CAPTION.R03  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1_CAPTION.R02  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1_CAPTION.R01  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.AIF  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.R05  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.R04  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.R03  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.R02  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.R01  [SKIPPED: Null file (uninstall-only entry, no payload)]
+-        n/a        -         system/apps/6R45_1/6R45_1.APP  [SKIPPED: Null file (uninstall-only entry, no payload)]
+36       Simple     06f48bc3  system/apps/6R45/6R45_CAPTION.RSC
+1262     Simple     f4bb1950  system/apps/6R45/6R45.RSC
+3739     Simple     7aa66c13  system/apps/6R45/LOGO.MBM
+3725     Simple     8b88d533  system/apps/6R45/6R45.MBM
+4415     Simple     4ac92ce4  system/apps/6R45/6R45.AIF
+22       Simple     abd160ec  system/apps/6R45/game.id
+
+files: 8 extracted, 31 skipped, 51883 bytes
