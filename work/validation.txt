@@ -1,0 +1,162 @@
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45\6r45.app  (2006-01-23 21:39:59, 36168 bytes)
+  uid3=101FD3F7 code=32484 imports=324 dlls=20 exports=1
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 1876 == span 1876
+  PASS  IAT holds 324 slots == 324 imports
+  PASS  parsed 20 DLLs == header dll ref count 20
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x79CC fits in code (0x7EE4)
+  PASS  IAT slot contents == import ordinals (324 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\6r45_1.app  (2006-01-23 21:39:42, 656804 bytes)
+  uid3=101FD3DB code=643176 imports=598 dlls=31 exports=1
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 3320 == span 3320
+  PASS  IAT holds 598 slots == 598 imports
+  PASS  parsed 31 DLLs == header dll ref count 31
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x9C708 fits in code (0x9D068)
+  PASS  IAT slot contents == import ordinals (598 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\arenafoundation.dll  (2005-05-31 18:05:16, 23456 bytes)
+  uid3=101FDE4E code=22132 imports=77 dlls=9 exports=68
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 580 == span 580
+  PASS  IAT holds 77 slots == 77 imports
+  PASS  parsed 9 DLLs == header dll ref count 9
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x542C fits in code (0x5674)
+  PASS  IAT slot contents == import ordinals (77 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\gamecomms.dll  (2005-08-31 07:24:46, 34116 bytes)
+  uid3=101F5EE2 code=31768 imports=205 dlls=12 exports=57
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 1176 == span 1176
+  PASS  IAT holds 205 slots == 205 imports
+  PASS  parsed 12 DLLs == header dll ref count 12
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x77FC fits in code (0x7C18)
+  PASS  IAT slot contents == import ordinals (205 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\gameutils.dll  (2005-08-31 07:24:14, 5796 bytes)
+  uid3=101FB6F5 code=5104 imports=44 dlls=4 exports=19
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 300 == span 300
+  PASS  IAT holds 44 slots == 44 imports
+  PASS  parsed 4 DLLs == header dll ref count 4
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x12F0 fits in code (0x13F0)
+  PASS  IAT slot contents == import ordinals (44 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\lightdrv.dll  (2005-08-31 07:19:55, 2552 bytes)
+  uid3=101FB6FD code=2112 imports=26 dlls=3 exports=4
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 204 == span 204
+  PASS  IAT holds 26 slots == 26 imports
+  PASS  parsed 3 DLLs == header dll ref count 3
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x7C4 fits in code (0x840)
+  PASS  IAT slot contents == import ordinals (26 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\sc_lib.dll  (2005-05-04 18:30:09, 36936 bytes)
+  uid3=101FDE44 code=35176 imports=77 dlls=4 exports=3
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 436 == span 436
+  PASS  IAT holds 77 slots == 77 imports
+  PASS  parsed 4 DLLs == header dll ref count 4
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x8824 fits in code (0x8968)
+  PASS  IAT slot contents == import ordinals (77 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\scxmlparser.dll  (2005-05-04 18:29:37, 2164 bytes)
+  uid3=101FDE45 code=1920 imports=6 dlls=1 exports=4
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 64 == span 64
+  PASS  IAT holds 6 slots == 6 imports
+  PASS  parsed 1 DLLs == header dll ref count 1
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x754 fits in code (0x780)
+  PASS  IAT slot contents == import ordinals (6 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\snapcomm.dll  (2005-05-09 17:30:38, 66716 bytes)
+  uid3=101FDE38 code=65340 imports=82 dlls=4 exports=5
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 452 == span 452
+  PASS  IAT holds 82 slots == 82 imports
+  PASS  parsed 4 DLLs == header dll ref count 4
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0xFDDC fits in code (0xFF3C)
+  PASS  IAT slot contents == import ordinals (82 checked)
+==============================================================================
+raw\Snakes_N-Gage_EN-FR-DE-ES-IT_USA-Europe-EnFrDeEsIt-v0219\system\apps\6r45_1\sustandard.dll  (2005-05-04 18:25:56, 2044 bytes)
+  uid3=101FDE47 code=1752 imports=20 dlls=1 exports=20
+  PASS  signature 'EPOC'
+  PASS  header size 0x7C
+  PASS  code size non-zero
+  PASS  code inside file
+  PASS  import table after code
+  PASS  import table inside file
+  PASS  import table size field 112 == span 112
+  PASS  IAT holds 20 slots == 20 imports
+  PASS  parsed 1 DLLs == header dll ref count 1
+  PASS  export table inside file
+  PASS  export table ends at/below import table
+  PASS  IAT offset 0x634 fits in code (0x6D8)
+  PASS  IAT slot contents == import ordinals (20 checked)
+
+10/10 images fully validated

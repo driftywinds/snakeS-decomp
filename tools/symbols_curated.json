@@ -1,0 +1,37 @@
+{
+  "6r45_1": {
+    "1000BD7C": "BTGetName",
+    "1000BEE8": "BTSetName",
+    "1000BF44": "BTIsPowerOn",
+    "1000C124": "MP_LobbyStateMachine",
+    "1000F7D8": "MP_MessageHandler",
+    "1000DA80": "mp_hostGame",
+    "1000DCB4": "mp_joinGame",
+    "1000DE30": "mp_hostConnect",
+    "1000E2A8": "mp_pause",
+    "1000E6E4": "mp_TimedOut",
+    "1000E718": "mp_endGame",
+    "1000E820": "mp_continueGame",
+    "1000EA3C": "mp_sendParms",
+    "1000EBCC": "mp_welcome",
+    "1000EEA0": "mp_AcceptPlayer",
+    "1000D4E0": "MP_EndGame",
+    "1000E650": "LogEvent",
+    "10001194": "Arena_StateMachine",
+    "100015A4": "Arena_DoStop",
+    "100020C8": "Arena_BuildScoreList",
+    "10002CB4": "Arena_SubmitScores",
+    "10053460": "createMenusL",
+    "1008B93C": "createSpriteL",
+    "1008DD44": "SetLanguageL",
+    "1001C6F4": "SplashSequence",
+    "1004B670": "getMD5DigestForFile",
+    "1004A2F0": "OpenFileForEncryptionL",
+    "1004A394": "CloseFileForEncryptionL",
+    "10041F14": "ScriptableItemLookup",
+    "100950EC": "DebugPrintf_NoOp"
+  },
+  "gamecomms": {
+    "10000D7C": "GC_NotifyDispatch"
+  }
+}

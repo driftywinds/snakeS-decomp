@@ -1,0 +1,77 @@
+{
+ "10001204": {
+  "name": "arena_16",
+  "print_site": "10001204",
+  "source": "arena 16"
+ },
+ "10001628": {
+  "name": "arena_do_stop_14",
+  "print_site": "10001628",
+  "source": "arena do stop 14"
+ },
+ "10001648": {
+  "name": "arena_do_stop_15",
+  "print_site": "10001648",
+  "source": "arena do stop 15"
+ },
+ "10001668": {
+  "name": "arena_do_stop_16",
+  "print_site": "10001668",
+  "source": "arena do stop 16"
+ },
+ "10001684": {
+  "name": "arena_do_stop_17",
+  "print_site": "10001684",
+  "source": "arena do stop 17"
+ },
+ "10001694": {
+  "name": "arena_do_stop_18",
+  "print_site": "10001694",
+  "source": "arena do stop 18"
+ },
+ "10002960": {
+  "name": "EVOLUTION_SCORE",
+  "print_site": "10002960",
+  "source": "EVOLUTION_SCORE"
+ },
+ "10002980": {
+  "name": "EVOLUTION_TIME",
+  "print_site": "10002980",
+  "source": "EVOLUTION_TIME"
+ },
+ "10010034": {
+  "name": "MsgContinue_setting_cs_continueHost",
+  "print_site": "10010034",
+  "source": "MsgContinue setting cs_continueHost"
+ },
+ "10010120": {
+  "name": "MsgClientCanContinue_all_connected_setting_cs_continueGame",
+  "print_site": "10010120",
+  "source": "MsgClientCanContinue all connected setting cs_continueGame"
+ },
+ "10022720": {
+  "name": "ngage",
+  "print_site": "10022720",
+  "source": "ngage"
+ },
+ "10027484": {
+  "name": "wid_Continue_activated",
+  "print_site": "10027484",
+  "source": "wid_Continue activated"
+ },
+ "10091008": {
+  "name": "GROOVELET",
+  "print_site": "10091008",
+  "source": "GROOVELET"
+ },
+ "10091100": {
+  "name": "GROOVESTATE",
+  "print_site": "10091100",
+  "source": "GROOVESTATE"
+ },
+ "10091868": {
+  "name": "PLAYS_GROOVELET",
+  "print_site": "10091868",
+  "source": "PLAYS GROOVELET"
+ }
+}

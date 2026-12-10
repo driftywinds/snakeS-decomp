@@ -91,6 +91,7 @@ class E32Image(object):
         self.dll_ref_count = self.u32(0x54)
         self.export_off = self.u32(0x58)
         self.export_count = self.u32(0x5C)
+        self.iat_offset = self.u32(0x60)
         self.codereloc_off = self.u32(0x60)
         self.hdr_size = self.u32(0x64)
         self.import_off = self.u32(0x6C)
@@ -167,6 +168,17 @@ class E32Image(object):
 
     def dll_base(self, name):
         return name.split("[")[0].upper()
+
+    @property
+    def iat_count(self):
+        return sum(len(o) for (_, o) in self.imports)
+
+    def iat_slot(self, index):
+        """Virtual address of IAT slot `index` (== flattened import index)."""
+        return self.base + self.iat_offset + 4 * index
+
+    def iat_count_matches(self, total):
+        return (self.iat_offset + 4 * total) <= self.code_start + self.code_size
 
     # --------------------------------------------------------------- exports
     def parse_exports(self):

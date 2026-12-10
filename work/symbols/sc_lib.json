@@ -1,0 +1,107 @@
+{
+ "10001028": {
+  "name": "unavailable",
+  "print_site": "10001028",
+  "source": "unavailable"
+ },
+ "10001178": {
+  "name": "error",
+  "print_site": "10001178",
+  "source": "error"
+ },
+ "10001184": {
+  "name": "query",
+  "print_site": "10001184",
+  "source": "query"
+ },
+ "10003170": {
+  "name": "segachat_buddy_accrej",
+  "print_site": "10003170",
+  "source": "segachat_buddy_accrej"
+ },
+ "10003264": {
+  "name": "segachat_get_num_off_msg",
+  "print_site": "10003264",
+  "source": "segachat_get_num_off_msg"
+ },
+ "10003480": {
+  "name": "fetch",
+  "print_site": "10003480",
+  "source": "fetch"
+ },
+ "10003530": {
+  "name": "action",
+  "print_site": "10003530",
+  "source": "action"
+ },
+ "10003534": {
+  "name": "purge",
+  "print_site": "10003534",
+  "source": "purge"
+ },
+ "10003758": {
+  "name": "segachat",
+  "print_site": "10003758",
+  "source": "segachat"
+ },
+ "10004184": {
+  "name": "No_id_in_IQ_packet",
+  "print_site": "10004184",
+  "source": "No id in IQ packet"
+ },
+ "10004194": {
+  "name": "segachat_get_off_messages",
+  "print_site": "10004194",
+  "source": "segachat_get_off_messages"
+ },
+ "10004230": {
+  "name": "segachat_get_off_headers",
+  "print_site": "10004230",
+  "source": "segachat_get_off_headers"
+ },
+ "10004244": {
+  "name": "query_4244",
+  "print_site": "10004244",
+  "source": "query"
+ },
+ "10004250": {
+  "name": "count",
+  "print_site": "10004250",
+  "source": "count"
+ },
+ "10004438": {
+  "name": "segachat_query_username",
+  "print_site": "10004438",
+  "source": "segachat_query_username"
+ },
+ "10004484": {
+  "name": "segachat_auth",
+  "print_site": "10004484",
+  "source": "segachat_auth"
+ },
+ "10004500": {
+  "name": "segachatrole",
+  "print_site": "10004500",
+  "source": "segachatrole"
+ },
+ "10004544": {
+  "name": "segachat_get_roster",
+  "print_site": "10004544",
+  "source": "segachat_get_roster"
+ },
+ "10004674": {
+  "name": "IQ_packet_with_unknown_id",
+  "print_site": "10004674",
+  "source": "IQ packet with unknown id"
+ },
+ "10004740": {
+  "name": "segachat_reg",
+  "print_site": "10004740",
+  "source": "segachat_reg"
+ },
+ "10004814": {
+  "name": "subscribe",
+  "print_site": "10004814",
+  "source": "subscribe"
+ }
+}

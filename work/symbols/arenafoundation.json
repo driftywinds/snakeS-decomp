@@ -1,0 +1,17 @@
+{
+ "10000280": {
+  "name": "Name",
+  "print_site": "10000280",
+  "source": "Name"
+ },
+ "10003108": {
+  "name": "GameClassId",
+  "print_site": "10003108",
+  "source": "GameClassId"
+ },
+ "10003158": {
+  "name": "GameUserId",
+  "print_site": "10003158",
+  "source": "GameUserId"
+ }
+}
