@@ -39,8 +39,11 @@ N-Gage SDK (`GAMECOMMS`, `ARENAFOUNDATION`, `SNAPCOMM`, `SC_LIB`,
 | `tools/verify.py` | validates the format model on every image (`work/validation.txt`) |
 | `tools/elfify.py` | E32 → ELF32-ARM with named import thunks, for Ghidra/objdump |
 | `tools/decompile_all.ps1` | runs Ghidra headless over every ELF → `work/ghidra_out/<name>/<name>.c` |
+| `tools/decompile_pass2.ps1` | second pass that creates the functions reachability analysis missed |
+| `tools/coverage.py` | reports function/byte coverage and uncalled prologue candidates |
+| `tools/symbols.py`, `tools/rename.py` | recover symbols from shipped debug strings, apply them to the C |
 | `tools/ghidra_scripts/DumpDecomp.java` | Ghidra post-script: decompiled C, function index, strings+xrefs |
-| `tools/sis.py` | SIS/SISX installer extractor |
+| `tools/sis.py` | SIS/SISX installer extractor (both generations, auto-detected) |
 | `tools/pak.py` | PAK archive extractor + asset decoders (spt/bix/adp/rsc/mbm) |
 | `tools/arm.py`, `tools/xref.py` | capstone disassembly and cross-reference helpers |
 | `tools/strings.py`, `tools/hexdump.py` | inspection helpers |
@@ -73,10 +76,22 @@ launcher shells out to `java -version` and captures its output).
 ## Reports
 
 * `docs/e32-format.md` — the executable/DLL container, verified field by field.
-* `docs/sis-format.md` — the two installer generations.
-* `docs/pak-format.md` — asset archives and every embedded asset format.
+* `docs/sis-format.md` — the two installer generations and the full S60 3rd payload (104 files, SHA-1 verified).
+* `docs/pak-format.md` — asset archives and every embedded asset format (index).
+* `docs/pak-format-detail.md` — detailed asset spec: hexdump walkthroughs, per-type sections, 406-asset inventory.
 * `docs/decompilation.md` — what was decompiled, how, how complete it is, and how to read the output.
 * `docs/network-multiplayer.md` — the networking layer and whether multiplayer works today.
+
+## Deliverables in `work/`
+
+| Path | Contents |
+|---|---|
+| `work/decompiled/*.c` | 10 decompiled binaries (~3.4 MB of C, 4 627 function records) with recovered names |
+| `work/decompiled/*.functions.txt` | per-binary function index (address, size, name) |
+| `work/symbols/*.md` | symbol tables recovered from the binaries' debug strings |
+| `work/validation.txt` | E32 model validation for every image |
+| `work/sis/s60_3rd/`, `work/sis/ngage_launcher/` | extracted installer trees + manifests |
+| `work/pak/` | 406 extracted assets, 3 579 localized strings, palette strips, `inventory.json` |
 
 ## Legal
 
