@@ -251,7 +251,7 @@ void FUN_10000410(int param_1)
     uVar1 = *(undefined4 *)(param_1 + 0x2c);
     iVar3 = *(int *)(param_1 + 0x30);
   }
-  EUSER_1111(uVar1,iVar2,iVar3,&LAB_10000500,param_1);
+  EUSER_1111(uVar1,iVar2,iVar3,FUN_10000500,param_1);
   FUN_10000514(param_1);
   return;
 }
@@ -267,6 +267,16 @@ void FUN_100004f0(int param_1)
   }
   EUSER_152();
   return;
+}
+
+
+//===== FUN_10000500 @ 10000500  size=20
+
+undefined4 FUN_10000500(void)
+
+{
+  FUN_10000514();
+  return 1;
 }
 
 

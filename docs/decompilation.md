@@ -10,8 +10,8 @@ how to read the output.
 
 | Image | UID3 | code bytes | imports | DLLs | functions |
 |---|---|---|---|---|---|
-| `6r45_1.app` — the game | `0x101FD3DB` | 643 176 | 598 | 31 | 2 120 (598 import thunks + 1 522 code) |
-| `6r45.app` — launcher shell | `0x101FD3F7` | 32 484 | 324 | 20 | — (same pipeline) |
+| `6r45_1.app` — the game | `0x101FD3DB` | 643 176 | 598 | 31 | 2 130 (598 import thunks + 1 532 code) |
+| `6r45.app` — launcher shell | `0x101FD3F7` | 32 484 | 324 | 20 | 662 (324 import thunks + 338 code) |
 | `arenafoundation.dll` | `0x101FDE4E` | 22 132 | 77 | 9 | 288 |
 | `gamecomms.dll` | `0x101F5EE2` | 31 768 | 205 | 12 | 561 |
 | `gameutils.dll` | `0x101FB6F5` | 5 104 | 44 | 4 | 118 |
@@ -21,13 +21,27 @@ how to read the output.
 | `snapcomm.dll` | `0x101FDE38` | 65 340 | 82 | 4 | 427 |
 | `sustandard.dll` | `0x101FDE47` | 1 752 | 20 | 1 | 48 |
 
-Totals: **~3 940 decompiled functions**, ~840 KB of C, 1 135 imported
-functions resolved by name and ordinal.
+Totals: **~4 200 decompiled functions** (≈1 300 KB of C), 1 459 imported
+function slots resolved by name and ordinal.
 
-`6r45_1.app` is the heart of the game: 1 522 real functions plus the 598
+`6r45_1.app` is the heart of the game: 1 532 real functions plus the 598
 linker PLT stubs (which Ghidra also turns into one-line functions, because
 each one is the only reference to an imported API and therefore the natural
 place to hang the import's name).
+
+### The S60 3rd build is not code-decompiled
+
+The second ZIP (`Snakes (S60 3rd)(Maze).sis`) contains a *different*,
+single-player-only build for Symbian OS 9.1 (`6r45_1b.exe`, plus
+`6r45-zz01..05.pakc` assets). Its installer is unpacked
+(`work/sis/s60_3rd/`, see `docs/sis-format.md`), but its executable is a
+**Symbian 9 / EKA2 E32 image with byte-pair compression** (`uid1 =
+0x1000007A`, `iCompressionType` in the header, no zlib stream inside the
+code section), so the Symbian 6.x loader shim in `tools/elfify.py` cannot be
+applied to it directly. Decompiling it needs an EKA2 header parser plus the
+byte-pair decompressor; that is scoped as follow-up work, and it is not
+required for a port because the S60 build has no multiplayer, no Arena, and a
+subset of the same content (the N-Gage build contains everything).
 
 ## Method
 
@@ -69,12 +83,15 @@ place to hang the import's name).
 ## How complete is it?
 
 * **Function coverage**: every one of the engine's 1 237 direct `BL` call
-  targets has a decompiled function, and all 139 functions referenced only
+  targets has a decompiled function, all 139 functions referenced only
   through data (vtables/pointer tables) were found by Ghidra's pointer
-  analysis. Byte coverage of the code section is 89 %; the remaining 11 % is
-  not code — it is literal pools, the IAT (2 392 bytes), the 598 PLT stubs
-  (7 176 bytes), the export table and the linker's code-relocation tables
-  (`tools/coverage.py`).
+  analysis, and the 10 prologue-only functions that reachability missed were
+  created by the second pass — after it, `tools/coverage.py` reports **0
+  remaining prologue candidates** for `6r45_1.app`. Byte coverage of the code
+  section is 89.3 %; the remaining part is not code — it is literal pools, the
+  IAT (2 392 bytes), the 598 PLT stubs (7 176 bytes), the export table and the
+  linker's code-relocation tables. The launcher (`6r45.app`) reaches 70.7 %
+  because it embeds its icon/bitmap data inside the code section.
 * **Import coverage**: 100 % — every imported call resolves to a named
   thunk, and the ordinal lists let a reader look the API up in any published
   Symbian 6.x ordinal table.

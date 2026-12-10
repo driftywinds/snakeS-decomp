@@ -1,0 +1,22 @@
+{
+ "10001398": {
+  "name": "Error",
+  "print_site": "10001398",
+  "source": "Error"
+ },
+ "10001454": {
+  "name": "Disconnected",
+  "print_site": "10001454",
+  "source": "Disconnected"
+ },
+ "10004208": {
+  "name": "Closed",
+  "print_site": "10004208",
+  "source": "Closed"
+ },
+ "10004390": {
+  "name": "Out_of_range",
+  "print_site": "10004390",
+  "source": "Out of range"
+ }
+}

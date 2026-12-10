@@ -171,6 +171,16 @@ void FUN_1000032c(undefined4 *param_1)
 }
 
 
+//===== FUN_1000033c @ 1000033c  size=28
+
+void FUN_1000033c(int *param_1)
+
+{
+  (**(code **)(*param_1 + 0xc))();
+  return;
+}
+
+
 //===== FUN_10000358 @ 10000358  size=76
 
 undefined4 * FUN_10000358(undefined4 *param_1)

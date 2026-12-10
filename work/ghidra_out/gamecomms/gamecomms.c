@@ -2258,6 +2258,24 @@ undefined4 FUN_10002ea4(int param_1,undefined4 param_2)
 }
 
 
+//===== FUN_10002f2c @ 10002f2c  size=72
+
+undefined4 FUN_10002f2c(int param_1)
+
+{
+  undefined4 uVar1;
+  
+  uVar1 = 0;
+  if (*(int **)(param_1 + 0x10) == (int *)0x0) {
+    EUSER_809(&DAT_10007420,0);
+  }
+  else {
+    uVar1 = (**(code **)(**(int **)(param_1 + 0x10) + 0x28))();
+  }
+  return uVar1;
+}
+
+
 //===== FUN_10002f78 @ 10002f78  size=116
 
 undefined4 FUN_10002f78(int param_1,undefined4 param_2)

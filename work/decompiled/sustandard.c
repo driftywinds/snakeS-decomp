@@ -209,6 +209,27 @@ undefined4 FUN_1000041c(undefined4 param_1)
 }
 
 
+//===== FUN_10000468 @ 10000468  size=120
+
+uint FUN_10000468(undefined4 param_1)
+
+{
+  undefined4 uVar1;
+  undefined4 param_5;
+  undefined *local_20;
+  undefined auStack_1c [8];
+  uint local_14 [3];
+  
+  local_20 = &stack0x00000004;
+  EUSER_1366(local_14,param_1,0xffff);
+  uVar1 = EUSER_1114(param_5);
+  EUSER_1386(auStack_1c,param_5,uVar1);
+  EUSER_462(local_14,auStack_1c,&local_20);
+  EUSER_1244(local_14);
+  return local_14[0] & 0xfffffff;
+}
+
+
 //===== EUSER_45 @ 10300000  size=4
 
 void EUSER_45(void)

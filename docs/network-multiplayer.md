@@ -16,7 +16,7 @@ claim below cites the code or string it comes from. Pointers marked
 
 | Feature | Transport | Implemented? | Evidence |
 |---|---|---|---|
-| 4-player local multiplayer (host/join) | Bluetooth RFCOMM via Nokia `GAMECOMMS.DLL` (N-Gage SDK 2.x) | **Yes** | `GAMECOMMS_27(param_1+8, 0x101fd3db)` (`NewL` with the game UID) at `6r45_1.c:10116`; `GAMECOMMS_40` = `StartHostL` in `mp_hostGame`; `GAMECOMMS_39` = `StartClientL` in `mp_joinGame`; per-player arrays looped `iVar4 < 4` (`mp_hostGame`, `mp_sendParms`, `mp_continueGame`) |
+| 4-player local multiplayer (host/join) | Bluetooth RFCOMM via Nokia `GAMECOMMS.DLL` (N-Gage SDK 2.x) | **Yes** | `GAMECOMMS_27(param_1+8, 0x101fd3db)` (`NewL` with the game UID) at `6r45_1.c:10116`; `GAMECOMMS_40` = `StartHostL` in `mp_hostGame`; `GAMECOMMS_39` = `StartClientL` in `mp_joinGame`; per-player arrays looped `iVar4 < 4` (`mp_hostGame`, `mp_sendParms`, `mp_continueGame`); the help text says "Up to three other players can join" |
 | In-game state sync | the same Bluetooth links | **Yes** — 8-byte input/tick packets, plus pause/continue handshakes | `FUN_1000b964`: builds an 8-byte packet with type byte `2` and a key bitmask, `GAMECOMMS_32(SendData)`; `mp_pause`, `mp_continueGame`, `MP_MessageHandler` (MsgPause / MsgContinue / MsgClientCanContinue) |
 | Pause / continue / timeout / kick / end-game | stated at the application level | **Yes** | debug strings `cs_pause`, `cs_continueClient`, `cs_continueHost`, `cs_continueGame`, `cs_endgame HOST/CLIENT`, `cs_joinClient_Reject`, `cs_joinClient_Kick`, `cs_dropClientsBackToLobby`, `mp_TimedOut` |
 | Device discovery + own device list UI | GameComms discoverer, plus the game's own list control | **Yes** — `StartHostL(…, 0)` / `StartClientL(…, 0)`: no built-in list, the game shows its own (`cs_selectDevice`, callback `FoundDevice`) | `mp_hostGame` / `mp_joinGame`; `FUN_1000c124` prints `cs_selectDevice` |
@@ -30,6 +30,33 @@ game modes, and `BATTLE_*` (wins, kills, first kill) is the multiplayer mode —
 the "deathmatch" described by contemporary reviews.
 
 ## 2. How the Bluetooth multiplayer works (protocol-level)
+
+The game's own localized help text (`6r45_1.r01`, dumped in full below)
+confirms the shape of the feature:
+
+> "The game has two modes. The Single Player game requires the user to
+> complete a series of challenging levels. While Multiplayer can be played
+> with other players over Bluetooth wireless connection."
+>
+> "In Multiplayer mode the objective is to gain the most points within the
+> time limit. Force enemies into collision, or attack them while you have the
+> shield enabled."
+>
+> "To start a Bluetooth Multiplayer game one player will act as a host,
+> setting up the game options. **Up to three other players can join** and the
+> host will start the game."
+>
+> "In Multiplayer games the Snake Sonar provides an indication on the
+> whereabouts of any enemy snakes."
+
+So: **host + 3 = 4 players**, and the host configures the match. The match
+settings exposed in the UI are `Evolution` / `Domination` / `Battle`, with
+`Timed` / `Kill Count` and "First to %U Kills" options, plus a viewpoint
+selector (`Top down 2D`, `Infinite Plane`, `Flat Arena`, `The Tube`, `The
+Wave`, `The Halfpipe`, `Infinite Wave`). The multiplayer HUD text
+(`Battle 1st Kill`, `Battle Kills`, `Battle Score`, `Battle Winner/Drawn`,
+`Domination Damage/Score/Winner/Drawn`) matches the BATTLE/DOMINATION
+statistics the Arena code uploads.
 
 1. `GAMECOMMS_27(notify, 0x101FD3DB)` creates the comms object with the game's
    own UID (`0x101FD3DB` is also the engine's E32 UID3 and is what the
