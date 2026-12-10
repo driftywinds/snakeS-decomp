@@ -27,7 +27,12 @@ claim below cites the code or string it comes from. Pointers marked
 So the multiplayer modes are the Bluetooth ones. The names of the
 leaderboard statistics (`EVOLUTION`, `DOMINATION`, `BATTLE`) also name the
 game modes, and `BATTLE_*` (wins, kills, first kill) is the multiplayer mode —
-the "deathmatch" described by contemporary reviews.
+the "deathmatch" described by contemporary reviews. The match setup UI
+confirms it: `Game Setup`, `Waiting for players`, `Join Game`, `Host Game`,
+`Select Host`, `Kick Player`, `Player Connect`, `Accept incoming connection?`,
+`Connection declined by host`, `You were kicked by the host`, `Game paused by`,
+`Game terminated by the host`, `-- 1 --` … `-- 4 --` (four player slots),
+with the options `Timed`, `Kill Count`, `First to %U Kills`.
 
 ## 2. How the Bluetooth multiplayer works (protocol-level)
 
@@ -118,9 +123,26 @@ Its loss costs the game its global leaderboards, not any gameplay.
 **On original hardware: yes, unchanged.** Insert a SIM, switch Bluetooth on,
 choose host/join; four N-Gages can play. No server is involved.
 
-**On the S60 3rd re-release: no.** That build was single-player only (see
-`docs/sis-format.md` and the import list of its executable — the GameComms
-imports are gone). It is a different, simplified build, not the same binary.
+**On the S60 3rd re-release: no — and that is provable from its own data.**
+That installer ships a single executable plus resources and five `.pakc`
+archives; it contains **no** `GAMECOMMS.DLL`, `SNAPC OMM`/`SC_LIB`/`ARENA*`
+libraries at all (see the SISX contents table in `docs/sis-format.md`), and
+searching all 101 decompressed payloads of that installer finds:
+
+| string | payloads containing it |
+|---|---|
+| `Multiplayer` | 0 |
+| `Bluetooth` | 0 |
+| `Arena` | 0 |
+| `Domination` | 0 |
+| `Battle` | 0 |
+| `High Scores` | 7 |
+| `Evolution` | 1 |
+
+So the S60 build kept the single-player Evolution game and the local high-score
+table, and dropped multiplayer, the two combat modes and the Arena entirely.
+It is a different, stripped build — not the same binary, and not a useful
+decompilation target for the netcode.
 
 **In a port (task 3): very feasible**, and this is the good news:
 

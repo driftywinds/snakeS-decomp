@@ -568,34 +568,40 @@ def sisx_collect_if(buf, pay_off, length, out, diag):
 
 def sisx_collect_file_data(buf, field, out, diag):
     """Walk SISData -> SISArray(SISDataUnit) -> SISArray(SISFileData)
-    -> SISCompressed, appending decompressed payloads in order."""
+    -> SISCompressed, appending decompressed payloads in order.
+
+    Each container payload is itself a full SISArray field, so the first
+    field inside the container has to be unwrapped before its elements.
+    """
     if field.ftype != 30:
         raise SisError("expected SISData field")
-    etype, units = sisx_array(buf, field.pay_off, field.length, diag, "SISData")
+    arr, _ = next_sisx_field(buf, field.pay_off, field.pay_off + field.length)
+    if arr.ftype != 2:
+        raise SisError("SISData does not start with a SISArray")
+    etype, units = sisx_array(buf, arr.pay_off, arr.length, diag, "SISData")
     if etype != 31:
-        diag.add("SISData element type is %s (expected SISDataUnit)" % field_name(etype))
+        diag.add("SISData element type is %s (expected SISDataUnit)"
+                 % field_name(etype))
     for (upo, ulen, uoff) in units:
-        ufields = list(iter_sisx_fields(buf, upo, upo + ulen, diag, "DataUnit"))
-        for uf in ufields:
-            if uf.ftype != 2:
-                diag.add("DataUnit contains unexpected %s" % field_name(uf.ftype))
+        uarr, _ = next_sisx_field(buf, upo, upo + ulen)
+        if uarr.ftype != 2:
+            diag.add("SISDataUnit does not start with a SISArray")
+            continue
+        fetype, fd_elems = sisx_array(buf, uarr.pay_off, uarr.length, diag,
+                                      "DataUnit.array")
+        if fetype != 32:
+            diag.add("DataUnit array type is %s (expected SISFileData)"
+                     % field_name(fetype))
+        for (fpo, flen, foff) in fd_elems:
+            ff, _ = next_sisx_field(buf, fpo, fpo + flen)
+            if ff.ftype != 3:
+                diag.add("SISFileData does not contain SISCompressed (type %d)"
+                         % ff.ftype)
+                out.append((b"", "missing", 0))
                 continue
-            fetype, fd_elems = sisx_array(buf, uf.pay_off, uf.length, diag,
-                                          "DataUnit.array")
-            if fetype != 32:
-                diag.add("DataUnit array type is %s (expected SISFileData)"
-                         % field_name(fetype))
-            for (fpo, flen, foff) in fd_elems:
-                ffields = list(iter_sisx_fields(buf, fpo, fpo + flen, diag,
-                                                "FileData"))
-                comp = [x for x in ffields if x.ftype == 3]
-                if not comp:
-                    diag.add("SISFileData without SISCompressed payload")
-                    out.append((b"", "missing", 0))
-                    continue
-                data, kind, usize = sisx_decompress_field(buf, comp[0], diag,
-                                                          "file data")
-                out.append((data, kind, usize))
+            data, kind, usize = sisx_decompress_field(buf, ff, diag,
+                                                      "file data")
+            out.append((data, kind, usize))
 
 
 # ---------------------------------------------------------------------------
