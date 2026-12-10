@@ -539,8 +539,9 @@ def sisx_collect_file_descriptions(buf, start, end, out, diag):
                     sub = SisxField(etype, off, ln, po)
                     out.append(sisx_parse_file_description(buf, sub, diag))
             elif etype == 13:  # embedded SIS controller, not expected here
-                diag.add("InstallBlock contains %d embedded SIS controller(s)"
-                         % len(elems))
+                if elems:
+                    diag.add("InstallBlock contains %d embedded SIS "
+                             "controller(s)" % len(elems))
             elif etype == 26:  # SISIf
                 for (po, ln, off) in elems:
                     sisx_collect_if(buf, po, ln, out, diag)

@@ -1,0 +1,12491 @@
+[
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 0,
+  "name": "arena.spt",
+  "size": 7539,
+  "offset": 3825,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 176,
+   "height": 132,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 0.3196883608815427,
+   "frame_sizes": [
+    7427
+   ],
+   "palette": [
+    240,
+    241,
+    242,
+    4338,
+    243,
+    4339,
+    4595,
+    498,
+    4596,
+    4340,
+    4597,
+    244,
+    4598,
+    8950,
+    8695,
+    4342,
+    245,
+    13304,
+    4593,
+    8947,
+    4594,
+    4850,
+    8948,
+    4604,
+    511,
+    17909,
+    56829,
+    65535,
+    61182,
+    39418,
+    4337,
+    48123,
+    26358,
+    52476,
+    35064,
+    30711,
+    13299,
+    17652,
+    43771,
+    35321,
+    22005,
+    8951,
+    8946,
+    13301,
+    8949,
+    17401,
+    21754
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 1,
+  "name": "mainlogo.spt",
+  "size": 3418,
+  "offset": 11364,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 167,
+   "height": 65,
+   "n_colours": 82,
+   "frame_table_offset": 178,
+   "frame_data_offset": 182,
+   "bytes_per_pixel": 0.2981114693689544,
+   "frame_sizes": [
+    3236
+   ],
+   "palette": [
+    240,
+    4592,
+    18160,
+    44272,
+    61424,
+    65520,
+    35824,
+    4848,
+    9200,
+    52976,
+    13552,
+    48624,
+    61425,
+    48371,
+    39923,
+    44019,
+    48626,
+    31216,
+    22512,
+    52978,
+    241,
+    4593,
+    8946,
+    22005,
+    35064,
+    43770,
+    17652,
+    13299,
+    52476,
+    61182,
+    65535,
+    56829,
+    48123,
+    61178,
+    65532,
+    65533,
+    26358,
+    56830,
+    61183,
+    35069,
+    17660,
+    17659,
+    13306,
+    56831,
+    43774,
+    26365,
+    52479,
+    48126,
+    30718,
+    248,
+    252,
+    253,
+    254,
+    255,
+    35071,
+    251,
+    249,
+    250,
+    4602,
+    48125,
+    4606,
+    246,
+    245,
+    247,
+    52477,
+    13311,
+    511,
+    4601,
+    4607,
+    4600,
+    4349,
+    52478,
+    8953,
+    8954,
+    8952,
+    4599,
+    4605,
+    243,
+    8951,
+    4603,
+    13308,
+    57078
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 2,
+  "name": "iomobmp.spt",
+  "size": 998,
+  "offset": 14782,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 45,
+   "height": 64,
+   "n_colours": 30,
+   "frame_table_offset": 74,
+   "frame_data_offset": 78,
+   "bytes_per_pixel": 0.3194444444444444,
+   "frame_sizes": [
+    920
+   ],
+   "palette": [
+    23792,
+    19696,
+    19440,
+    27890,
+    36340,
+    23793,
+    52986,
+    65535,
+    57340,
+    61438,
+    48889,
+    44535,
+    61437,
+    32243,
+    65534,
+    23281,
+    23536,
+    34551,
+    45311,
+    37882,
+    41724,
+    26868,
+    30709,
+    34041,
+    27123,
+    41469,
+    27378,
+    23537,
+    41214,
+    19952
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 3,
+  "name": "mastlogo.spt",
+  "size": 3306,
+  "offset": 15780,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 167,
+   "height": 65,
+   "n_colours": 76,
+   "frame_table_offset": 166,
+   "frame_data_offset": 170,
+   "bytes_per_pixel": 0.28889912482726854,
+   "frame_sizes": [
+    3136
+   ],
+   "palette": [
+    240,
+    242,
+    251,
+    255,
+    248,
+    254,
+    241,
+    252,
+    253,
+    250,
+    4347,
+    246,
+    244,
+    4593,
+    17652,
+    26358,
+    39418,
+    56829,
+    65535,
+    48123,
+    34808,
+    56573,
+    61182,
+    61183,
+    34557,
+    47615,
+    52223,
+    8946,
+    52475,
+    61181,
+    35572,
+    27121,
+    22769,
+    18160,
+    57083,
+    44534,
+    65534,
+    31474,
+    57081,
+    48632,
+    61180,
+    36083,
+    9456,
+    18928,
+    23536,
+    27888,
+    32496,
+    48884,
+    32752,
+    18672,
+    9712,
+    14064,
+    44024,
+    32240,
+    4848,
+    18416,
+    14320,
+    5104,
+    48121,
+    36848,
+    13808,
+    56828,
+    36592,
+    61438,
+    23280,
+    52731,
+    52474,
+    496,
+    9200,
+    27632,
+    23024,
+    4607,
+    26111,
+    39167,
+    52477,
+    30712
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 4,
+  "name": "ngage_logo.spt",
+  "size": 1352,
+  "offset": 19086,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 148,
+   "height": 34,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.25794912559618444,
+   "frame_sizes": [
+    1298
+   ],
+   "palette": [
+    240,
+    241,
+    246,
+    4604,
+    4862,
+    4602,
+    22005,
+    48123,
+    4593,
+    30711,
+    39417,
+    4863,
+    65535,
+    8946,
+    56829,
+    242,
+    17652,
+    61182
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 5,
+  "name": "legal_text_IT.spt",
+  "size": 4037,
+  "offset": 20438,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 148,
+   "height": 65,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.41444906444906443,
+   "frame_sizes": [
+    3987
+   ],
+   "palette": [
+    65535,
+    30711,
+    240,
+    48123,
+    17652,
+    39417,
+    61182,
+    56829,
+    13299,
+    43770,
+    26358,
+    4593,
+    52476,
+    22005,
+    8946,
+    35064
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 6,
+  "name": "legal_text_SP.spt",
+  "size": 4937,
+  "offset": 24475,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 173,
+   "height": 65,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.43459315251222763,
+   "frame_sizes": [
+    4887
+   ],
+   "palette": [
+    17652,
+    65535,
+    240,
+    30711,
+    48123,
+    13299,
+    52476,
+    39417,
+    61182,
+    26358,
+    8946,
+    4593,
+    56829,
+    22005,
+    43770,
+    35064
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 7,
+  "name": "legal_text_FR.spt",
+  "size": 4786,
+  "offset": 29412,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 159,
+   "height": 65,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.4582486695694243,
+   "frame_sizes": [
+    4736
+   ],
+   "palette": [
+    240,
+    65535,
+    30711,
+    48123,
+    17652,
+    39417,
+    61182,
+    56829,
+    13299,
+    52476,
+    4593,
+    26358,
+    22005,
+    43770,
+    8946,
+    35064
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 8,
+  "name": "legal_text_EN.spt",
+  "size": 4348,
+  "offset": 34198,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 167,
+   "height": 68,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.37847833744276155,
+   "frame_sizes": [
+    4298
+   ],
+   "palette": [
+    240,
+    17652,
+    65535,
+    30711,
+    48123,
+    13299,
+    52476,
+    61182,
+    39417,
+    43770,
+    26358,
+    8946,
+    4593,
+    56829,
+    22005,
+    35064
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 9,
+  "name": "splashN.spt",
+  "size": 725,
+  "offset": 38546,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 105,
+   "height": 18,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.3656084656084656,
+   "frame_sizes": [
+    691
+   ],
+   "palette": [
+    240,
+    8946,
+    4593,
+    17652,
+    65535,
+    43770,
+    56829,
+    30711
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 10,
+  "name": "legal_text_GE.spt",
+  "size": 4903,
+  "offset": 39271,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 162,
+   "height": 65,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.46087369420702756,
+   "frame_sizes": [
+    4853
+   ],
+   "palette": [
+    240,
+    17652,
+    65535,
+    52476,
+    30711,
+    8946,
+    39417,
+    43770,
+    4593,
+    22005,
+    56829,
+    61182,
+    13299,
+    26358,
+    48123,
+    35064
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 11,
+  "name": "splashO.spt",
+  "size": 1177,
+  "offset": 44174,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 60,
+   "height": 60,
+   "n_colours": 29,
+   "frame_table_offset": 72,
+   "frame_data_offset": 76,
+   "bytes_per_pixel": 0.30583333333333335,
+   "frame_sizes": [
+    1101
+   ],
+   "palette": [
+    240,
+    243,
+    4862,
+    4863,
+    8951,
+    4598,
+    30719,
+    35071,
+    13567,
+    17919,
+    52479,
+    65535,
+    61183,
+    39423,
+    26623,
+    48127,
+    43775,
+    22271,
+    22015,
+    26367,
+    56831,
+    35327,
+    44031,
+    48383,
+    503,
+    241,
+    244,
+    502,
+    30975
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 12,
+  "name": "splashDE.spt",
+  "size": 1299,
+  "offset": 45351,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 60,
+   "height": 60,
+   "n_colours": 29,
+   "frame_table_offset": 72,
+   "frame_data_offset": 76,
+   "bytes_per_pixel": 0.3397222222222222,
+   "frame_sizes": [
+    1223
+   ],
+   "palette": [
+    240,
+    243,
+    4862,
+    4863,
+    8951,
+    4598,
+    26623,
+    13567,
+    30719,
+    65535,
+    52479,
+    61183,
+    44031,
+    30975,
+    22015,
+    48127,
+    35071,
+    22271,
+    56831,
+    17919,
+    26367,
+    39423,
+    43775,
+    48383,
+    503,
+    241,
+    244,
+    502,
+    35327
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 13,
+  "name": "splashFR.spt",
+  "size": 1237,
+  "offset": 46650,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 60,
+   "height": 60,
+   "n_colours": 29,
+   "frame_table_offset": 72,
+   "frame_data_offset": 76,
+   "bytes_per_pixel": 0.3225,
+   "frame_sizes": [
+    1161
+   ],
+   "palette": [
+    240,
+    243,
+    4862,
+    4863,
+    8951,
+    4598,
+    13567,
+    17919,
+    52479,
+    65535,
+    56831,
+    22015,
+    30719,
+    43775,
+    26623,
+    35071,
+    39423,
+    48383,
+    35327,
+    22271,
+    61183,
+    48127,
+    26367,
+    30975,
+    44031,
+    503,
+    241,
+    244,
+    502
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 14,
+  "name": "splashIT.spt",
+  "size": 1246,
+  "offset": 47887,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 60,
+   "height": 60,
+   "n_colours": 29,
+   "frame_table_offset": 72,
+   "frame_data_offset": 76,
+   "bytes_per_pixel": 0.325,
+   "frame_sizes": [
+    1170
+   ],
+   "palette": [
+    240,
+    243,
+    4862,
+    4863,
+    8951,
+    4598,
+    22015,
+    44031,
+    39423,
+    13567,
+    17919,
+    61183,
+    65535,
+    26367,
+    56831,
+    30719,
+    22271,
+    26623,
+    30975,
+    48127,
+    52479,
+    39679,
+    43775,
+    35071,
+    48383,
+    503,
+    241,
+    244,
+    502
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 15,
+  "name": "splashSP.spt",
+  "size": 1246,
+  "offset": 49133,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 60,
+   "height": 60,
+   "n_colours": 29,
+   "frame_table_offset": 72,
+   "frame_data_offset": 76,
+   "bytes_per_pixel": 0.325,
+   "frame_sizes": [
+    1170
+   ],
+   "palette": [
+    240,
+    243,
+    4862,
+    4863,
+    8951,
+    4598,
+    22015,
+    44031,
+    39423,
+    13567,
+    17919,
+    61183,
+    65535,
+    26367,
+    56831,
+    30719,
+    22271,
+    26623,
+    30975,
+    48127,
+    52479,
+    39679,
+    43775,
+    35071,
+    48383,
+    503,
+    241,
+    244,
+    502
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 16,
+  "name": "eni0.spt",
+  "size": 211,
+  "offset": 50379,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 72,
+   "height": 10,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.24861111111111112,
+   "frame_sizes": [
+    179
+   ],
+   "palette": [
+    3855,
+    40187,
+    44540,
+    48637,
+    52989,
+    57086,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 17,
+  "name": "eni1.spt",
+  "size": 201,
+  "offset": 50590,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 68,
+   "height": 10,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.2485294117647059,
+   "frame_sizes": [
+    169
+   ],
+   "palette": [
+    39420,
+    3855,
+    43773,
+    48125,
+    52478,
+    56830,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 18,
+  "name": "eni2.spt",
+  "size": 233,
+  "offset": 50791,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 80,
+   "height": 10,
+   "n_colours": 10,
+   "frame_table_offset": 34,
+   "frame_data_offset": 38,
+   "bytes_per_pixel": 0.24375,
+   "frame_sizes": [
+    195
+   ],
+   "palette": [
+    18931,
+    3855,
+    23284,
+    27382,
+    35831,
+    40184,
+    52731,
+    57085,
+    57086,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 19,
+  "name": "eni3.spt",
+  "size": 360,
+  "offset": 51024,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 140,
+   "height": 10,
+   "n_colours": 10,
+   "frame_table_offset": 34,
+   "frame_data_offset": 38,
+   "bytes_per_pixel": 0.23,
+   "frame_sizes": [
+    322
+   ],
+   "palette": [
+    37118,
+    3855,
+    41470,
+    41983,
+    46591,
+    51199,
+    55551,
+    56063,
+    60671,
+    65279
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 20,
+  "name": "eni4.spt",
+  "size": 310,
+  "offset": 51384,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 114,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.23684210526315788,
+   "frame_sizes": [
+    270
+   ],
+   "palette": [
+    61941,
+    3855,
+    62198,
+    62711,
+    63224,
+    63482,
+    63995,
+    64252,
+    64765,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 21,
+  "name": "eni5.spt",
+  "size": 363,
+  "offset": 51694,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 142,
+   "height": 10,
+   "n_colours": 9,
+   "frame_table_offset": 32,
+   "frame_data_offset": 36,
+   "bytes_per_pixel": 0.23028169014084507,
+   "frame_sizes": [
+    327
+   ],
+   "palette": [
+    1023,
+    3855,
+    5375,
+    14079,
+    30975,
+    35583,
+    52735,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 22,
+  "name": "eni6.spt",
+  "size": 354,
+  "offset": 52057,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 134,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.23432835820895523,
+   "frame_sizes": [
+    314
+   ],
+   "palette": [
+    61951,
+    3855,
+    62207,
+    62719,
+    63231,
+    63487,
+    63999,
+    64255,
+    64767,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 23,
+  "name": "eni7.spt",
+  "size": 265,
+  "offset": 52411,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 100,
+   "height": 10,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.233,
+   "frame_sizes": [
+    233
+   ],
+   "palette": [
+    56059,
+    3855,
+    60412,
+    60669,
+    60926,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 24,
+  "name": "eni8.spt",
+  "size": 310,
+  "offset": 52676,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 120,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.23,
+   "frame_sizes": [
+    276
+   ],
+   "palette": [
+    62973,
+    3855,
+    63230,
+    63742,
+    64254,
+    64510,
+    64767,
+    65279
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 25,
+  "name": "eni9.spt",
+  "size": 233,
+  "offset": 52986,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 88,
+   "height": 10,
+   "n_colours": 10,
+   "frame_table_offset": 34,
+   "frame_data_offset": 38,
+   "bytes_per_pixel": 0.2215909090909091,
+   "frame_sizes": [
+    195
+   ],
+   "palette": [
+    255,
+    3855,
+    4607,
+    13311,
+    22015,
+    30719,
+    35071,
+    43775,
+    52735,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 26,
+  "name": "eni10.spt",
+  "size": 383,
+  "offset": 53219,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 156,
+   "height": 10,
+   "n_colours": 10,
+   "frame_table_offset": 34,
+   "frame_data_offset": 38,
+   "bytes_per_pixel": 0.22115384615384615,
+   "frame_sizes": [
+    345
+   ],
+   "palette": [
+    59889,
+    3855,
+    60146,
+    64244,
+    64502,
+    64759,
+    65017,
+    65018,
+    65276,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 27,
+  "name": "fri0.spt",
+  "size": 270,
+  "offset": 53602,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 93,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.2537634408602151,
+   "frame_sizes": [
+    236
+   ],
+   "palette": [
+    40187,
+    3855,
+    44540,
+    48637,
+    52989,
+    57086,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 28,
+  "name": "fri1.spt",
+  "size": 203,
+  "offset": 53872,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.2640625,
+   "frame_sizes": [
+    169
+   ],
+   "palette": [
+    3855,
+    39420,
+    43773,
+    48125,
+    52478,
+    56830,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 29,
+  "name": "fri2.spt",
+  "size": 234,
+  "offset": 54075,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 75,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25866666666666666,
+   "frame_sizes": [
+    194
+   ],
+   "palette": [
+    18931,
+    3855,
+    23284,
+    27382,
+    35831,
+    40184,
+    44538,
+    52731,
+    57085,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 30,
+  "name": "fri3.spt",
+  "size": 390,
+  "offset": 54309,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 142,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.24647887323943662,
+   "frame_sizes": [
+    350
+   ],
+   "palette": [
+    37118,
+    3855,
+    41470,
+    41983,
+    46591,
+    51199,
+    55551,
+    56063,
+    60671,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 31,
+  "name": "fri4.spt",
+  "size": 431,
+  "offset": 54699,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 152,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.21436403508771928,
+   "frame_sizes": [
+    391
+   ],
+   "palette": [
+    3855,
+    61941,
+    62198,
+    62711,
+    63224,
+    63482,
+    63995,
+    64252,
+    64765,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 32,
+  "name": "fri5.spt",
+  "size": 387,
+  "offset": 55130,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 139,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.20803357314148682,
+   "frame_sizes": [
+    347
+   ],
+   "palette": [
+    3855,
+    1023,
+    5375,
+    14079,
+    22527,
+    30975,
+    35583,
+    44031,
+    52735,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 33,
+  "name": "fri6.spt",
+  "size": 377,
+  "offset": 55517,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 130,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.21602564102564104,
+   "frame_sizes": [
+    337
+   ],
+   "palette": [
+    3855,
+    61951,
+    62207,
+    62719,
+    63231,
+    63487,
+    63999,
+    64255,
+    64767,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 34,
+  "name": "fri7.spt",
+  "size": 577,
+  "offset": 55894,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 160,
+   "height": 24,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.14192708333333334,
+   "frame_sizes": [
+    545
+   ],
+   "palette": [
+    3855,
+    56059,
+    60412,
+    60669,
+    60926,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 35,
+  "name": "fri8.spt",
+  "size": 537,
+  "offset": 56471,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 145,
+   "height": 26,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.13183023872679045,
+   "frame_sizes": [
+    497
+   ],
+   "palette": [
+    3855,
+    62973,
+    63230,
+    63486,
+    63742,
+    64254,
+    64510,
+    64767,
+    65023,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 36,
+  "name": "fri9.spt",
+  "size": 403,
+  "offset": 57008,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 149,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.20302013422818793,
+   "frame_sizes": [
+    363
+   ],
+   "palette": [
+    3855,
+    255,
+    4607,
+    13311,
+    22015,
+    30719,
+    35071,
+    43775,
+    52479,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 37,
+  "name": "fri10.spt",
+  "size": 587,
+  "offset": 57411,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 106,
+   "height": 26,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.19847605224963716,
+   "frame_sizes": [
+    547
+   ],
+   "palette": [
+    3855,
+    59889,
+    60146,
+    64244,
+    64502,
+    64759,
+    65017,
+    65018,
+    65276,
+    65534,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 38,
+  "name": "dei0.spt",
+  "size": 206,
+  "offset": 57998,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 67,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.25671641791044775,
+   "frame_sizes": [
+    172
+   ],
+   "palette": [
+    3855,
+    40187,
+    44540,
+    48637,
+    52989,
+    57086,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 39,
+  "name": "dei1.spt",
+  "size": 241,
+  "offset": 58204,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 77,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.2688311688311688,
+   "frame_sizes": [
+    207
+   ],
+   "palette": [
+    39420,
+    3855,
+    43773,
+    48125,
+    52478,
+    56830,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 40,
+  "name": "dei2.spt",
+  "size": 234,
+  "offset": 58445,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 75,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25866666666666666,
+   "frame_sizes": [
+    194
+   ],
+   "palette": [
+    18931,
+    3855,
+    23284,
+    27382,
+    35831,
+    40184,
+    44538,
+    52731,
+    57085,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 41,
+  "name": "dei3.spt",
+  "size": 353,
+  "offset": 58679,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 120,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.2608333333333333,
+   "frame_sizes": [
+    313
+   ],
+   "palette": [
+    37118,
+    3855,
+    41470,
+    41983,
+    46591,
+    51199,
+    55551,
+    56063,
+    60671,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 42,
+  "name": "dei4.spt",
+  "size": 513,
+  "offset": 59032,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 90,
+   "height": 24,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.21898148148148147,
+   "frame_sizes": [
+    473
+   ],
+   "palette": [
+    3855,
+    61941,
+    62198,
+    62711,
+    63224,
+    63482,
+    63995,
+    64252,
+    64765,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 43,
+  "name": "dei5.spt",
+  "size": 406,
+  "offset": 59545,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 143,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25594405594405595,
+   "frame_sizes": [
+    366
+   ],
+   "palette": [
+    1023,
+    3855,
+    5375,
+    14079,
+    22527,
+    30975,
+    35583,
+    44031,
+    52735,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 44,
+  "name": "dei6.spt",
+  "size": 380,
+  "offset": 59951,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 132,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25757575757575757,
+   "frame_sizes": [
+    340
+   ],
+   "palette": [
+    61951,
+    3855,
+    62207,
+    62719,
+    63231,
+    63487,
+    63999,
+    64255,
+    64767,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 45,
+  "name": "dei7.spt",
+  "size": 446,
+  "offset": 60331,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 160,
+   "height": 13,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.19903846153846153,
+   "frame_sizes": [
+    414
+   ],
+   "palette": [
+    3855,
+    56059,
+    60412,
+    60669,
+    60926,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 46,
+  "name": "dei8.spt",
+  "size": 322,
+  "offset": 60777,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 114,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.24736842105263157,
+   "frame_sizes": [
+    282
+   ],
+   "palette": [
+    62973,
+    3855,
+    63230,
+    63486,
+    63742,
+    64254,
+    64510,
+    64767,
+    65023,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 47,
+  "name": "dei9.spt",
+  "size": 468,
+  "offset": 61099,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 127,
+   "height": 24,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.14041994750656167,
+   "frame_sizes": [
+    428
+   ],
+   "palette": [
+    3855,
+    255,
+    4607,
+    13311,
+    22015,
+    30719,
+    35071,
+    43775,
+    52479,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 48,
+  "name": "dei10.spt",
+  "size": 454,
+  "offset": 61567,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 172,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.24069767441860465,
+   "frame_sizes": [
+    414
+   ],
+   "palette": [
+    59889,
+    3855,
+    60146,
+    64244,
+    64502,
+    64759,
+    65017,
+    65018,
+    65276,
+    65534,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 49,
+  "name": "esi0.spt",
+  "size": 221,
+  "offset": 62021,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 77,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.24285714285714285,
+   "frame_sizes": [
+    187
+   ],
+   "palette": [
+    40187,
+    3855,
+    44540,
+    48637,
+    52989,
+    57086,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 50,
+  "name": "esi1.spt",
+  "size": 287,
+  "offset": 62242,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 103,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.24563106796116504,
+   "frame_sizes": [
+    253
+   ],
+   "palette": [
+    39420,
+    3855,
+    43773,
+    48125,
+    52478,
+    56830,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 51,
+  "name": "esi2.spt",
+  "size": 204,
+  "offset": 62529,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 62,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.22043010752688172,
+   "frame_sizes": [
+    164
+   ],
+   "palette": [
+    3855,
+    18931,
+    23284,
+    27382,
+    35831,
+    40184,
+    44538,
+    52731,
+    57085,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 52,
+  "name": "esi3.spt",
+  "size": 402,
+  "offset": 62733,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 139,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.260431654676259,
+   "frame_sizes": [
+    362
+   ],
+   "palette": [
+    37118,
+    3855,
+    41470,
+    41983,
+    46591,
+    51199,
+    55551,
+    56063,
+    60671,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 53,
+  "name": "esi4.spt",
+  "size": 384,
+  "offset": 63135,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 130,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.2205128205128205,
+   "frame_sizes": [
+    344
+   ],
+   "palette": [
+    3855,
+    61941,
+    62198,
+    62711,
+    63224,
+    63482,
+    63995,
+    64252,
+    64765,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 54,
+  "name": "esi5.spt",
+  "size": 399,
+  "offset": 63519,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 139,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.21522781774580335,
+   "frame_sizes": [
+    359
+   ],
+   "palette": [
+    3855,
+    1023,
+    5375,
+    14079,
+    22527,
+    30975,
+    35583,
+    44031,
+    52735,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 55,
+  "name": "esi6.spt",
+  "size": 486,
+  "offset": 63918,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 165,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.22525252525252526,
+   "frame_sizes": [
+    446
+   ],
+   "palette": [
+    3855,
+    61951,
+    62207,
+    62719,
+    63231,
+    63487,
+    63999,
+    64255,
+    64767,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 56,
+  "name": "esi7.spt",
+  "size": 502,
+  "offset": 64404,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 132,
+   "height": 26,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.13694638694638694,
+   "frame_sizes": [
+    470
+   ],
+   "palette": [
+    3855,
+    56059,
+    60412,
+    60669,
+    60926,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 57,
+  "name": "esi8.spt",
+  "size": 617,
+  "offset": 64906,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 132,
+   "height": 26,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.16812354312354313,
+   "frame_sizes": [
+    577
+   ],
+   "palette": [
+    3855,
+    62973,
+    63230,
+    63486,
+    63742,
+    64254,
+    64510,
+    64767,
+    65023,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 58,
+  "name": "esi9.spt",
+  "size": 465,
+  "offset": 65523,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 169,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.2514792899408284,
+   "frame_sizes": [
+    425
+   ],
+   "palette": [
+    255,
+    3855,
+    4607,
+    13311,
+    22015,
+    30719,
+    35071,
+    43775,
+    52479,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 59,
+  "name": "esi10.spt",
+  "size": 547,
+  "offset": 65988,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 106,
+   "height": 26,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.18396226415094338,
+   "frame_sizes": [
+    507
+   ],
+   "palette": [
+    3855,
+    59889,
+    60146,
+    64244,
+    64502,
+    64759,
+    65017,
+    65018,
+    65276,
+    65534,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 60,
+  "name": "iti0.spt",
+  "size": 200,
+  "offset": 66535,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.259375,
+   "frame_sizes": [
+    166
+   ],
+   "palette": [
+    3855,
+    40187,
+    44540,
+    48637,
+    52989,
+    57086,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 61,
+  "name": "iti1.spt",
+  "size": 203,
+  "offset": 66735,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 10,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.2640625,
+   "frame_sizes": [
+    169
+   ],
+   "palette": [
+    39420,
+    3855,
+    43773,
+    48125,
+    52478,
+    56830,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 62,
+  "name": "iti2.spt",
+  "size": 234,
+  "offset": 66938,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 75,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25866666666666666,
+   "frame_sizes": [
+    194
+   ],
+   "palette": [
+    18931,
+    3855,
+    23284,
+    27382,
+    35831,
+    40184,
+    44538,
+    52731,
+    57085,
+    61438,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 63,
+  "name": "iti3.spt",
+  "size": 330,
+  "offset": 67172,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 113,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25663716814159293,
+   "frame_sizes": [
+    290
+   ],
+   "palette": [
+    37118,
+    3855,
+    41470,
+    41983,
+    46591,
+    51199,
+    55551,
+    56063,
+    60671,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 64,
+  "name": "iti4.spt",
+  "size": 355,
+  "offset": 67502,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 118,
+   "height": 12,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.22245762711864406,
+   "frame_sizes": [
+    315
+   ],
+   "palette": [
+    3855,
+    61941,
+    62198,
+    62711,
+    63224,
+    63482,
+    63995,
+    64252,
+    64765,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 65,
+  "name": "iti5.spt",
+  "size": 389,
+  "offset": 67857,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 139,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.25107913669064746,
+   "frame_sizes": [
+    349
+   ],
+   "palette": [
+    1023,
+    3855,
+    5375,
+    14079,
+    22527,
+    30975,
+    35583,
+    44031,
+    52735,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 66,
+  "name": "iti6.spt",
+  "size": 511,
+  "offset": 68246,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 90,
+   "height": 24,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.21805555555555556,
+   "frame_sizes": [
+    471
+   ],
+   "palette": [
+    3855,
+    61951,
+    62207,
+    62719,
+    63231,
+    63487,
+    63999,
+    64255,
+    64767,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 67,
+  "name": "iti7.spt",
+  "size": 545,
+  "offset": 68757,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 158,
+   "height": 26,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.12487828627069134,
+   "frame_sizes": [
+    513
+   ],
+   "palette": [
+    3855,
+    56059,
+    60412,
+    60669,
+    60926,
+    65278,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 68,
+  "name": "iti8.spt",
+  "size": 692,
+  "offset": 69302,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 158,
+   "height": 24,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.1719409282700422,
+   "frame_sizes": [
+    652
+   ],
+   "palette": [
+    3855,
+    62973,
+    63230,
+    63486,
+    63742,
+    64254,
+    64510,
+    64767,
+    65023,
+    65279,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 69,
+  "name": "iti9.spt",
+  "size": 455,
+  "offset": 69994,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 169,
+   "height": 10,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.2455621301775148,
+   "frame_sizes": [
+    415
+   ],
+   "palette": [
+    255,
+    3855,
+    4607,
+    13311,
+    22015,
+    30719,
+    35071,
+    43775,
+    52479,
+    61183,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 70,
+  "name": "iti10.spt",
+  "size": 544,
+  "offset": 70449,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 119,
+   "height": 24,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.17647058823529413,
+   "frame_sizes": [
+    504
+   ],
+   "palette": [
+    59889,
+    3855,
+    60146,
+    64244,
+    64502,
+    64759,
+    65017,
+    65018,
+    65276,
+    65534,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 71,
+  "name": "shield.spt",
+  "size": 2912,
+  "offset": 70993,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 12,
+   "width": 18,
+   "height": 18,
+   "n_colours": 72,
+   "frame_table_offset": 164,
+   "frame_data_offset": 212,
+   "bytes_per_pixel": 0.6944444444444444,
+   "frame_sizes": [
+    210,
+    222,
+    231,
+    237,
+    235,
+    215,
+    210,
+    222
+   ],
+   "palette": [
+    18176,
+    240,
+    4850,
+    13556,
+    22262,
+    17909,
+    13299,
+    4593,
+    8946,
+    35321,
+    44027,
+    48380,
+    26615,
+    17652,
+    497,
+    17908,
+    39674,
+    57086,
+    44026,
+    30968,
+    22005,
+    9203,
+    31224,
+    39417,
+    13555,
+    44540,
+    35578,
+    39931,
+    48637,
+    44284,
+    48636,
+    22519,
+    52733,
+    57343,
+    26871,
+    22518,
+    18165,
+    53246,
+    52732,
+    31225,
+    61439,
+    52989,
+    53247,
+    31481,
+    52990,
+    44541,
+    35577,
+    26872,
+    40187,
+    48893,
+    39930,
+    18166,
+    9202,
+    4849,
+    496,
+    26614,
+    22261,
+    43770,
+    56829,
+    48894,
+    65535,
+    26358,
+    57342,
+    35834,
+    35064,
+    35320,
+    27128,
+    44283,
+    61182,
+    61438,
+    30967,
+    30711
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 72,
+  "name": "tele.spt",
+  "size": 2042,
+  "offset": 73905,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 12,
+   "width": 18,
+   "height": 18,
+   "n_colours": 25,
+   "frame_table_offset": 70,
+   "frame_data_offset": 118,
+   "bytes_per_pixel": 0.4948559670781893,
+   "frame_sizes": [
+    178,
+    254,
+    222,
+    154,
+    74,
+    106,
+    130,
+    252
+   ],
+   "palette": [
+    6144,
+    240,
+    16630,
+    16631,
+    37118,
+    37119,
+    12533,
+    20727,
+    4338,
+    28923,
+    33020,
+    24825,
+    37117,
+    241,
+    12532,
+    33021,
+    8434,
+    20728,
+    24826,
+    20729,
+    4337,
+    8435,
+    28924,
+    8436,
+    28922
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 73,
+  "name": "tunnel.spt",
+  "size": 2600,
+  "offset": 75947,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 12,
+   "width": 18,
+   "height": 18,
+   "n_colours": 108,
+   "frame_table_offset": 236,
+   "frame_data_offset": 284,
+   "bytes_per_pixel": 0.595679012345679,
+   "frame_sizes": [
+    193,
+    201,
+    204,
+    191,
+    189,
+    180,
+    193,
+    201
+   ],
+   "palette": [
+    27392,
+    240,
+    5105,
+    9202,
+    4849,
+    4593,
+    26869,
+    35831,
+    35830,
+    18163,
+    8946,
+    35064,
+    56829,
+    61438,
+    52475,
+    30966,
+    496,
+    9457,
+    44026,
+    52732,
+    65535,
+    65534,
+    52731,
+    23028,
+    18419,
+    13810,
+    14066,
+    36087,
+    57084,
+    57340,
+    44792,
+    31989,
+    18931,
+    27381,
+    35832,
+    44282,
+    57085,
+    44281,
+    31477,
+    18675,
+    9714,
+    14322,
+    27126,
+    48635,
+    61182,
+    27125,
+    14579,
+    18676,
+    35575,
+    39928,
+    39929,
+    31479,
+    4848,
+    23029,
+    22772,
+    22260,
+    31734,
+    9458,
+    17907,
+    22005,
+    30711,
+    48123,
+    61437,
+    13555,
+    14323,
+    40184,
+    48122,
+    18164,
+    9201,
+    61181,
+    40183,
+    14067,
+    44537,
+    36086,
+    23284,
+    31478,
+    48379,
+    48378,
+    39672,
+    43770,
+    52476,
+    53242,
+    18420,
+    44025,
+    48634,
+    22517,
+    13299,
+    26614,
+    8945,
+    13811,
+    22773,
+    13554,
+    56828,
+    48890,
+    35319,
+    26870,
+    26358,
+    26613,
+    30967,
+    44024,
+    39417,
+    31733,
+    17652,
+    17651,
+    17908,
+    44793,
+    32246,
+    31990
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 74,
+  "name": "window.spt",
+  "size": 1675,
+  "offset": 78547,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 13,
+   "width": 22,
+   "height": 22,
+   "n_colours": 8,
+   "frame_table_offset": 36,
+   "frame_data_offset": 88,
+   "bytes_per_pixel": 0.25222504767959314,
+   "frame_sizes": [
+    22,
+    63,
+    135,
+    113,
+    388,
+    100,
+    388,
+    113
+   ],
+   "palette": [
+    1794,
+    3855,
+    17138,
+    30197,
+    64507,
+    65535,
+    65021,
+    240
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 75,
+  "name": "Boost.spt",
+  "size": 4554,
+  "offset": 80222,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 52,
+   "width": 46,
+   "height": 14,
+   "n_colours": 16,
+   "frame_table_offset": 52,
+   "frame_data_offset": 260,
+   "bytes_per_pixel": 0.1282250358337315,
+   "frame_sizes": [
+    63,
+    66,
+    69,
+    69,
+    69,
+    69,
+    72,
+    72
+   ],
+   "palette": [
+    3840,
+    3855,
+    64507,
+    8443,
+    12539,
+    12540,
+    16636,
+    20732,
+    20733,
+    24829,
+    28925,
+    28926,
+    33022,
+    37118,
+    37119,
+    41215
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 76,
+  "name": "Health_Bold.spt",
+  "size": 133,
+  "offset": 84776,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 45,
+   "height": 11,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.22424242424242424,
+   "frame_sizes": [
+    111
+   ],
+   "palette": [
+    3855,
+    64507
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 77,
+  "name": "clock.spt",
+  "size": 1229,
+  "offset": 84909,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 9,
+   "width": 22,
+   "height": 22,
+   "n_colours": 12,
+   "frame_table_offset": 44,
+   "frame_data_offset": 80,
+   "bytes_per_pixel": 0.26377410468319556,
+   "frame_sizes": [
+    151,
+    149,
+    142,
+    136,
+    133,
+    127,
+    113,
+    105
+   ],
+   "palette": [
+    2816,
+    3855,
+    64507,
+    240,
+    65535,
+    30711,
+    35064,
+    61182,
+    56829,
+    39417,
+    43770,
+    52476
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 78,
+  "name": "health_normal.spt",
+  "size": 11610,
+  "offset": 86138,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 65,
+   "width": 43,
+   "height": 9,
+   "n_colours": 40,
+   "frame_table_offset": 100,
+   "frame_data_offset": 360,
+   "bytes_per_pixel": 0.4472271914132379,
+   "frame_sizes": [
+    113,
+    118,
+    118,
+    123,
+    123,
+    128,
+    123,
+    128
+   ],
+   "palette": [
+    9987,
+    3855,
+    64507,
+    240,
+    1520,
+    2544,
+    4080,
+    8177,
+    6641,
+    12274,
+    16371,
+    10738,
+    20468,
+    24565,
+    14835,
+    28662,
+    28663,
+    32759,
+    18931,
+    32760,
+    18932,
+    36856,
+    36857,
+    40953,
+    23028,
+    40954,
+    23029,
+    45050,
+    45051,
+    49147,
+    27125,
+    49148,
+    27126,
+    53244,
+    53245,
+    57341,
+    31222,
+    57342,
+    31223,
+    61439
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 79,
+  "name": "numbers.spt",
+  "size": 150,
+  "offset": 97748,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 10,
+   "width": 6,
+   "height": 5,
+   "n_colours": 3,
+   "frame_table_offset": 26,
+   "frame_data_offset": 66,
+   "bytes_per_pixel": 0.28,
+   "frame_sizes": [
+    9,
+    11,
+    6,
+    7,
+    10,
+    7,
+    8,
+    9
+   ],
+   "palette": [
+    512,
+    65535,
+    3855
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 80,
+  "name": "123.spt",
+  "size": 121,
+  "offset": 97898,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 38,
+   "height": 8,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.3256578947368421,
+   "frame_sizes": [
+    99
+   ],
+   "palette": [
+    65535,
+    5872
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 81,
+  "name": "low_abc.spt",
+  "size": 118,
+  "offset": 98019,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 38,
+   "height": 8,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.3157894736842105,
+   "frame_sizes": [
+    96
+   ],
+   "palette": [
+    65535,
+    5872
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 82,
+  "name": "autocomplete_abc.spt",
+  "size": 127,
+  "offset": 98137,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 38,
+   "height": 8,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.34539473684210525,
+   "frame_sizes": [
+    105
+   ],
+   "palette": [
+    65535,
+    5872
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 83,
+  "name": "upper_abc.spt",
+  "size": 125,
+  "offset": 98264,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 38,
+   "height": 8,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.33881578947368424,
+   "frame_sizes": [
+    103
+   ],
+   "palette": [
+    65535,
+    5872
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 84,
+  "name": "life.spt",
+  "size": 193,
+  "offset": 98389,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 56,
+   "height": 17,
+   "n_colours": 4,
+   "frame_table_offset": 22,
+   "frame_data_offset": 26,
+   "bytes_per_pixel": 0.17542016806722688,
+   "frame_sizes": [
+    167
+   ],
+   "palette": [
+    3855,
+    65535,
+    26358,
+    240
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 85,
+  "name": "fatNumbers.spt",
+  "size": 447,
+  "offset": 98582,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 10,
+   "width": 10,
+   "height": 9,
+   "n_colours": 3,
+   "frame_table_offset": 26,
+   "frame_data_offset": 66,
+   "bytes_per_pixel": 0.42333333333333334,
+   "frame_sizes": [
+    49,
+    33,
+    33,
+    33,
+    48,
+    33,
+    37,
+    37
+   ],
+   "palette": [
+    516,
+    3855,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 86,
+  "name": "bigFatNumbers.spt",
+  "size": 770,
+  "offset": 99029,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 6,
+   "n_frames": 10,
+   "width": 15,
+   "height": 14,
+   "n_colours": 3,
+   "frame_table_offset": 26,
+   "frame_data_offset": 66,
+   "bytes_per_pixel": 0.3352380952380952,
+   "frame_sizes": [
+    83,
+    66,
+    64,
+    59,
+    85,
+    64,
+    67,
+    72
+   ],
+   "palette": [
+    519,
+    3855,
+    65535
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 87,
+  "name": "evolver_bar-empty.spt",
+  "size": 37,
+  "offset": 99799,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 93,
+   "height": 4,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.04032258064516129,
+   "frame_sizes": [
+    15
+   ],
+   "palette": [
+    3855,
+    10480
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz01",
+  "archive_name": "6R45-ZZ01.PAK",
+  "archive_index": 1,
+  "index": 88,
+  "name": "evolver_bar-full.spt",
+  "size": 41,
+  "offset": 99836,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 93,
+   "height": 4,
+   "n_colours": 4,
+   "frame_table_offset": 22,
+   "frame_data_offset": 26,
+   "bytes_per_pixel": 0.04032258064516129,
+   "frame_sizes": [
+    15
+   ],
+   "palette": [
+    3855,
+    10480,
+    36087,
+    23795
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 0,
+  "name": "intro13.txt",
+  "size": 2182,
+  "offset": 10997,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 1,
+  "name": "intro6.txt",
+  "size": 2086,
+  "offset": 13179,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 2,
+  "name": "intro12.txt",
+  "size": 2252,
+  "offset": 15265,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 3,
+  "name": "intro11.txt",
+  "size": 2202,
+  "offset": 17517,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 4,
+  "name": "intro5.txt",
+  "size": 2014,
+  "offset": 19719,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 5,
+  "name": "intro4.txt",
+  "size": 2150,
+  "offset": 21733,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 6,
+  "name": "intro3.txt",
+  "size": 2892,
+  "offset": 23883,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 7,
+  "name": "intro2.txt",
+  "size": 2363,
+  "offset": 26775,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 8,
+  "name": "intro1.txt",
+  "size": 1463,
+  "offset": 29138,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 9,
+  "name": "intro18.DAT",
+  "size": 159,
+  "offset": 30601,
+  "kind": "level data",
+  "dat": {
+   "size": 159,
+   "head": "0c020c00000768010a1428500000d007"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 10,
+  "name": "intro17.DAT",
+  "size": 173,
+  "offset": 30760,
+  "kind": "level data",
+  "dat": {
+   "size": 173,
+   "head": "0c020c02000701020401080768010a14"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 11,
+  "name": "intro16.DAT",
+  "size": 168,
+  "offset": 30933,
+  "kind": "level data",
+  "dat": {
+   "size": 168,
+   "head": "08020805000101040301040401040501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 12,
+  "name": "intro15.DAT",
+  "size": 174,
+  "offset": 31101,
+  "kind": "level data",
+  "dat": {
+   "size": 174,
+   "head": "08020806000101040201040301040401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 13,
+  "name": "intro14.DAT",
+  "size": 154,
+  "offset": 31275,
+  "kind": "level data",
+  "dat": {
+   "size": 154,
+   "head": "08020803000501010101040601060668"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 14,
+  "name": "intro13.DAT",
+  "size": 185,
+  "offset": 31429,
+  "kind": "level data",
+  "dat": {
+   "size": 185,
+   "head": "08020805000301020501020301040501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 15,
+  "name": "intro12.DAT",
+  "size": 167,
+  "offset": 31614,
+  "kind": "level data",
+  "dat": {
+   "size": 167,
+   "head": "08020802000501050201070668010a14"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 16,
+  "name": "intro11.DAT",
+  "size": 159,
+  "offset": 31781,
+  "kind": "level data",
+  "dat": {
+   "size": 159,
+   "head": "08020803000401040601010101060668"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 17,
+  "name": "intro10.DAT",
+  "size": 144,
+  "offset": 31940,
+  "kind": "level data",
+  "dat": {
+   "size": 144,
+   "head": "08020801000401040668010a14285000"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 18,
+  "name": "intro8.DAT",
+  "size": 136,
+  "offset": 32084,
+  "kind": "level data",
+  "dat": {
+   "size": 136,
+   "head": "08020800000668010a1428500000d007"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 19,
+  "name": "intro6.DAT",
+  "size": 152,
+  "offset": 32220,
+  "kind": "level data",
+  "dat": {
+   "size": 152,
+   "head": "08020800000668010a1428500000d007"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 20,
+  "name": "intro5.DAT",
+  "size": 153,
+  "offset": 32372,
+  "kind": "level data",
+  "dat": {
+   "size": 153,
+   "head": "08020800000668010a1428500000d007"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 21,
+  "name": "intro4.DAT",
+  "size": 154,
+  "offset": 32525,
+  "kind": "level data",
+  "dat": {
+   "size": 154,
+   "head": "08020800000668010a1428500000d007"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 22,
+  "name": "intro3.DAT",
+  "size": 157,
+  "offset": 32679,
+  "kind": "level data",
+  "dat": {
+   "size": 157,
+   "head": "08020801000101060668010a14285000"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 23,
+  "name": "intro2.DAT",
+  "size": 162,
+  "offset": 32836,
+  "kind": "level data",
+  "dat": {
+   "size": 162,
+   "head": "08020802000201060101010668010a14"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 24,
+  "name": "intro1.DAT",
+  "size": 154,
+  "offset": 32998,
+  "kind": "level data",
+  "dat": {
+   "size": 154,
+   "head": "08020803000401010601050101060668"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 25,
+  "name": "level1.txt",
+  "size": 734,
+  "offset": 33152,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 26,
+  "name": "level1.dat",
+  "size": 287,
+  "offset": 33886,
+  "kind": "level data",
+  "dat": {
+   "size": 287,
+   "head": "1002100a000a01010001040e01090001"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 27,
+  "name": "levelDefs.txt",
+  "size": 2075,
+  "offset": 34173,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 28,
+  "name": "intro8.txt",
+  "size": 2224,
+  "offset": 36248,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 29,
+  "name": "intro10.txt",
+  "size": 2069,
+  "offset": 38472,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 30,
+  "name": "intro14.txt",
+  "size": 2473,
+  "offset": 40541,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 31,
+  "name": "intro18.txt",
+  "size": 2253,
+  "offset": 43014,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 32,
+  "name": "intro3.spt",
+  "size": 176,
+  "offset": 45267,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 33,
+  "name": "intro2.spt",
+  "size": 176,
+  "offset": 45443,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 34,
+  "name": "intro11.spt",
+  "size": 176,
+  "offset": 45619,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 35,
+  "name": "intro12.spt",
+  "size": 176,
+  "offset": 45795,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 36,
+  "name": "intro13.spt",
+  "size": 176,
+  "offset": 45971,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 37,
+  "name": "intro14.spt",
+  "size": 176,
+  "offset": 46147,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 38,
+  "name": "intro15.spt",
+  "size": 176,
+  "offset": 46323,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 39,
+  "name": "intro16.spt",
+  "size": 176,
+  "offset": 46499,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 40,
+  "name": "intro17.spt",
+  "size": 280,
+  "offset": 46675,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 12,
+   "height": 12,
+   "n_colours": 59,
+   "frame_table_offset": 132,
+   "frame_data_offset": 136,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    144
+   ],
+   "palette": [
+    26870,
+    26871,
+    26615,
+    26360,
+    26361,
+    26106,
+    25850,
+    25595,
+    25340,
+    25085,
+    25086,
+    24830,
+    26105,
+    26869,
+    26359,
+    25084,
+    26614,
+    26104,
+    25849,
+    25594,
+    25339,
+    24829,
+    26868,
+    26358,
+    25083,
+    26613,
+    26103,
+    25848,
+    25593,
+    25338,
+    24828,
+    26867,
+    26612,
+    26357,
+    25082,
+    26102,
+    25847,
+    25592,
+    25337,
+    24827,
+    26866,
+    26611,
+    26356,
+    25336,
+    25081,
+    26101,
+    25846,
+    25591,
+    29177,
+    28922,
+    26865,
+    26610,
+    26355,
+    25335,
+    25080,
+    26100,
+    25845,
+    25590,
+    28921
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 41,
+  "name": "intro18.spt",
+  "size": 276,
+  "offset": 46955,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 12,
+   "height": 12,
+   "n_colours": 60,
+   "frame_table_offset": 134,
+   "frame_data_offset": 138,
+   "bytes_per_pixel": 0.9583333333333334,
+   "frame_sizes": [
+    138
+   ],
+   "palette": [
+    26870,
+    26871,
+    26615,
+    26360,
+    26361,
+    26106,
+    25850,
+    25595,
+    25340,
+    25085,
+    25086,
+    24830,
+    26105,
+    26869,
+    45310,
+    25084,
+    26614,
+    26359,
+    26104,
+    25849,
+    25339,
+    24829,
+    26868,
+    26358,
+    25594,
+    25083,
+    26613,
+    26103,
+    25593,
+    25338,
+    24828,
+    26867,
+    26612,
+    26357,
+    25848,
+    25082,
+    25847,
+    25592,
+    25337,
+    24827,
+    26866,
+    26611,
+    26356,
+    26102,
+    25336,
+    25081,
+    29177,
+    28922,
+    26865,
+    26610,
+    26355,
+    26101,
+    25846,
+    25591,
+    25335,
+    25080,
+    26100,
+    25845,
+    25590,
+    28921
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 42,
+  "name": "level-01.DAT",
+  "size": 201,
+  "offset": 47231,
+  "kind": "level data",
+  "dat": {
+   "size": 201,
+   "head": "1802180b000c01070f01071101090b01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 43,
+  "name": "level-02.DAT",
+  "size": 229,
+  "offset": 47432,
+  "kind": "level data",
+  "dat": {
+   "size": 229,
+   "head": "1002100a000701040801010001020301"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 44,
+  "name": "level-03.DAT",
+  "size": 311,
+  "offset": 47661,
+  "kind": "level data",
+  "dat": {
+   "size": 311,
+   "head": "10021014000301020701040c01080501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 45,
+  "name": "level-04.DAT",
+  "size": 318,
+  "offset": 47972,
+  "kind": "level data",
+  "dat": {
+   "size": 318,
+   "head": "1002100c000a01010001040e01090001"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 46,
+  "name": "level-05.DAT",
+  "size": 383,
+  "offset": 48290,
+  "kind": "level data",
+  "dat": {
+   "size": 383,
+   "head": "1802180b000a01030c01030101041501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 47,
+  "name": "bonus_01.DAT",
+  "size": 445,
+  "offset": 48673,
+  "kind": "level data",
+  "dat": {
+   "size": 445,
+   "head": "20022011000d01041301041901040401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 48,
+  "name": "level-06_boss1.DAT",
+  "size": 676,
+  "offset": 49118,
+  "kind": "level data",
+  "dat": {
+   "size": 676,
+   "head": "20022010001f01021101050901061d01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 49,
+  "name": "level-01.txt",
+  "size": 630,
+  "offset": 49794,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 50,
+  "name": "level-02.txt",
+  "size": 636,
+  "offset": 50424,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 51,
+  "name": "level-03.txt",
+  "size": 1062,
+  "offset": 51060,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 52,
+  "name": "level-04.txt",
+  "size": 998,
+  "offset": 52122,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 53,
+  "name": "level-05.txt",
+  "size": 637,
+  "offset": 53120,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 54,
+  "name": "bonus_01.txt",
+  "size": 472,
+  "offset": 53757,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 55,
+  "name": "level-06_boss1.txt",
+  "size": 764,
+  "offset": 54229,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 56,
+  "name": "level-01.spt",
+  "size": 203,
+  "offset": 54993,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 24,
+   "height": 24,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.2517361111111111,
+   "frame_sizes": [
+    145
+   ],
+   "palette": [
+    45808,
+    41968,
+    38384,
+    34544,
+    30448,
+    26864,
+    23024,
+    39920,
+    15344,
+    54521,
+    15600,
+    61695,
+    11760,
+    4080,
+    43507,
+    50934,
+    58108,
+    7920,
+    19184,
+    26608
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 57,
+  "name": "level-02.spt",
+  "size": 89,
+  "offset": 55196,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 16,
+   "height": 16,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.19140625,
+   "frame_sizes": [
+    49
+   ],
+   "palette": [
+    39920,
+    45808,
+    38128,
+    34544,
+    26608,
+    19184,
+    15600,
+    7920,
+    4080,
+    58108,
+    26864
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 58,
+  "name": "level-03.spt",
+  "size": 107,
+  "offset": 55285,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 16,
+   "height": 16,
+   "n_colours": 12,
+   "frame_table_offset": 38,
+   "frame_data_offset": 42,
+   "bytes_per_pixel": 0.25390625,
+   "frame_sizes": [
+    65
+   ],
+   "palette": [
+    45808,
+    38128,
+    34544,
+    43507,
+    26608,
+    58108,
+    19184,
+    61695,
+    15600,
+    7920,
+    4080,
+    26864
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 59,
+  "name": "level-04.spt",
+  "size": 84,
+  "offset": 55392,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 16,
+   "height": 16,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.171875,
+   "frame_sizes": [
+    44
+   ],
+   "palette": [
+    45808,
+    38128,
+    34544,
+    26608,
+    43507,
+    19184,
+    58108,
+    15600,
+    7920,
+    4080,
+    26864
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 60,
+  "name": "level-05.spt",
+  "size": 140,
+  "offset": 55476,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 24,
+   "height": 24,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.1527777777777778,
+   "frame_sizes": [
+    88
+   ],
+   "palette": [
+    45808,
+    41968,
+    38384,
+    34544,
+    30448,
+    26864,
+    23024,
+    58108,
+    15344,
+    15600,
+    50934,
+    11760,
+    4080,
+    61695,
+    7920,
+    19184,
+    26608
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 61,
+  "name": "bonus_01.spt",
+  "size": 982,
+  "offset": 55616,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.908203125,
+   "frame_sizes": [
+    930
+   ],
+   "palette": [
+    2037,
+    2292,
+    2548,
+    2547,
+    2803,
+    3058,
+    3314,
+    3569,
+    3825,
+    3824,
+    4080,
+    33023,
+    16639,
+    45311,
+    24831,
+    53503,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 62,
+  "name": "level-06_boss1.spt",
+  "size": 122,
+  "offset": 56598,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 12,
+   "frame_table_offset": 38,
+   "frame_data_offset": 42,
+   "bytes_per_pixel": 0.078125,
+   "frame_sizes": [
+    80
+   ],
+   "palette": [
+    251,
+    4347,
+    4348,
+    61695,
+    8444,
+    12541,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 63,
+  "name": "level-07.DAT",
+  "size": 292,
+  "offset": 56720,
+  "kind": "level data",
+  "dat": {
+   "size": 292,
+   "head": "20022009001101110a01051601050f01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 64,
+  "name": "level-08.DAT",
+  "size": 455,
+  "offset": 57012,
+  "kind": "level data",
+  "dat": {
+   "size": 455,
+   "head": "2002200d000f010316010b0b010c0f01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 65,
+  "name": "level-09.DAT",
+  "size": 571,
+  "offset": 57467,
+  "kind": "level data",
+  "dat": {
+   "size": 571,
+   "head": "2002200d000e01041901040401080e01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 66,
+  "name": "level-10.DAT",
+  "size": 828,
+  "offset": 58038,
+  "kind": "level data",
+  "dat": {
+   "size": 828,
+   "head": "2002200e001d01070501090a010c1501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 67,
+  "name": "level-11.DAT",
+  "size": 810,
+  "offset": 58866,
+  "kind": "level data",
+  "dat": {
+   "size": 810,
+   "head": "20022014000601011e010c0c01101501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 68,
+  "name": "bonus_02.DAT",
+  "size": 658,
+  "offset": 59676,
+  "kind": "level data",
+  "dat": {
+   "size": 658,
+   "head": "20022013000d01041301041901040401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 69,
+  "name": "level-12_boss2.DAT",
+  "size": 644,
+  "offset": 60334,
+  "kind": "level data",
+  "dat": {
+   "size": 644,
+   "head": "2002200f001201070b01101601101301"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 70,
+  "name": "level-07.txt",
+  "size": 642,
+  "offset": 60978,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 71,
+  "name": "level-08.txt",
+  "size": 907,
+  "offset": 61620,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 72,
+  "name": "level-09.txt",
+  "size": 573,
+  "offset": 62527,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 73,
+  "name": "level-10.txt",
+  "size": 664,
+  "offset": 63100,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 74,
+  "name": "level-11.txt",
+  "size": 888,
+  "offset": 63764,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 75,
+  "name": "bonus_02.txt",
+  "size": 642,
+  "offset": 64652,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 76,
+  "name": "level-12_boss2.txt",
+  "size": 648,
+  "offset": 65294,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 77,
+  "name": "level-07.spt",
+  "size": 243,
+  "offset": 65942,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.1826171875,
+   "frame_sizes": [
+    187
+   ],
+   "palette": [
+    4080,
+    7920,
+    11761,
+    15601,
+    19442,
+    23282,
+    27123,
+    30964,
+    34804,
+    38645,
+    42485,
+    46326,
+    39920,
+    50167,
+    50934,
+    54007,
+    61695,
+    57848,
+    61688
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 78,
+  "name": "level-08.spt",
+  "size": 127,
+  "offset": 66185,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.0732421875,
+   "frame_sizes": [
+    75
+   ],
+   "palette": [
+    4080,
+    7920,
+    11761,
+    15601,
+    19442,
+    23282,
+    27123,
+    30964,
+    34804,
+    38645,
+    42485,
+    46326,
+    50167,
+    54007,
+    57848,
+    61688,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 79,
+  "name": "level-09.spt",
+  "size": 354,
+  "offset": 66312,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.28515625,
+   "frame_sizes": [
+    292
+   ],
+   "palette": [
+    4080,
+    43507,
+    7920,
+    11761,
+    15601,
+    19442,
+    23282,
+    27123,
+    30964,
+    39920,
+    34804,
+    38645,
+    42485,
+    46326,
+    54521,
+    50167,
+    50934,
+    54007,
+    58108,
+    57848,
+    61688,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 80,
+  "name": "level-10.spt",
+  "size": 398,
+  "offset": 66666,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.33203125,
+   "frame_sizes": [
+    340
+   ],
+   "palette": [
+    4080,
+    7920,
+    11761,
+    43507,
+    15601,
+    19442,
+    23282,
+    27123,
+    30964,
+    34804,
+    61695,
+    58108,
+    38645,
+    54521,
+    42485,
+    46326,
+    50167,
+    54007,
+    57848,
+    61688
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 81,
+  "name": "level-11.spt",
+  "size": 252,
+  "offset": 67064,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.19140625,
+   "frame_sizes": [
+    196
+   ],
+   "palette": [
+    4080,
+    7920,
+    11761,
+    15601,
+    19442,
+    23282,
+    27123,
+    30964,
+    34804,
+    38645,
+    42485,
+    58108,
+    46326,
+    61695,
+    54521,
+    50167,
+    54007,
+    57848,
+    61688
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 82,
+  "name": "bonus_02.spt",
+  "size": 957,
+  "offset": 67316,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.8837890625,
+   "frame_sizes": [
+    905
+   ],
+   "palette": [
+    2037,
+    2292,
+    2548,
+    2547,
+    2803,
+    3058,
+    3314,
+    3569,
+    3825,
+    3824,
+    4080,
+    16639,
+    45311,
+    61695,
+    33023,
+    53503,
+    24831
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 83,
+  "name": "level-12_boss2.spt",
+  "size": 283,
+  "offset": 68273,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 14,
+   "frame_table_offset": 42,
+   "frame_data_offset": 46,
+   "bytes_per_pixel": 0.2314453125,
+   "frame_sizes": [
+    237
+   ],
+   "palette": [
+    251,
+    37630,
+    49663,
+    4347,
+    4348,
+    61695,
+    8444,
+    12541,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 84,
+  "name": "level-13.DAT",
+  "size": 889,
+  "offset": 68556,
+  "kind": "level data",
+  "dat": {
+   "size": 889,
+   "head": "20022012001f01020901041101051901"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 85,
+  "name": "level-14.DAT",
+  "size": 742,
+  "offset": 69445,
+  "kind": "level data",
+  "dat": {
+   "size": 742,
+   "head": "20022019001901011101061e010d1401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 86,
+  "name": "level-15.DAT",
+  "size": 1062,
+  "offset": 70187,
+  "kind": "level data",
+  "dat": {
+   "size": 1062,
+   "head": "200220160012010308010a17010a0401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 87,
+  "name": "level-16.DAT",
+  "size": 3464,
+  "offset": 71249,
+  "kind": "level data",
+  "dat": {
+   "size": 3464,
+   "head": "4002402c001301073201121501171201"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 88,
+  "name": "level-17.DAT",
+  "size": 4713,
+  "offset": 74713,
+  "kind": "level data",
+  "dat": {
+   "size": 4713,
+   "head": "4002401e000401032801031a01183501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 89,
+  "name": "bonus_03.DAT",
+  "size": 1307,
+  "offset": 79426,
+  "kind": "level data",
+  "dat": {
+   "size": 1307,
+   "head": "2002201b000900050f00051500051a00"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 90,
+  "name": "level-18_boss3.DAT",
+  "size": 4968,
+  "offset": 80733,
+  "kind": "level data",
+  "dat": {
+   "size": 4968,
+   "head": "4002401d002c000410000f3e00123c00"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 91,
+  "name": "level-13.txt",
+  "size": 611,
+  "offset": 85701,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 92,
+  "name": "level-14.txt",
+  "size": 1036,
+  "offset": 86312,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 93,
+  "name": "level-15.txt",
+  "size": 1252,
+  "offset": 87348,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 94,
+  "name": "level-16.txt",
+  "size": 1918,
+  "offset": 88600,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 95,
+  "name": "level-17.txt",
+  "size": 1470,
+  "offset": 90518,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 96,
+  "name": "bonus_03.txt",
+  "size": 884,
+  "offset": 91988,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 97,
+  "name": "level-18_boss3.txt",
+  "size": 864,
+  "offset": 92872,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 98,
+  "name": "level-13.spt",
+  "size": 1040,
+  "offset": 93736,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.962890625,
+   "frame_sizes": [
+    986
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    49658,
+    45818,
+    41723,
+    37883,
+    34044,
+    29948,
+    26109,
+    22013,
+    18174,
+    14334,
+    10239,
+    6399,
+    2303,
+    50934,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 99,
+  "name": "level-14.spt",
+  "size": 1037,
+  "offset": 94776,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.9521484375,
+   "frame_sizes": [
+    975
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    49658,
+    45818,
+    41723,
+    37883,
+    34044,
+    29948,
+    26109,
+    22013,
+    18174,
+    14334,
+    10239,
+    6399,
+    2303,
+    43507,
+    54521,
+    58108,
+    61695,
+    39920,
+    50934
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 100,
+  "name": "level-15.spt",
+  "size": 884,
+  "offset": 95813,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 23,
+   "frame_table_offset": 60,
+   "frame_data_offset": 64,
+   "bytes_per_pixel": 0.80078125,
+   "frame_sizes": [
+    820
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    49658,
+    45818,
+    41723,
+    37883,
+    34044,
+    29948,
+    26109,
+    22013,
+    18174,
+    14334,
+    10239,
+    6399,
+    2303,
+    39920,
+    43507,
+    50934,
+    54521,
+    58108,
+    61695,
+    240
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 101,
+  "name": "level-15_u.spt",
+  "size": 1058,
+  "offset": 96697,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.97265625,
+   "frame_sizes": [
+    996
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    49658,
+    45818,
+    41723,
+    37883,
+    34044,
+    29948,
+    26109,
+    22013,
+    18174,
+    14334,
+    10239,
+    6399,
+    2303,
+    39920,
+    43507,
+    50934,
+    58108,
+    61695,
+    240
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 102,
+  "name": "level-16.spt",
+  "size": 612,
+  "offset": 97755,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 23,
+   "frame_table_offset": 60,
+   "frame_data_offset": 64,
+   "bytes_per_pixel": 0.1337890625,
+   "frame_sizes": [
+    548
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    61695,
+    49658,
+    14334,
+    45818,
+    41723,
+    240,
+    37883,
+    54521,
+    43507,
+    34044,
+    29948,
+    26109,
+    22013,
+    18174,
+    10239,
+    6399,
+    50934,
+    2303,
+    58108,
+    39920
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 103,
+  "name": "level-16_u.spt",
+  "size": 494,
+  "offset": 98367,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.10546875,
+   "frame_sizes": [
+    432
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    49658,
+    45818,
+    41723,
+    240,
+    37883,
+    39920,
+    43507,
+    34044,
+    54521,
+    29948,
+    26109,
+    22013,
+    18174,
+    58108,
+    14334,
+    10239,
+    6399,
+    2303,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 104,
+  "name": "level-17.spt",
+  "size": 1140,
+  "offset": 98861,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.26416015625,
+   "frame_sizes": [
+    1082
+   ],
+   "palette": [
+    61688,
+    39920,
+    57593,
+    43507,
+    53753,
+    61695,
+    49658,
+    54521,
+    45818,
+    41723,
+    37883,
+    34044,
+    29948,
+    26109,
+    22013,
+    18174,
+    14334,
+    10239,
+    6399,
+    2303
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 105,
+  "name": "intro16.txt",
+  "size": 2429,
+  "offset": 100001,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 106,
+  "name": "intro15.txt",
+  "size": 2681,
+  "offset": 102430,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 107,
+  "name": "intro17.txt",
+  "size": 2357,
+  "offset": 105111,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 108,
+  "name": "intro1.spt",
+  "size": 176,
+  "offset": 107468,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 109,
+  "name": "intro4.spt",
+  "size": 176,
+  "offset": 107644,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 110,
+  "name": "intro5.spt",
+  "size": 176,
+  "offset": 107820,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 111,
+  "name": "intro6.spt",
+  "size": 176,
+  "offset": 107996,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 112,
+  "name": "intro8.spt",
+  "size": 180,
+  "offset": 108172,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 49,
+   "frame_table_offset": 112,
+   "frame_data_offset": 116,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    46074,
+    28923,
+    25081,
+    25846,
+    45819,
+    26611,
+    26866,
+    24827,
+    25592,
+    45564,
+    26357,
+    26612,
+    26867,
+    24828,
+    45310,
+    25082,
+    45565,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    45311,
+    45566,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 113,
+  "name": "intro10.spt",
+  "size": 176,
+  "offset": 108352,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 8,
+   "height": 8,
+   "n_colours": 47,
+   "frame_table_offset": 108,
+   "frame_data_offset": 112,
+   "bytes_per_pixel": 1.0,
+   "frame_sizes": [
+    64
+   ],
+   "palette": [
+    28921,
+    29175,
+    25590,
+    25845,
+    26355,
+    26610,
+    26865,
+    28922,
+    25080,
+    25591,
+    26356,
+    28923,
+    25081,
+    25846,
+    26611,
+    26866,
+    24827,
+    25592,
+    25847,
+    26357,
+    26612,
+    26867,
+    24828,
+    25082,
+    25593,
+    25848,
+    26358,
+    26613,
+    26868,
+    24829,
+    25083,
+    25594,
+    25849,
+    26359,
+    26614,
+    26869,
+    24830,
+    25084,
+    25595,
+    26360,
+    26615,
+    24831,
+    25085,
+    25596,
+    25850,
+    26361,
+    26870
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 114,
+  "name": "level-17_u.spt",
+  "size": 753,
+  "offset": 108528,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.169677734375,
+   "frame_sizes": [
+    695
+   ],
+   "palette": [
+    61688,
+    57593,
+    53753,
+    61695,
+    49658,
+    45818,
+    41723,
+    37883,
+    34044,
+    43507,
+    54521,
+    29948,
+    26109,
+    22013,
+    18174,
+    14334,
+    10239,
+    6399,
+    2303,
+    39920
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 115,
+  "name": "level-18_boss3.spt",
+  "size": 754,
+  "offset": 109281,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.17138671875,
+   "frame_sizes": [
+    702
+   ],
+   "palette": [
+    251,
+    4347,
+    2043,
+    4348,
+    13820,
+    25853,
+    8444,
+    37630,
+    49663,
+    61695,
+    12541,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 116,
+  "name": "bonus_03.spt",
+  "size": 483,
+  "offset": 110035,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.4208984375,
+   "frame_sizes": [
+    431
+   ],
+   "palette": [
+    2037,
+    2292,
+    2548,
+    2547,
+    16639,
+    24831,
+    33023,
+    45311,
+    53503,
+    61695,
+    2803,
+    3058,
+    3314,
+    3569,
+    3825,
+    3824,
+    4080
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 117,
+  "name": "level-18_boss3_u.spt",
+  "size": 488,
+  "offset": 110518,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.1064453125,
+   "frame_sizes": [
+    436
+   ],
+   "palette": [
+    251,
+    4347,
+    4348,
+    8444,
+    61695,
+    240,
+    12541,
+    2043,
+    25853,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023,
+    37630,
+    49663
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 118,
+  "name": "bonus_03_u.spt",
+  "size": 501,
+  "offset": 111006,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.4384765625,
+   "frame_sizes": [
+    449
+   ],
+   "palette": [
+    2037,
+    2292,
+    2548,
+    2547,
+    16639,
+    24831,
+    33023,
+    45311,
+    53503,
+    61695,
+    2803,
+    3058,
+    3314,
+    3569,
+    3825,
+    3824,
+    4080
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 119,
+  "name": "level-19.DAT",
+  "size": 741,
+  "offset": 111507,
+  "kind": "level data",
+  "dat": {
+   "size": 741,
+   "head": "20022019000801011201021b01040901"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 120,
+  "name": "level-20.DAT",
+  "size": 1064,
+  "offset": 112248,
+  "kind": "level data",
+  "dat": {
+   "size": 1064,
+   "head": "20022013000501031601051901050e01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 121,
+  "name": "level-21.DAT",
+  "size": 985,
+  "offset": 113312,
+  "kind": "level data",
+  "dat": {
+   "size": 985,
+   "head": "20022016000a000b14000b0900121600"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 122,
+  "name": "level-22.DAT",
+  "size": 2629,
+  "offset": 114297,
+  "kind": "level data",
+  "dat": {
+   "size": 2629,
+   "head": "40024029000c00301300321001062801"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 123,
+  "name": "level-23.DAT",
+  "size": 3742,
+  "offset": 116926,
+  "kind": "level data",
+  "dat": {
+   "size": 3742,
+   "head": "400240220024000c2700132a00181b01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 124,
+  "name": "bonus_04.DAT",
+  "size": 1557,
+  "offset": 120668,
+  "kind": "level data",
+  "dat": {
+   "size": 1557,
+   "head": "2002201d000c00020300031500050700"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 125,
+  "name": "level-24_boss4.dat",
+  "size": 4148,
+  "offset": 122225,
+  "kind": "level data",
+  "dat": {
+   "size": 4148,
+   "head": "4002401f002c001c0b003b1e010a0601"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 126,
+  "name": "level-19.txt",
+  "size": 1098,
+  "offset": 126373,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 127,
+  "name": "level-20.txt",
+  "size": 546,
+  "offset": 127471,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 128,
+  "name": "level-21.txt",
+  "size": 1055,
+  "offset": 128017,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 129,
+  "name": "level-22.txt",
+  "size": 1749,
+  "offset": 129072,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 130,
+  "name": "level-23.txt",
+  "size": 1501,
+  "offset": 130821,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 131,
+  "name": "bonus_04.txt",
+  "size": 904,
+  "offset": 132322,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 132,
+  "name": "level-24_boss4.txt",
+  "size": 1209,
+  "offset": 133226,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 133,
+  "name": "level-19.spt",
+  "size": 359,
+  "offset": 134435,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.2978515625,
+   "frame_sizes": [
+    305
+   ],
+   "palette": [
+    4084,
+    7925,
+    39920,
+    11766,
+    15606,
+    19447,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    54012,
+    50934,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 134,
+  "name": "level-19_u.spt",
+  "size": 158,
+  "offset": 134794,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.02587890625,
+   "frame_sizes": [
+    106
+   ],
+   "palette": [
+    4084,
+    7925,
+    11766,
+    15606,
+    19447,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    1520,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 135,
+  "name": "level-20.spt",
+  "size": 421,
+  "offset": 134952,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.3603515625,
+   "frame_sizes": [
+    369
+   ],
+   "palette": [
+    4084,
+    54521,
+    7925,
+    11766,
+    15606,
+    19447,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 136,
+  "name": "level-20_u.spt",
+  "size": 297,
+  "offset": 135373,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.2314453125,
+   "frame_sizes": [
+    237
+   ],
+   "palette": [
+    4084,
+    50934,
+    7925,
+    11766,
+    15606,
+    19447,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    39920,
+    54012,
+    43507,
+    57853,
+    61693,
+    54521,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 137,
+  "name": "level-21.spt",
+  "size": 172,
+  "offset": 135670,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.107421875,
+   "frame_sizes": [
+    110
+   ],
+   "palette": [
+    4084,
+    7925,
+    11766,
+    61695,
+    15606,
+    58108,
+    19447,
+    54521,
+    23287,
+    50934,
+    27128,
+    43507,
+    30968,
+    39920,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 138,
+  "name": "level-21_u.spt",
+  "size": 174,
+  "offset": 135842,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.11328125,
+   "frame_sizes": [
+    116
+   ],
+   "palette": [
+    4084,
+    7925,
+    39920,
+    11766,
+    43507,
+    15606,
+    54521,
+    19447,
+    61695,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 139,
+  "name": "level-22.spt",
+  "size": 704,
+  "offset": 136016,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 23,
+   "frame_table_offset": 60,
+   "frame_data_offset": 64,
+   "bytes_per_pixel": 0.15625,
+   "frame_sizes": [
+    640
+   ],
+   "palette": [
+    4084,
+    7925,
+    39920,
+    11766,
+    43507,
+    15606,
+    50934,
+    61695,
+    19447,
+    54521,
+    23287,
+    58108,
+    27128,
+    30968,
+    34809,
+    38650,
+    1520,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 140,
+  "name": "level-22_u.spt",
+  "size": 158,
+  "offset": 136720,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.02587890625,
+   "frame_sizes": [
+    106
+   ],
+   "palette": [
+    4084,
+    7925,
+    11766,
+    15606,
+    19447,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    1520,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 141,
+  "name": "level-23.spt",
+  "size": 456,
+  "offset": 136878,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.0966796875,
+   "frame_sizes": [
+    396
+   ],
+   "palette": [
+    4084,
+    7925,
+    11766,
+    39920,
+    15606,
+    43507,
+    50934,
+    61695,
+    19447,
+    58108,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 142,
+  "name": "level-23_u.spt",
+  "size": 230,
+  "offset": 137334,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.04296875,
+   "frame_sizes": [
+    176
+   ],
+   "palette": [
+    4084,
+    7925,
+    11766,
+    15606,
+    19447,
+    23287,
+    27128,
+    30968,
+    34809,
+    38650,
+    42490,
+    46331,
+    50171,
+    54012,
+    57853,
+    61693,
+    39920,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 143,
+  "name": "level-24_boss4.spt",
+  "size": 567,
+  "offset": 137564,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 14,
+   "frame_table_offset": 42,
+   "frame_data_offset": 46,
+   "bytes_per_pixel": 0.127197265625,
+   "frame_sizes": [
+    521
+   ],
+   "palette": [
+    33023,
+    61695,
+    46324,
+    28927,
+    24831,
+    20734,
+    10992,
+    16638,
+    16637,
+    12541,
+    8444,
+    4348,
+    4347,
+    251
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 144,
+  "name": "bonus_04.spt",
+  "size": 423,
+  "offset": 138131,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.3623046875,
+   "frame_sizes": [
+    371
+   ],
+   "palette": [
+    2037,
+    2292,
+    2548,
+    2547,
+    61695,
+    53503,
+    45311,
+    33023,
+    24831,
+    16639,
+    2803,
+    3058,
+    3314,
+    3569,
+    3825,
+    3824,
+    4080
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 145,
+  "name": "level-24_boss4_u.spt",
+  "size": 308,
+  "offset": 138554,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 14,
+   "frame_table_offset": 42,
+   "frame_data_offset": 46,
+   "bytes_per_pixel": 0.06396484375,
+   "frame_sizes": [
+    262
+   ],
+   "palette": [
+    251,
+    10992,
+    4347,
+    46324,
+    4348,
+    8444,
+    12541,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 146,
+  "name": "bonus_04_u.spt",
+  "size": 421,
+  "offset": 138862,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.3603515625,
+   "frame_sizes": [
+    369
+   ],
+   "palette": [
+    2037,
+    2292,
+    2548,
+    61695,
+    53503,
+    45311,
+    2547,
+    33023,
+    24831,
+    16639,
+    2803,
+    3058,
+    3314,
+    3569,
+    3825,
+    3824,
+    4080
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 147,
+  "name": "level-25.DAT",
+  "size": 5797,
+  "offset": 139283,
+  "kind": "level data",
+  "dat": {
+   "size": 5797,
+   "head": "4002403e003b000834000f2500171b00"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 148,
+  "name": "level-26.DAT",
+  "size": 4922,
+  "offset": 145080,
+  "kind": "level data",
+  "dat": {
+   "size": 4922,
+   "head": "4002401e001200042800042300100200"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 149,
+  "name": "level-27.DAT",
+  "size": 3383,
+  "offset": 150002,
+  "kind": "level data",
+  "dat": {
+   "size": 3383,
+   "head": "400240220010000b04000f0800350900"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 150,
+  "name": "level-28.DAT",
+  "size": 3234,
+  "offset": 153385,
+  "kind": "level data",
+  "dat": {
+   "size": 3234,
+   "head": "4002401f000c00092601070401090f01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 151,
+  "name": "level-29.DAT",
+  "size": 3166,
+  "offset": 156619,
+  "kind": "level data",
+  "dat": {
+   "size": 3166,
+   "head": "4002403b003101021001041b01041c01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 152,
+  "name": "bonus_05.DAT",
+  "size": 2484,
+  "offset": 159785,
+  "kind": "level data",
+  "dat": {
+   "size": 2484,
+   "head": "4002401c000201052101052101073501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 153,
+  "name": "level-30_boss5.dat",
+  "size": 4310,
+  "offset": 162269,
+  "kind": "level data",
+  "dat": {
+   "size": 4310,
+   "head": "4002401b000a01012a01011501020e01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 154,
+  "name": "level-25.txt",
+  "size": 2249,
+  "offset": 166579,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 155,
+  "name": "level-26.txt",
+  "size": 935,
+  "offset": 168828,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 156,
+  "name": "level-27.txt",
+  "size": 1692,
+  "offset": 169763,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 157,
+  "name": "level-28.txt",
+  "size": 1458,
+  "offset": 171455,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 158,
+  "name": "level-29.txt",
+  "size": 2506,
+  "offset": 172913,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 159,
+  "name": "bonus_05.txt",
+  "size": 899,
+  "offset": 175419,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 160,
+  "name": "level-30_boss5.txt",
+  "size": 1017,
+  "offset": 176318,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 161,
+  "name": "level-25.spt",
+  "size": 1049,
+  "offset": 177335,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.241455078125,
+   "frame_sizes": [
+    989
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    49407,
+    58364,
+    24831,
+    58619,
+    33023,
+    54778,
+    41215,
+    57599,
+    55033,
+    51192,
+    51447,
+    47606,
+    44275,
+    47861,
+    44020,
+    40434,
+    40689,
+    36848
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 162,
+  "name": "level-25_u.spt",
+  "size": 462,
+  "offset": 178384,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.09912109375,
+   "frame_sizes": [
+    406
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    58364,
+    58619,
+    49407,
+    54778,
+    55033,
+    51192,
+    24831,
+    51447,
+    41215,
+    47606,
+    40689,
+    47861,
+    44020,
+    44275,
+    40434,
+    36848
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 163,
+  "name": "level-26.spt",
+  "size": 3772,
+  "offset": 178846,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.90673828125,
+   "frame_sizes": [
+    3714
+   ],
+   "palette": [
+    61695,
+    24831,
+    61950,
+    58109,
+    58364,
+    58619,
+    54778,
+    55033,
+    51192,
+    51447,
+    47606,
+    47861,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848,
+    41215,
+    49407,
+    1520
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 164,
+  "name": "level-26_u.spt",
+  "size": 3772,
+  "offset": 182618,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.90673828125,
+   "frame_sizes": [
+    3714
+   ],
+   "palette": [
+    61695,
+    24831,
+    61950,
+    58109,
+    58364,
+    58619,
+    54778,
+    55033,
+    51192,
+    51447,
+    47606,
+    47861,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848,
+    41215,
+    49407,
+    1520
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 165,
+  "name": "level-27.spt",
+  "size": 447,
+  "offset": 186390,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.094482421875,
+   "frame_sizes": [
+    387
+   ],
+   "palette": [
+    61695,
+    61950,
+    49407,
+    58109,
+    58619,
+    58364,
+    54778,
+    55033,
+    51192,
+    51447,
+    47606,
+    47861,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848,
+    57599,
+    41215,
+    33023,
+    24831
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 166,
+  "name": "level-27_u.spt",
+  "size": 241,
+  "offset": 186837,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.044189453125,
+   "frame_sizes": [
+    181
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    58364,
+    58619,
+    54778,
+    55033,
+    51192,
+    51447,
+    47606,
+    47861,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848,
+    57599,
+    49407,
+    41215,
+    33023,
+    24831
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 167,
+  "name": "level-28.spt",
+  "size": 3437,
+  "offset": 187078,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.824462890625,
+   "frame_sizes": [
+    3377
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    58364,
+    58619,
+    54778,
+    55033,
+    51192,
+    51447,
+    47606,
+    47861,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848,
+    1520,
+    24831,
+    41215,
+    57599,
+    49407
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 168,
+  "name": "level-28_u.spt",
+  "size": 3858,
+  "offset": 190515,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.927734375,
+   "frame_sizes": [
+    3800
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    58364,
+    58619,
+    54778,
+    55033,
+    51192,
+    51447,
+    47606,
+    47861,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848,
+    1520,
+    24831,
+    41215,
+    57599
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 169,
+  "name": "level-29.spt",
+  "size": 1249,
+  "offset": 194373,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.292236328125,
+   "frame_sizes": [
+    1197
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    24831,
+    47861,
+    58364,
+    58619,
+    54778,
+    36848,
+    55033,
+    51192,
+    51447,
+    47606,
+    44020,
+    44275,
+    40434,
+    40689
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 170,
+  "name": "level-29_u.spt",
+  "size": 902,
+  "offset": 195622,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.20703125,
+   "frame_sizes": [
+    848
+   ],
+   "palette": [
+    61695,
+    61950,
+    58109,
+    24831,
+    47861,
+    58364,
+    58619,
+    54778,
+    41215,
+    55033,
+    51192,
+    51447,
+    47606,
+    44020,
+    44275,
+    40434,
+    40689,
+    36848
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 171,
+  "name": "level-30_boss5.spt",
+  "size": 3933,
+  "offset": 196524,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 9,
+   "frame_table_offset": 32,
+   "frame_data_offset": 36,
+   "bytes_per_pixel": 0.951416015625,
+   "frame_sizes": [
+    3897
+   ],
+   "palette": [
+    240,
+    3060,
+    4087,
+    1279,
+    763,
+    63728,
+    61695,
+    41215,
+    46576
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 172,
+  "name": "bonus_05.spt",
+  "size": 1302,
+  "offset": 200457,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 8,
+   "frame_table_offset": 30,
+   "frame_data_offset": 34,
+   "bytes_per_pixel": 0.3095703125,
+   "frame_sizes": [
+    1268
+   ],
+   "palette": [
+    61695,
+    3825,
+    45311,
+    16639,
+    53503,
+    24831,
+    33023,
+    4080
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 173,
+  "name": "level-30_boss5_u.spt",
+  "size": 433,
+  "offset": 201759,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.091064453125,
+   "frame_sizes": [
+    373
+   ],
+   "palette": [
+    251,
+    4347,
+    4348,
+    8444,
+    12541,
+    4087,
+    1279,
+    240,
+    16637,
+    16638,
+    20734,
+    61695,
+    24831,
+    49663,
+    37630,
+    25853,
+    13820,
+    28927,
+    2043,
+    33023,
+    63728
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 174,
+  "name": "bonus_05_u.spt",
+  "size": 1304,
+  "offset": 202192,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 9,
+   "frame_table_offset": 32,
+   "frame_data_offset": 36,
+   "bytes_per_pixel": 0.3095703125,
+   "frame_sizes": [
+    1268
+   ],
+   "palette": [
+    61695,
+    3825,
+    2037,
+    45311,
+    16639,
+    53503,
+    24831,
+    33023,
+    4080
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 175,
+  "name": "level-31.DAT",
+  "size": 4639,
+  "offset": 203496,
+  "kind": "level data",
+  "dat": {
+   "size": 4639,
+   "head": "4002401b000201070f01072301080b01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 176,
+  "name": "level-32.DAT",
+  "size": 4679,
+  "offset": 208135,
+  "kind": "level data",
+  "dat": {
+   "size": 4679,
+   "head": "4002402b0011000807000a18000c0f00"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 177,
+  "name": "level-33.DAT",
+  "size": 5546,
+  "offset": 212814,
+  "kind": "level data",
+  "dat": {
+   "size": 5546,
+   "head": "40024023003b00021300052f000c0200"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 178,
+  "name": "level-34.DAT",
+  "size": 3154,
+  "offset": 218360,
+  "kind": "level data",
+  "dat": {
+   "size": 3154,
+   "head": "40024025001e01032801031701042e01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 179,
+  "name": "level-35.DAT",
+  "size": 3795,
+  "offset": 221514,
+  "kind": "level data",
+  "dat": {
+   "size": 3795,
+   "head": "40024018001601052d01081901103401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 180,
+  "name": "bonus_06.DAT",
+  "size": 2409,
+  "offset": 225309,
+  "kind": "level data",
+  "dat": {
+   "size": 2409,
+   "head": "4002400f0027010711010a3b010b1b01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 181,
+  "name": "level-36_boss6.dat",
+  "size": 3103,
+  "offset": 227718,
+  "kind": "level data",
+  "dat": {
+   "size": 3103,
+   "head": "40024031001f01003201031e01040501"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 182,
+  "name": "level-31.txt",
+  "size": 1134,
+  "offset": 230821,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 183,
+  "name": "level-32.txt",
+  "size": 1754,
+  "offset": 231955,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 184,
+  "name": "level-33.txt",
+  "size": 1426,
+  "offset": 233709,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 185,
+  "name": "level-34.txt",
+  "size": 1592,
+  "offset": 235135,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 186,
+  "name": "level-35.txt",
+  "size": 1040,
+  "offset": 236727,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 187,
+  "name": "bonus_06.txt",
+  "size": 536,
+  "offset": 237767,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 188,
+  "name": "level-36_boss6.txt",
+  "size": 3282,
+  "offset": 238303,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 189,
+  "name": "level-31.spt",
+  "size": 1448,
+  "offset": 241585,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.33935546875,
+   "frame_sizes": [
+    1390
+   ],
+   "palette": [
+    36848,
+    41215,
+    40688,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    50160,
+    49904,
+    49648,
+    49392,
+    24831,
+    33023,
+    53503
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 190,
+  "name": "level-31_u.spt",
+  "size": 1448,
+  "offset": 243033,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.33935546875,
+   "frame_sizes": [
+    1390
+   ],
+   "palette": [
+    36848,
+    41215,
+    40688,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    50160,
+    49904,
+    49648,
+    49392,
+    24831,
+    33023,
+    53503
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 191,
+  "name": "level-32.spt",
+  "size": 676,
+  "offset": 244481,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.1513671875,
+   "frame_sizes": [
+    620
+   ],
+   "palette": [
+    36848,
+    40688,
+    40432,
+    49407,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    24831,
+    61695,
+    46832,
+    46576,
+    46320,
+    50160,
+    49904,
+    49648,
+    49392
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 192,
+  "name": "level-32_u.spt",
+  "size": 580,
+  "offset": 245157,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.1279296875,
+   "frame_sizes": [
+    524
+   ],
+   "palette": [
+    36848,
+    40688,
+    40432,
+    49407,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    61695,
+    46832,
+    46576,
+    46320,
+    24831,
+    50160,
+    49904,
+    49648,
+    49392
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 193,
+  "name": "level-33.spt",
+  "size": 580,
+  "offset": 245737,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.126953125,
+   "frame_sizes": [
+    520
+   ],
+   "palette": [
+    36848,
+    40688,
+    61695,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    50160,
+    49904,
+    49648,
+    49392,
+    24831,
+    41215,
+    53503,
+    1520
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 194,
+  "name": "level-33_u.spt",
+  "size": 517,
+  "offset": 246317,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 21,
+   "frame_table_offset": 56,
+   "frame_data_offset": 60,
+   "bytes_per_pixel": 0.111572265625,
+   "frame_sizes": [
+    457
+   ],
+   "palette": [
+    36848,
+    40688,
+    61695,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    50160,
+    49904,
+    49648,
+    49392,
+    24831,
+    41215,
+    53503,
+    1520
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 195,
+  "name": "level-34.spt",
+  "size": 756,
+  "offset": 246834,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.16943359375,
+   "frame_sizes": [
+    694
+   ],
+   "palette": [
+    36848,
+    40688,
+    61695,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    24831,
+    50160,
+    33023,
+    41215,
+    49904,
+    49407,
+    53503,
+    49648,
+    49392
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 196,
+  "name": "level-34_u.spt",
+  "size": 338,
+  "offset": 247590,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.0673828125,
+   "frame_sizes": [
+    276
+   ],
+   "palette": [
+    36848,
+    40688,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    24831,
+    33023,
+    50160,
+    41215,
+    49407,
+    49904,
+    53503,
+    61695,
+    49648,
+    49392
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 197,
+  "name": "level-35.spt",
+  "size": 471,
+  "offset": 247928,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.100830078125,
+   "frame_sizes": [
+    413
+   ],
+   "palette": [
+    36848,
+    40688,
+    40432,
+    40176,
+    39920,
+    33023,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    24831,
+    50160,
+    49407,
+    49904,
+    61695,
+    49648,
+    49392
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 198,
+  "name": "level-35_u.spt",
+  "size": 143,
+  "offset": 248399,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.022705078125,
+   "frame_sizes": [
+    93
+   ],
+   "palette": [
+    36848,
+    40688,
+    40432,
+    40176,
+    39920,
+    43760,
+    43504,
+    43248,
+    47088,
+    46832,
+    46576,
+    46320,
+    50160,
+    49904,
+    49648,
+    49392
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 199,
+  "name": "level-36_boss6.spt",
+  "size": 644,
+  "offset": 248542,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 17,
+   "frame_table_offset": 48,
+   "frame_data_offset": 52,
+   "bytes_per_pixel": 0.14453125,
+   "frame_sizes": [
+    592
+   ],
+   "palette": [
+    251,
+    61695,
+    4087,
+    4347,
+    4348,
+    50174,
+    8444,
+    38652,
+    27130,
+    12541,
+    15608,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 200,
+  "name": "level-37.dat",
+  "size": 136,
+  "offset": 249186,
+  "kind": "level data",
+  "dat": {
+   "size": 136,
+   "head": "200220000004c8000a1428500000c800"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 201,
+  "name": "level-36_boss6_u.spt",
+  "size": 103,
+  "offset": 249322,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 11,
+   "frame_table_offset": 36,
+   "frame_data_offset": 40,
+   "bytes_per_pixel": 0.015380859375,
+   "frame_sizes": [
+    63
+   ],
+   "palette": [
+    251,
+    4347,
+    4348,
+    8444,
+    12541,
+    16637,
+    16638,
+    20734,
+    24831,
+    28927,
+    33023
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 202,
+  "name": "level-37.txt",
+  "size": 230,
+  "offset": 249425,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 203,
+  "name": "level-37.spt",
+  "size": 1015,
+  "offset": 249655,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 2,
+   "frame_table_offset": 18,
+   "frame_data_offset": 22,
+   "bytes_per_pixel": 0.9697265625,
+   "frame_sizes": [
+    993
+   ],
+   "palette": [
+    2292,
+    240
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 204,
+  "name": "bonus_06.spt",
+  "size": 1039,
+  "offset": 250670,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 7,
+   "frame_table_offset": 28,
+   "frame_data_offset": 32,
+   "bytes_per_pixel": 0.245849609375,
+   "frame_sizes": [
+    1007
+   ],
+   "palette": [
+    4080,
+    16639,
+    45311,
+    61695,
+    24831,
+    33023,
+    53503
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 205,
+  "name": "m_arena.DAT",
+  "size": 817,
+  "offset": 251709,
+  "kind": "level data",
+  "dat": {
+   "size": 817,
+   "head": "2002200c001000020400100f00101b00"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 206,
+  "name": "m_arena.spt",
+  "size": 1039,
+  "offset": 252526,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.9580078125,
+   "frame_sizes": [
+    981
+   ],
+   "palette": [
+    45808,
+    41968,
+    38128,
+    38384,
+    34544,
+    30448,
+    26608,
+    26864,
+    23024,
+    19184,
+    15344,
+    15600,
+    11760,
+    7920,
+    4080,
+    39920,
+    50934,
+    54521,
+    58108,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 207,
+  "name": "m_arena.txt",
+  "size": 899,
+  "offset": 253565,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 208,
+  "name": "m_arena_u.spt",
+  "size": 1039,
+  "offset": 254464,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.9580078125,
+   "frame_sizes": [
+    981
+   ],
+   "palette": [
+    45808,
+    41968,
+    38128,
+    38384,
+    34544,
+    30448,
+    26608,
+    26864,
+    23024,
+    19184,
+    15344,
+    15600,
+    11760,
+    7920,
+    4080,
+    39920,
+    50934,
+    54521,
+    58108,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 209,
+  "name": "m_bare_bones.DAT",
+  "size": 615,
+  "offset": 255503,
+  "kind": "level data",
+  "dat": {
+   "size": 615,
+   "head": "20022010000f01020301031c01030f01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 210,
+  "name": "m_bare_bones.spt",
+  "size": 962,
+  "offset": 256118,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 22,
+   "frame_table_offset": 58,
+   "frame_data_offset": 62,
+   "bytes_per_pixel": 0.87890625,
+   "frame_sizes": [
+    900
+   ],
+   "palette": [
+    4080,
+    7920,
+    11761,
+    15601,
+    19442,
+    23282,
+    27123,
+    30964,
+    34804,
+    38645,
+    42485,
+    46326,
+    50167,
+    54007,
+    57848,
+    61688,
+    39920,
+    43507,
+    50934,
+    54521,
+    58108,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 211,
+  "name": "m_checkmate.DAT",
+  "size": 551,
+  "offset": 257080,
+  "kind": "level data",
+  "dat": {
+   "size": 551,
+   "head": "20022011000901061501060b01090d01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 212,
+  "name": "m_bare_bones.txt",
+  "size": 1152,
+  "offset": 257631,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 213,
+  "name": "m_checkmate.spt",
+  "size": 951,
+  "offset": 258783,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 5,
+   "frame_table_offset": 24,
+   "frame_data_offset": 28,
+   "bytes_per_pixel": 0.9013671875,
+   "frame_sizes": [
+    923
+   ],
+   "palette": [
+    39920,
+    61695,
+    43507,
+    54521,
+    58108
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 214,
+  "name": "m_checkmate.txt",
+  "size": 1208,
+  "offset": 259734,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 215,
+  "name": "m_cornered.DAT",
+  "size": 2692,
+  "offset": 260942,
+  "kind": "level data",
+  "dat": {
+   "size": 2692,
+   "head": "40024010000301042001043c01041401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 216,
+  "name": "m_cornered.spt",
+  "size": 3722,
+  "offset": 263634,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.89453125,
+   "frame_sizes": [
+    3664
+   ],
+   "palette": [
+    61693,
+    57853,
+    54012,
+    50171,
+    46331,
+    42490,
+    38650,
+    34809,
+    30968,
+    27128,
+    23287,
+    19447,
+    15606,
+    11766,
+    7925,
+    4084,
+    39920,
+    50934,
+    58108,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 217,
+  "name": "m_cornered.txt",
+  "size": 1333,
+  "offset": 267356,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 218,
+  "name": "m_empty_cell.DAT",
+  "size": 240,
+  "offset": 268689,
+  "kind": "level data",
+  "dat": {
+   "size": 240,
+   "head": "20022007000f01060401100f01101a01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 219,
+  "name": "m_empty_cell.spt",
+  "size": 1070,
+  "offset": 268929,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.9921875,
+   "frame_sizes": [
+    1016
+   ],
+   "palette": [
+    36848,
+    40689,
+    40434,
+    44275,
+    44020,
+    47861,
+    47606,
+    51447,
+    51192,
+    55033,
+    54778,
+    58619,
+    58364,
+    58109,
+    61950,
+    61695,
+    24831,
+    41215
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 220,
+  "name": "m_fort.DAT",
+  "size": 2653,
+  "offset": 269999,
+  "kind": "level data",
+  "dat": {
+   "size": 2653,
+   "head": "4002400f001f01021a010b1c010b1e01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 221,
+  "name": "m_empty_cell.txt",
+  "size": 654,
+  "offset": 272652,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 222,
+  "name": "m_fort.spt",
+  "size": 3716,
+  "offset": 273306,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 18,
+   "frame_table_offset": 50,
+   "frame_data_offset": 54,
+   "bytes_per_pixel": 0.89404296875,
+   "frame_sizes": [
+    3662
+   ],
+   "palette": [
+    49392,
+    49648,
+    49904,
+    50160,
+    46320,
+    46576,
+    46832,
+    47088,
+    43248,
+    43504,
+    43760,
+    39920,
+    40176,
+    40432,
+    40688,
+    36848,
+    24831,
+    49407
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 223,
+  "name": "m_fort.txt",
+  "size": 1197,
+  "offset": 277022,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 224,
+  "name": "m_highway.DAT",
+  "size": 4605,
+  "offset": 278219,
+  "kind": "level data",
+  "dat": {
+   "size": 4605,
+   "head": "4002400b001c00113200110700281d00"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 225,
+  "name": "m_highway.spt",
+  "size": 3501,
+  "offset": 282824,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.841064453125,
+   "frame_sizes": [
+    3445
+   ],
+   "palette": [
+    50934,
+    39920,
+    4080,
+    7920,
+    11760,
+    15600,
+    15344,
+    19184,
+    23024,
+    58108,
+    61695,
+    34544,
+    38384,
+    38128,
+    41968,
+    45808,
+    26608,
+    26864,
+    30448
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 226,
+  "name": "m_highway.txt",
+  "size": 1111,
+  "offset": 286325,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 227,
+  "name": "m_highway_u.spt",
+  "size": 3501,
+  "offset": 287436,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 64,
+   "height": 64,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.841064453125,
+   "frame_sizes": [
+    3445
+   ],
+   "palette": [
+    50934,
+    39920,
+    4080,
+    7920,
+    11760,
+    15600,
+    15344,
+    19184,
+    23024,
+    58108,
+    61695,
+    34544,
+    38384,
+    38128,
+    41968,
+    45808,
+    26608,
+    26864,
+    30448
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 228,
+  "name": "m_lanes.DAT",
+  "size": 531,
+  "offset": 290937,
+  "kind": "level data",
+  "dat": {
+   "size": 531,
+   "head": "20022008000f01070401091001100401"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 229,
+  "name": "m_lanes.spt",
+  "size": 1028,
+  "offset": 291468,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 20,
+   "frame_table_offset": 54,
+   "frame_data_offset": 58,
+   "bytes_per_pixel": 0.947265625,
+   "frame_sizes": [
+    970
+   ],
+   "palette": [
+    61688,
+    57848,
+    54007,
+    50167,
+    46326,
+    42485,
+    38645,
+    34804,
+    30964,
+    27123,
+    23282,
+    19442,
+    54521,
+    11761,
+    15601,
+    39920,
+    7920,
+    4080,
+    61695,
+    50934
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 230,
+  "name": "m_lanes.txt",
+  "size": 804,
+  "offset": 292496,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 231,
+  "name": "m_maze.DAT",
+  "size": 553,
+  "offset": 293300,
+  "kind": "level data",
+  "dat": {
+   "size": 553,
+   "head": "200220090010010307010e0f010e1801"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 232,
+  "name": "m_maze.spt",
+  "size": 1011,
+  "offset": 293853,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.9384765625,
+   "frame_sizes": [
+    961
+   ],
+   "palette": [
+    2303,
+    6399,
+    10239,
+    14334,
+    18174,
+    22013,
+    26109,
+    29948,
+    34044,
+    37883,
+    41723,
+    45818,
+    49658,
+    53753,
+    57593,
+    61688
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 233,
+  "name": "m_maze.txt",
+  "size": 990,
+  "offset": 294864,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 234,
+  "name": "m_starburst.DAT",
+  "size": 815,
+  "offset": 295854,
+  "kind": "level data",
+  "dat": {
+   "size": 815,
+   "head": "20022015001600040700050e00091500"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 235,
+  "name": "m_starburst.spt",
+  "size": 1018,
+  "offset": 296669,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.939453125,
+   "frame_sizes": [
+    962
+   ],
+   "palette": [
+    61693,
+    57853,
+    54012,
+    50171,
+    46331,
+    42490,
+    38650,
+    34809,
+    30968,
+    27128,
+    23287,
+    19447,
+    15606,
+    11766,
+    7925,
+    4084,
+    39920,
+    50934,
+    58108
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 236,
+  "name": "m_starburst.txt",
+  "size": 1697,
+  "offset": 297687,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 237,
+  "name": "m_barren.DAT",
+  "size": 240,
+  "offset": 299384,
+  "kind": "level data",
+  "dat": {
+   "size": 240,
+   "head": "20022007000f01060401100f01101a01"
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 238,
+  "name": "m_starburst_u.spt",
+  "size": 1045,
+  "offset": 299624,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 19,
+   "frame_table_offset": 52,
+   "frame_data_offset": 56,
+   "bytes_per_pixel": 0.9658203125,
+   "frame_sizes": [
+    989
+   ],
+   "palette": [
+    61693,
+    57853,
+    54012,
+    50171,
+    46331,
+    42490,
+    38650,
+    34809,
+    30968,
+    27128,
+    23287,
+    19447,
+    15606,
+    11766,
+    7925,
+    4084,
+    39920,
+    50934,
+    58108
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 239,
+  "name": "m_barren.spt",
+  "size": 112,
+  "offset": 300669,
+  "kind": "sprite bank",
+  "spt": {
+   "tag": 2,
+   "n_frames": 1,
+   "width": 32,
+   "height": 32,
+   "n_colours": 16,
+   "frame_table_offset": 46,
+   "frame_data_offset": 50,
+   "bytes_per_pixel": 0.060546875,
+   "frame_sizes": [
+    62
+   ],
+   "palette": [
+    36848,
+    40689,
+    40434,
+    44275,
+    44020,
+    47861,
+    47606,
+    51447,
+    51192,
+    55033,
+    54778,
+    58619,
+    58364,
+    58109,
+    61950,
+    61695
+   ]
+  }
+ },
+ {
+  "archive": "6r45-zz02",
+  "archive_name": "6R45-ZZ02.PAK",
+  "archive_index": 2,
+  "index": 240,
+  "name": "m_barren.txt",
+  "size": 623,
+  "offset": 300781,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 0,
+  "name": "snake_explosion.bix",
+  "size": 20176,
+  "offset": 1198,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 13,
+   "field2": 126,
+   "field3_float": -0.7049500346183777,
+   "payload_bytes": 20160
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 1,
+  "name": "slice_effect.bix",
+  "size": 4384,
+  "offset": 21374,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 7,
+   "n_frames": 11,
+   "field2": 28,
+   "field3_float": -0.6394249796867371,
+   "payload_bytes": 4368
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 2,
+  "name": "1up.bix",
+  "size": 580,
+  "offset": 25758,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 17,
+   "field3_float": 0.11250000447034836,
+   "payload_bytes": 564
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 3,
+  "name": "letter_G.bix",
+  "size": 1192,
+  "offset": 26338,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 34,
+   "field3_float": 0.30000001192092896,
+   "payload_bytes": 1176
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 4,
+  "name": "letter_E.bix",
+  "size": 976,
+  "offset": 27530,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 28,
+   "field3_float": 0.30000001192092896,
+   "payload_bytes": 960
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 5,
+  "name": "letter_K.bix",
+  "size": 976,
+  "offset": 28506,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 28,
+   "field3_float": 0.30000001192092896,
+   "payload_bytes": 960
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 6,
+  "name": "letter_A.bix",
+  "size": 1024,
+  "offset": 29482,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 28,
+   "field3_float": -0.6000000238418579,
+   "payload_bytes": 1008
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 7,
+  "name": "letter_N.bix",
+  "size": 1120,
+  "offset": 30506,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 32,
+   "field3_float": -0.15000000596046448,
+   "payload_bytes": 1104
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 8,
+  "name": "letter_S.bix",
+  "size": 1120,
+  "offset": 31626,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 32,
+   "field3_float": 0.30000001192092896,
+   "payload_bytes": 1104
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 9,
+  "name": "trigger_pickup.bix",
+  "size": 256,
+  "offset": 32746,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 8,
+   "field3_float": 0.3499999940395355,
+   "payload_bytes": 240
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 10,
+  "name": "seeker_explode.bix",
+  "size": 12496,
+  "offset": 33002,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 13,
+   "field2": 78,
+   "field3_float": -0.8705599904060364,
+   "payload_bytes": 12480
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 11,
+  "name": "wall_explosion.bix",
+  "size": 6568,
+  "offset": 45498,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 30,
+   "field2": 18,
+   "field3_float": -0.6449999809265137,
+   "payload_bytes": 6552
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 12,
+  "name": "teleport_effect.bix",
+  "size": 16648,
+  "offset": 52066,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 18,
+   "field2": 73,
+   "field3_float": -0.2374500036239624,
+   "payload_bytes": 16632
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 13,
+  "name": "snake_seeker.bix",
+  "size": 6520,
+  "offset": 68714,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 20,
+   "field2": 25,
+   "field3_float": -0.458605021238327,
+   "payload_bytes": 6504
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 14,
+  "name": "snake_death_effect.bix",
+  "size": 22780,
+  "offset": 75234,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 25,
+   "field2": 73,
+   "field3_float": -0.13860000669956207,
+   "payload_bytes": 22764
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 15,
+  "name": "seeker_eat.bix",
+  "size": 7528,
+  "offset": 98014,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 40,
+   "field2": 15,
+   "field3_float": -0.0,
+   "payload_bytes": 7512
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 16,
+  "name": "seeker.bix",
+  "size": 3928,
+  "offset": 105542,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 20,
+   "field2": 15,
+   "field3_float": -0.0,
+   "payload_bytes": 3912
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 17,
+  "name": "teleport_explosion.bix",
+  "size": 8944,
+  "offset": 109470,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 10,
+   "field2": 72,
+   "field3_float": -0.2613545060157776,
+   "payload_bytes": 8928
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 18,
+  "name": "teleport.bix",
+  "size": 448,
+  "offset": 118414,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 12,
+   "field3_float": 0.0,
+   "payload_bytes": 432
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 19,
+  "name": "tunnel_explosion.bix",
+  "size": 5968,
+  "offset": 118862,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 10,
+   "field2": 48,
+   "field3_float": -0.20176199078559875,
+   "payload_bytes": 5952
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 20,
+  "name": "tunnel.bix",
+  "size": 328,
+  "offset": 124830,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 10,
+   "field3_float": -0.0,
+   "payload_bytes": 312
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 21,
+  "name": "sheild_explosion.bix",
+  "size": 26800,
+  "offset": 125158,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 10,
+   "field2": 216,
+   "field3_float": -0.016995001584291458,
+   "payload_bytes": 26784
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 22,
+  "name": "sheild.bix",
+  "size": 1384,
+  "offset": 151958,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 42,
+   "field3_float": -0.0,
+   "payload_bytes": 1368
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 23,
+  "name": "pickup_explosion.bix",
+  "size": 7456,
+  "offset": 153342,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 10,
+   "field2": 60,
+   "field3_float": 0.710407555103302,
+   "payload_bytes": 7440
+  }
+ },
+ {
+  "archive": "6r45-zz03",
+  "archive_name": "6R45-ZZ03.PAK",
+  "archive_index": 3,
+  "index": 24,
+  "name": "pickup.bix",
+  "size": 400,
+  "offset": 160798,
+  "kind": "3-D effect animation",
+  "bix": {
+   "field0": 1,
+   "n_frames": 1,
+   "field2": 12,
+   "field3_float": 0.5815575122833252,
+   "payload_bytes": 384
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 0,
+  "name": "Word_Complete1_1.adp",
+  "size": 5216,
+  "offset": 1031,
+  "kind": "audio",
+  "adp": {
+   "size": 5216,
+   "size_mod_4": 0,
+   "top_bytes": [
+    [
+     0,
+     582
+    ],
+    [
+     136,
+     127
+    ],
+    [
+     153,
+     112
+    ],
+    [
+     8,
+     111
+    ],
+    [
+     128,
+     109
+    ],
+    [
+     137,
+     107
+    ],
+    [
+     9,
+     105
+    ],
+    [
+     144,
+     105
+    ]
+   ],
+   "zero_prefix": 220
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 1,
+  "name": "Spawn2_1.adp",
+  "size": 4682,
+  "offset": 6247,
+  "kind": "audio",
+  "adp": {
+   "size": 4682,
+   "size_mod_4": 2,
+   "top_bytes": [
+    [
+     0,
+     546
+    ],
+    [
+     144,
+     92
+    ],
+    [
+     16,
+     84
+    ],
+    [
+     153,
+     83
+    ],
+    [
+     9,
+     75
+    ],
+    [
+     145,
+     72
+    ],
+    [
+     1,
+     67
+    ],
+    [
+     152,
+     67
+    ]
+   ],
+   "zero_prefix": 210
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 2,
+  "name": "Level_Complete2_1.adp",
+  "size": 9105,
+  "offset": 10929,
+  "kind": "audio",
+  "adp": {
+   "size": 9105,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     0,
+     666
+    ],
+    [
+     16,
+     170
+    ],
+    [
+     136,
+     161
+    ],
+    [
+     128,
+     157
+    ],
+    [
+     17,
+     150
+    ],
+    [
+     33,
+     145
+    ],
+    [
+     153,
+     144
+    ],
+    [
+     1,
+     143
+    ]
+   ],
+   "zero_prefix": 213
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 3,
+  "name": "Extra_Life1_1.adp",
+  "size": 4635,
+  "offset": 20034,
+  "kind": "audio",
+  "adp": {
+   "size": 4635,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     504
+    ],
+    [
+     153,
+     165
+    ],
+    [
+     136,
+     156
+    ],
+    [
+     154,
+     147
+    ],
+    [
+     137,
+     140
+    ],
+    [
+     9,
+     109
+    ],
+    [
+     170,
+     109
+    ],
+    [
+     171,
+     105
+    ]
+   ],
+   "zero_prefix": 215
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 4,
+  "name": "Tunnel2_2.adp",
+  "size": 2797,
+  "offset": 24669,
+  "kind": "audio",
+  "adp": {
+   "size": 2797,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     136,
+     61
+    ],
+    [
+     128,
+     57
+    ],
+    [
+     16,
+     54
+    ],
+    [
+     9,
+     53
+    ],
+    [
+     129,
+     51
+    ],
+    [
+     8,
+     51
+    ],
+    [
+     144,
+     50
+    ],
+    [
+     17,
+     49
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 5,
+  "name": "Time_Low1_2.adp",
+  "size": 1278,
+  "offset": 27466,
+  "kind": "audio",
+  "adp": {
+   "size": 1278,
+   "size_mod_4": 2,
+   "top_bytes": [
+    [
+     128,
+     116
+    ],
+    [
+     8,
+     104
+    ],
+    [
+     0,
+     78
+    ],
+    [
+     136,
+     78
+    ],
+    [
+     129,
+     43
+    ],
+    [
+     9,
+     38
+    ],
+    [
+     24,
+     26
+    ],
+    [
+     144,
+     25
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 6,
+  "name": "Take_Lead1_1.adp",
+  "size": 3493,
+  "offset": 28744,
+  "kind": "audio",
+  "adp": {
+   "size": 3493,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     0,
+     968
+    ],
+    [
+     144,
+     258
+    ],
+    [
+     16,
+     243
+    ],
+    [
+     1,
+     241
+    ],
+    [
+     9,
+     223
+    ],
+    [
+     153,
+     207
+    ],
+    [
+     17,
+     138
+    ],
+    [
+     145,
+     129
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 7,
+  "name": "Solid_Wall4_2.adp",
+  "size": 2646,
+  "offset": 32237,
+  "kind": "audio",
+  "adp": {
+   "size": 2646,
+   "size_mod_4": 2,
+   "top_bytes": [
+    [
+     128,
+     66
+    ],
+    [
+     0,
+     60
+    ],
+    [
+     136,
+     55
+    ],
+    [
+     152,
+     51
+    ],
+    [
+     24,
+     51
+    ],
+    [
+     9,
+     51
+    ],
+    [
+     144,
+     50
+    ],
+    [
+     25,
+     50
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 8,
+  "name": "Select2_1.adp",
+  "size": 403,
+  "offset": 34883,
+  "kind": "audio",
+  "adp": {
+   "size": 403,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     203,
+     14
+    ],
+    [
+     51,
+     12
+    ],
+    [
+     33,
+     11
+    ],
+    [
+     50,
+     10
+    ],
+    [
+     155,
+     10
+    ],
+    [
+     185,
+     9
+    ],
+    [
+     171,
+     9
+    ],
+    [
+     19,
+     9
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 9,
+  "name": "Score1_2.adp",
+  "size": 388,
+  "offset": 35286,
+  "kind": "audio",
+  "adp": {
+   "size": 388,
+   "size_mod_4": 0,
+   "top_bytes": [
+    [
+     32,
+     12
+    ],
+    [
+     1,
+     9
+    ],
+    [
+     137,
+     8
+    ],
+    [
+     17,
+     7
+    ],
+    [
+     2,
+     7
+    ],
+    [
+     35,
+     7
+    ],
+    [
+     16,
+     7
+    ],
+    [
+     171,
+     7
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 10,
+  "name": "PPath_Comp1_3.adp",
+  "size": 7696,
+  "offset": 35674,
+  "kind": "audio",
+  "adp": {
+   "size": 7696,
+   "size_mod_4": 0,
+   "top_bytes": [
+    [
+     1,
+     138
+    ],
+    [
+     137,
+     127
+    ],
+    [
+     16,
+     127
+    ],
+    [
+     169,
+     124
+    ],
+    [
+     0,
+     124
+    ],
+    [
+     17,
+     120
+    ],
+    [
+     153,
+     119
+    ],
+    [
+     136,
+     117
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 11,
+  "name": "PPath_Collect3_1.adp",
+  "size": 393,
+  "offset": 43370,
+  "kind": "audio",
+  "adp": {
+   "size": 393,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     8,
+     29
+    ],
+    [
+     145,
+     28
+    ],
+    [
+     128,
+     27
+    ],
+    [
+     136,
+     17
+    ],
+    [
+     9,
+     16
+    ],
+    [
+     0,
+     14
+    ],
+    [
+     25,
+     11
+    ],
+    [
+     24,
+     10
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 12,
+  "name": "Pickup1_2.adp",
+  "size": 5560,
+  "offset": 43763,
+  "kind": "audio",
+  "adp": {
+   "size": 5560,
+   "size_mod_4": 0,
+   "top_bytes": [
+    [
+     0,
+     188
+    ],
+    [
+     1,
+     120
+    ],
+    [
+     17,
+     114
+    ],
+    [
+     16,
+     109
+    ],
+    [
+     25,
+     101
+    ],
+    [
+     145,
+     98
+    ],
+    [
+     129,
+     96
+    ],
+    [
+     136,
+     87
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 13,
+  "name": "Page_Change2_1.adp",
+  "size": 1067,
+  "offset": 49323,
+  "kind": "audio",
+  "adp": {
+   "size": 1067,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     128,
+     32
+    ],
+    [
+     8,
+     30
+    ],
+    [
+     136,
+     28
+    ],
+    [
+     152,
+     24
+    ],
+    [
+     0,
+     23
+    ],
+    [
+     24,
+     20
+    ],
+    [
+     137,
+     19
+    ],
+    [
+     153,
+     19
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 14,
+  "name": "Invincible1_2.adp",
+  "size": 2609,
+  "offset": 50390,
+  "kind": "audio",
+  "adp": {
+   "size": 2609,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     136,
+     57
+    ],
+    [
+     128,
+     52
+    ],
+    [
+     17,
+     51
+    ],
+    [
+     0,
+     49
+    ],
+    [
+     1,
+     48
+    ],
+    [
+     137,
+     46
+    ],
+    [
+     32,
+     45
+    ],
+    [
+     24,
+     44
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 15,
+  "name": "Hyperspace2_2.adp",
+  "size": 9664,
+  "offset": 52999,
+  "kind": "audio",
+  "adp": {
+   "size": 9664,
+   "size_mod_4": 0,
+   "top_bytes": [
+    [
+     136,
+     220
+    ],
+    [
+     152,
+     196
+    ],
+    [
+     0,
+     191
+    ],
+    [
+     8,
+     191
+    ],
+    [
+     128,
+     189
+    ],
+    [
+     137,
+     178
+    ],
+    [
+     9,
+     174
+    ],
+    [
+     153,
+     167
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 16,
+  "name": "Die2_1.adp",
+  "size": 8335,
+  "offset": 62663,
+  "kind": "audio",
+  "adp": {
+   "size": 8335,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     128,
+     199
+    ],
+    [
+     0,
+     190
+    ],
+    [
+     8,
+     167
+    ],
+    [
+     1,
+     166
+    ],
+    [
+     144,
+     165
+    ],
+    [
+     136,
+     160
+    ],
+    [
+     17,
+     160
+    ],
+    [
+     152,
+     157
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 17,
+  "name": "Continue_Count1_1.adp",
+  "size": 3621,
+  "offset": 70998,
+  "kind": "audio",
+  "adp": {
+   "size": 3621,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     17,
+     73
+    ],
+    [
+     170,
+     62
+    ],
+    [
+     9,
+     58
+    ],
+    [
+     16,
+     58
+    ],
+    [
+     169,
+     57
+    ],
+    [
+     186,
+     55
+    ],
+    [
+     1,
+     54
+    ],
+    [
+     0,
+     53
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 18,
+  "name": "Break_Wall3_2.adp",
+  "size": 2381,
+  "offset": 74619,
+  "kind": "audio",
+  "adp": {
+   "size": 2381,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     8,
+     53
+    ],
+    [
+     24,
+     52
+    ],
+    [
+     136,
+     47
+    ],
+    [
+     0,
+     45
+    ],
+    [
+     129,
+     44
+    ],
+    [
+     16,
+     43
+    ],
+    [
+     9,
+     43
+    ],
+    [
+     152,
+     42
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 19,
+  "name": "Boost_Expired2_2.adp",
+  "size": 2129,
+  "offset": 77000,
+  "kind": "audio",
+  "adp": {
+   "size": 2129,
+   "size_mod_4": 1,
+   "top_bytes": [
+    [
+     137,
+     49
+    ],
+    [
+     152,
+     45
+    ],
+    [
+     128,
+     44
+    ],
+    [
+     17,
+     43
+    ],
+    [
+     8,
+     41
+    ],
+    [
+     0,
+     41
+    ],
+    [
+     144,
+     38
+    ],
+    [
+     16,
+     38
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz04",
+  "archive_name": "6R45-ZZ04.PAK",
+  "archive_index": 4,
+  "index": 20,
+  "name": "Boost2_2.adp",
+  "size": 3766,
+  "offset": 79129,
+  "kind": "audio",
+  "adp": {
+   "size": 3766,
+   "size_mod_4": 2,
+   "top_bytes": [
+    [
+     152,
+     82
+    ],
+    [
+     8,
+     69
+    ],
+    [
+     137,
+     67
+    ],
+    [
+     136,
+     66
+    ],
+    [
+     0,
+     66
+    ],
+    [
+     1,
+     64
+    ],
+    [
+     16,
+     59
+    ],
+    [
+     9,
+     59
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 0,
+  "name": "WarHarFDOUT1.adp",
+  "size": 8323,
+  "offset": 1423,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     186
+    ],
+    [
+     153,
+     169
+    ],
+    [
+     8,
+     165
+    ],
+    [
+     152,
+     160
+    ],
+    [
+     17,
+     159
+    ],
+    [
+     16,
+     156
+    ],
+    [
+     154,
+     149
+    ],
+    [
+     9,
+     146
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 1,
+  "name": "WarHarFDIN1.adp",
+  "size": 8323,
+  "offset": 9746,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     8,
+     173
+    ],
+    [
+     153,
+     167
+    ],
+    [
+     0,
+     166
+    ],
+    [
+     17,
+     154
+    ],
+    [
+     16,
+     146
+    ],
+    [
+     137,
+     144
+    ],
+    [
+     136,
+     142
+    ],
+    [
+     169,
+     141
+    ]
+   ],
+   "zero_prefix": 3
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 2,
+  "name": "WarHar1.adp",
+  "size": 8323,
+  "offset": 18069,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     8,
+     191
+    ],
+    [
+     136,
+     170
+    ],
+    [
+     0,
+     166
+    ],
+    [
+     153,
+     158
+    ],
+    [
+     137,
+     156
+    ],
+    [
+     152,
+     154
+    ],
+    [
+     169,
+     148
+    ],
+    [
+     17,
+     144
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 3,
+  "name": "TrevorSEQ1.adp",
+  "size": 8323,
+  "offset": 26392,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     762
+    ],
+    [
+     9,
+     601
+    ],
+    [
+     144,
+     596
+    ],
+    [
+     25,
+     570
+    ],
+    [
+     145,
+     540
+    ],
+    [
+     16,
+     531
+    ],
+    [
+     1,
+     523
+    ],
+    [
+     153,
+     497
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 4,
+  "name": "TrevorMel1.adp",
+  "size": 8323,
+  "offset": 34715,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     9,
+     322
+    ],
+    [
+     144,
+     302
+    ],
+    [
+     8,
+     285
+    ],
+    [
+     0,
+     272
+    ],
+    [
+     136,
+     269
+    ],
+    [
+     128,
+     249
+    ],
+    [
+     145,
+     247
+    ],
+    [
+     16,
+     233
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 5,
+  "name": "RVSEGUIT1.ADP",
+  "size": 8323,
+  "offset": 43038,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     241
+    ],
+    [
+     128,
+     220
+    ],
+    [
+     8,
+     209
+    ],
+    [
+     136,
+     201
+    ],
+    [
+     17,
+     175
+    ],
+    [
+     16,
+     163
+    ],
+    [
+     153,
+     160
+    ],
+    [
+     1,
+     159
+    ]
+   ],
+   "zero_prefix": 1
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 6,
+  "name": "PadMel1.adp",
+  "size": 33367,
+  "offset": 51361,
+  "kind": "audio",
+  "adp": {
+   "size": 33367,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     8,
+     646
+    ],
+    [
+     0,
+     633
+    ],
+    [
+     128,
+     621
+    ],
+    [
+     136,
+     603
+    ],
+    [
+     1,
+     593
+    ],
+    [
+     144,
+     585
+    ],
+    [
+     16,
+     574
+    ],
+    [
+     152,
+     573
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 7,
+  "name": "FutMin2.adp",
+  "size": 16671,
+  "offset": 84728,
+  "kind": "audio",
+  "adp": {
+   "size": 16671,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     303
+    ],
+    [
+     128,
+     299
+    ],
+    [
+     24,
+     273
+    ],
+    [
+     136,
+     272
+    ],
+    [
+     8,
+     271
+    ],
+    [
+     144,
+     265
+    ],
+    [
+     137,
+     257
+    ],
+    [
+     16,
+     253
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 8,
+  "name": "FutMin1.adp",
+  "size": 16671,
+  "offset": 101399,
+  "kind": "audio",
+  "adp": {
+   "size": 16671,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     332
+    ],
+    [
+     128,
+     307
+    ],
+    [
+     17,
+     306
+    ],
+    [
+     153,
+     300
+    ],
+    [
+     8,
+     295
+    ],
+    [
+     136,
+     289
+    ],
+    [
+     16,
+     279
+    ],
+    [
+     24,
+     275
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 9,
+  "name": "FutMed2.adp",
+  "size": 16671,
+  "offset": 118070,
+  "kind": "audio",
+  "adp": {
+   "size": 16671,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     287
+    ],
+    [
+     128,
+     286
+    ],
+    [
+     8,
+     285
+    ],
+    [
+     152,
+     272
+    ],
+    [
+     136,
+     271
+    ],
+    [
+     170,
+     265
+    ],
+    [
+     51,
+     259
+    ],
+    [
+     153,
+     251
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 10,
+  "name": "FutMed1.adp",
+  "size": 16671,
+  "offset": 134741,
+  "kind": "audio",
+  "adp": {
+   "size": 16671,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     136,
+     293
+    ],
+    [
+     152,
+     282
+    ],
+    [
+     0,
+     281
+    ],
+    [
+     128,
+     278
+    ],
+    [
+     1,
+     277
+    ],
+    [
+     9,
+     272
+    ],
+    [
+     137,
+     263
+    ],
+    [
+     8,
+     256
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 11,
+  "name": "Drums_Medium1.adp",
+  "size": 16671,
+  "offset": 151412,
+  "kind": "audio",
+  "adp": {
+   "size": 16671,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     799
+    ],
+    [
+     25,
+     552
+    ],
+    [
+     145,
+     519
+    ],
+    [
+     9,
+     517
+    ],
+    [
+     144,
+     514
+    ],
+    [
+     16,
+     497
+    ],
+    [
+     1,
+     460
+    ],
+    [
+     153,
+     394
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 12,
+  "name": "DelayDecay2.adp",
+  "size": 8323,
+  "offset": 168083,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     811
+    ],
+    [
+     18,
+     226
+    ],
+    [
+     154,
+     188
+    ],
+    [
+     32,
+     181
+    ],
+    [
+     3,
+     169
+    ],
+    [
+     176,
+     165
+    ],
+    [
+     193,
+     164
+    ],
+    [
+     73,
+     163
+    ]
+   ],
+   "zero_prefix": 302
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 13,
+  "name": "DelayDecay1.adp",
+  "size": 16671,
+  "offset": 176406,
+  "kind": "audio",
+  "adp": {
+   "size": 16671,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     3777
+    ],
+    [
+     16,
+     307
+    ],
+    [
+     17,
+     226
+    ],
+    [
+     1,
+     223
+    ],
+    [
+     9,
+     210
+    ],
+    [
+     41,
+     204
+    ],
+    [
+     33,
+     203
+    ],
+    [
+     2,
+     200
+    ]
+   ],
+   "zero_prefix": 106
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 14,
+  "name": "AMBSANDH4.adp",
+  "size": 8323,
+  "offset": 193077,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     17,
+     186
+    ],
+    [
+     128,
+     170
+    ],
+    [
+     0,
+     164
+    ],
+    [
+     16,
+     164
+    ],
+    [
+     136,
+     162
+    ],
+    [
+     8,
+     154
+    ],
+    [
+     153,
+     152
+    ],
+    [
+     1,
+     150
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 15,
+  "name": "AMBSANDH3.adp",
+  "size": 8323,
+  "offset": 201400,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     168
+    ],
+    [
+     8,
+     165
+    ],
+    [
+     136,
+     165
+    ],
+    [
+     128,
+     160
+    ],
+    [
+     16,
+     149
+    ],
+    [
+     137,
+     146
+    ],
+    [
+     17,
+     141
+    ],
+    [
+     1,
+     141
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 16,
+  "name": "AMBSANDH2.adp",
+  "size": 8323,
+  "offset": 209723,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     188
+    ],
+    [
+     136,
+     174
+    ],
+    [
+     16,
+     159
+    ],
+    [
+     128,
+     152
+    ],
+    [
+     1,
+     146
+    ],
+    [
+     17,
+     143
+    ],
+    [
+     137,
+     143
+    ],
+    [
+     153,
+     135
+    ]
+   ],
+   "zero_prefix": 0
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 17,
+  "name": "AMBSANDH1.adp",
+  "size": 8323,
+  "offset": 218046,
+  "kind": "audio",
+  "adp": {
+   "size": 8323,
+   "size_mod_4": 3,
+   "top_bytes": [
+    [
+     0,
+     181
+    ],
+    [
+     1,
+     148
+    ],
+    [
+     16,
+     143
+    ],
+    [
+     9,
+     139
+    ],
+    [
+     152,
+     138
+    ],
+    [
+     128,
+     136
+    ],
+    [
+     8,
+     134
+    ],
+    [
+     137,
+     131
+    ]
+   ],
+   "zero_prefix": 1
+  }
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 18,
+  "name": "final_seq_8.txt",
+  "size": 3351,
+  "offset": 226369,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 19,
+  "name": "full_beat_seq_7.txt",
+  "size": 3621,
+  "offset": 229720,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 20,
+  "name": "med_beat_6.txt",
+  "size": 2368,
+  "offset": 233341,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 21,
+  "name": "light_beat_5.txt",
+  "size": 2462,
+  "offset": 235709,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 22,
+  "name": "ambient_melody_beat_4.txt",
+  "size": 3944,
+  "offset": 238171,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 23,
+  "name": "ambient_melody_3.txt",
+  "size": 3344,
+  "offset": 242115,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 24,
+  "name": "ambient_extras_2.txt",
+  "size": 2980,
+  "offset": 245459,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 25,
+  "name": "ambient_1.txt",
+  "size": 2387,
+  "offset": 248439,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 26,
+  "name": "game_end_1.txt",
+  "size": 1369,
+  "offset": 250826,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 27,
+  "name": "menu_1.txt",
+  "size": 2316,
+  "offset": 252195,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 28,
+  "name": "grooveBank.txt",
+  "size": 430,
+  "offset": 254511,
+  "kind": "text/script"
+ },
+ {
+  "archive": "6r45-zz05",
+  "archive_name": "6R45-ZZ05.PAK",
+  "archive_index": 5,
+  "index": 29,
+  "name": "grooveMaster.txt",
+  "size": 1386,
+  "offset": 254941,
+  "kind": "text/script"
+ }
+]

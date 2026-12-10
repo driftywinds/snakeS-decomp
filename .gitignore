@@ -12,11 +12,12 @@ __pycache__/
 /work/ghidra_out/
 /work/ghidra_projects/
 /work/elf/
+/work/elf_launcher/
 /work/analysis/
 /work/sis/
-/work/pak/
 /work/assets/
 /work/disasm/
+/work/pak/_scratch/
 
 # kept in the repo: work/decompiled/ (the decompiled C), work/symbols/,
-# work/validation.txt
+# work/validation.txt, work/pak/ (extracted assets + inventory)

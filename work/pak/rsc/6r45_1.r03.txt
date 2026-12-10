@@ -1,0 +1,716 @@
+# strings from 6r45_1.r03 (28228 bytes)
+# format: <hex offset> <length>\t<string>
+000074   4	DUMP
+00007E   6	SNAKES
+00008C  13	Spiel starten
+0000A8  19	Neues Spiel starten
+0000D0  13	Spiel starten
+0000EC   8	Optionen
+0000FE  10	Highscores
+000114   7	Beenden
+000124  17	qtn_snte_new_game
+000148  19	qtn_snte_game_title
+000170  16	Daten beschädigt
+000192  10	Fortsetzen
+0001A8  13	Einzelspieler
+0001C4  13	Einzelspieler
+0001E0  11	Multiplayer
+0001F8  11	Multiplayer
+000210  24	qtn_snte_multigame_setup
+000242  11	Spiel-Setup
+00025A  22	Auf Spieler warten ...
+000288  15	Erneut spielen?
+0002A8  28	Multiplayer-Spiel abbrechen?
+0002E2  18	Spieler-Verbindung
+000308  31	Ankommende Verbindung annehmen?
+000348  18	Spieler rauswerfen
+00036E  29	Spieler aus dem Spiel werfen?
+0003AA  26	Multiplayer-Spiel beenden?
+0003E0  14	Spiel beenden?
+0003FE  21	Beenden und speichern
+00042A  27	Beenden und nicht speichern
+000462  28	Fortschritt wird gespeichert
+00049C  15	qtn_snte_colour
+0004BC  27	qtn_snte_gamemode_evolution
+0004F4  13	Vorherrschaft
+000510   5	Kampf
+00051C   9	Zeitspiel
+000530  18	Volltreffer-Zähler
+000556  11	%U Sekunden
+00056E  26	Erster bei %U Volltreffern
+0005A4  18	qtn_snte_game_mode
+0005CA  21	qtn_snte_classic_mode
+0005F6  20	qtn_snte_techno_mode
+000620  25	qtn_snte_multiplayer_game
+000654  13	Spiel starten
+000670  26	qtn_snte_connectallclients
+0006A6  13	Spiel starten
+0006C2  12	Spiel leiten
+0006DC  20	Verbindung abgelehnt
+000706  41	Zeitüberschreitung bei Verbindungsanfrage
+00075A  20	Verbindung abgelehnt
+000784  35	Verbindung vom Gastgeber abgelehnt.
+0007CC  34	Verbindung vom Gastgeber getrennt.
+000812  38	Du wurdest vom Gastgeber rausgeworfen.
+000860  21	Verbindung angenommen
+00088C  36	Verbindung vom Gastgeber angenommen.
+0008D6  30	Auf weitere Spieler warten ...
+000914   8	Optionen
+000926  12	Spiel senden
+000940   6	Tasten
+00094E   5	Sound
+00095A   7	Sprache
+00096A  18	qtn_snte_key_setup
+000990   3	CPU
+000998   5	Offen
+0009A4   3	-X-
+0009AC  10	Rauswerfen
+0009C2  19	qtn_snte_ply_colour
+0009EA   9	Gastgeber
+0009FE   5	Okay?
+000A0A   6	Tasten
+000A18   6	Links:
+000A26   7	Rechts:
+000A36   6	Boost:
+000A44  11	Aktivieren:
+000A5C  14	Scharfe Kurve:
+000A7A   8	Bremsen:
+000A8C  17	Nach links sehen:
+000AB0  18	Nach rechts sehen:
+000AD6   7	Kamera:
+000AE6   8	Standard
+000AF8   6	Fertig
+000B06   7	Sprache
+000B16  20	qtn_snte_select_lang
+000B40   7	English
+000B50   8	Français
+000B62   8	Italiano
+000B74   7	Deutsch
+000B84   7	Español
+000B94   5	Sound
+000BA0  20	qtn_snte_sound_setup
+000BCA   7	Effekte
+000BDA   5	Musik
+000BE6  10	Lautstärke
+000BFC   6	Fertig
+000C0A  21	qtn_snte_sounds_title
+000C36  18	qtn_snte_sounds_on
+000C5C  19	qtn_snte_sounds_off
+000C84  19	Bei Anruf abspielen
+000CAC  15	Bei Anruf stumm
+000CCC  18	qtn_snte_quit_game
+000CF2  17	Wirklich beenden?
+000D16   8	Ergebnis
+000D28  23	Highscores zurücksetzen
+000D58  32	Highscore-Tabellen zurücksetzen?
+000D9A  29	qtn_snte_hiscorereset_confirm
+000DD6  10	Spieldaten
+000DEC  20	Alle Daten entfernen
+000E16  26	Alle Spieldaten entfernen?
+000E4C  10	Spieldaten
+000E62  25	Gemeinsamer Speicher voll
+000E96  34	Lösch Daten und versuch es erneut.
+000F4C   5	Pause
+000F58  10	Fortsetzen
+000F6E   8	Optionen
+000F80  13	Spiel beenden
+000F9C  28	qtn_snte_waiting_for_players
+000FD6   7	-- 1 --
+000FE6   7	-- 2 --
+000FF6   7	-- 3 --
+001006   7	-- 4 --
+001016   9	Abbrechen
+00102A  13	Spiel starten
+001046  27	Mit Gastgeber verbinden ...
+00107E  31	Mit allen Clients verbinden ...
+0010BE  22	Spiel unterbrochen von
+0010EC  25	Client hat Spiel beendet.
+001120  22	hat das Spiel beendet.
+00114E  28	Gastgeber hat Spiel beendet.
+001188  32	Spiel vom Gastgeber abgebrochen.
+0011CA  24	Mit Gastgeber verbunden.
+0011FC  25	Auf Spielstart warten ...
+001230  13	Verbinden ...
+00124C  13	Verbinden ...
+001268   4	ENDE
+001272  18	qtn_snte_game_over
+001298  14	Spiel beendet.
+0012B6  14	qtn_snte_score
+0012D4   9	Hauptmenü
+0012E8  13	Aktualisieren
+001304  10	Suchen ...
+00131A   4	(%U)
+001324  16	Gastgeber wählen
+001346  14	qtn_snte_help1
+001364  14	qtn_snte_help2
+001382  14	qtn_snte_help3
+0013A0  14	qtn_snte_help4
+0013BE  14	qtn_snte_help5
+00140E   9	Anleitung
+001422   9	Anleitung
+001436  28	Steuere deine Schlange durch
+001470  26	die Levels, sammle Extras,
+0014A6  24	Boni und andere Pickups,
+0014D8  22	während du Feinde und 
+001506  18	Gefahren meidest. 
+00152C   1	 
+001530  23	Du kannst die Schlange 
+001560  20	weder anhalten noch 
+00158A  18	rückwärts bewegen.
+0015B0   9	Anleitung
+0015C4  28	Steuere deine Schlange durch
+0015FE  29	Lenken nach links und rechts.
+00163A  28	Kollisionen verringern deine
+001674  29	Energie. Wenn dir die Energie
+0016B0  26	ausgeht oder du mit deinem
+0016E6  25	Schwanz kollidierst, wird
+00171A  28	deine Schlange zerstört. Mit
+001754  29	grünen Energie-Pickups füllst
+001790  28	du deine Energie wieder auf.
+0017CA   9	Anleitung
+0017DE  30	Boost wird verwendet, um deine
+00181C  26	Schlange zu beschleunigen 
+001852  16	oder zu bremsen.
+001874  25	Deine Boost-Fähigkeit ist
+0018A8   9	begrenzt.
+0018BC   1	 
+0018C0  28	Sie kann durch Sammeln roter
+0018FA  29	Boost-Pickups wieder gefüllt 
+001936   7	werden.
+001946   9	Anleitung
+00195A   1	 
+00195E   1	 
+001962   1	 
+001966  22	Sammle Schutzschild-, 
+001994  23	Hyperraum-, Tunnel- und
+0019C4  16	Drohnen-Extras. 
+0019E6   1	 
+0019EA   1	 
+0019EE   1	 
+0019F2   9	Anleitung
+001A06   1	 
+001A0A  29	Schild schützt vor Schlangen.
+001A46  27	Hyperraum versetzt dich an 
+001A7E  28	einen neuen Ort in der Welt.
+001AB8  26	Tunnel bringt dich auf die
+001AEE  22	andere Seite der Welt.
+001B1C  29	Drohne fügt anderen Schlangen
+001B58  12	Schaden zu. 
+001B72   1	 
+001B76   9	Anleitung
+001B8A  24	Das Spiel hat zwei Modi.
+001BBC  24	Beim Einzelspieler-Spiel
+001BEE  19	musst du eine Reihe
+001C16  23	herausfordernder Levels
+001C46  27	meistern. Beim Multiplayer-
+001C7E  26	Spiel kannst dumit anderen
+001CB4  22	Leuten über Bluetooth®
+001CE2  29	Wireless-Verbindung spielen. 
+001D1E   1	 
+001D22   9	Anleitung
+001D36  25	Einzelspieler: Der blaue 
+001D6A  28	Balken muss leer werden zum 
+001DA4  30	Aufstieg in das nächste Level.
+001DE2  25	Folg den Kraftpfaden, um 
+001E16  28	maximale Punkte zu erhalten.
+001E50   1	 
+001E54  26	Leer den Balken, bevor die
+001E8A  28	Zeit abläuft, um einen Bonus
+001EC4  12	zu bekommen.
+001EDE   9	Anleitung
+001EF2  22	Multiplayer: Du musst 
+001F20  28	innerhalb des Zeitlimits die
+001F5A  24	meisten Punkte bekommen.
+001F8C   1	 
+001F90  28	Zwing Feinde zu Kollisionen 
+001FCA  30	oder greif sie mit aktiviertem
+002008  16	Schutzschild an.
+00202A   1	 
+00202E   1	 
+002032   9	Anleitung
+002046  30	Um ein Bluetooth® Multiplayer-
+002084  30	Spiel zu starten, fungiert ein
+0020C2  26	Spieler als Gastgeber und 
+0020F8  29	stellt die Spieloptionen ein.
+002134   1	 
+002138  27	Bis zu drei Spieler können 
+002170  28	beitreten und der Gastgeber 
+0021AA  18	startet das Spiel.
+0021D0   1	 
+0021D4   9	Anleitung
+0021E8  31	Im Multiplayer-Modus zeigt das 
+002228  27	Schlangen-Sonar an, wo sich
+002260  30	sich die feindlichen Schlangen
+00229E  18	aufhalten könnten.
+0022C5  23	Das Sonar dreht sich um
+0022F5  25	den Kopf der Schlange und
+002329  29	blinkt rot, wenn es in einer 
+002365  27	Linie mit einem Gegner ist.
+00239D  26	qtn_snte_txt_story_title_1
+0023D3  27	qtn_snte_txt_story_line_1_1
+00240B  27	qtn_snte_txt_story_line_1_2
+002443  27	qtn_snte_txt_story_line_1_3
+00247B  27	qtn_snte_txt_story_line_1_4
+0024B3  27	qtn_snte_txt_story_line_1_5
+0024EB  27	qtn_snte_txt_story_line_1_6
+002523  27	qtn_snte_txt_story_line_1_7
+00255B  27	qtn_snte_txt_story_line_1_8
+002593  27	qtn_snte_txt_story_line_1_9
+0025CB  23	qtn_snte_txt_story_skip
+0025FB  26	qtn_snte_txt_story_title_2
+002631  27	qtn_snte_txt_story_line_2_1
+002669  27	qtn_snte_txt_story_line_2_2
+0026A1  27	qtn_snte_txt_story_line_2_3
+0026D9  27	qtn_snte_txt_story_line_2_4
+002711  27	qtn_snte_txt_story_line_2_5
+002749  27	qtn_snte_txt_story_line_2_6
+002781  27	qtn_snte_txt_story_line_2_7
+0027B9  27	qtn_snte_txt_story_line_2_8
+0027F1  27	qtn_snte_txt_story_line_2_9
+002829  26	qtn_snte_txt_story_title_3
+00285F  27	qtn_snte_txt_story_line_3_1
+002897  27	qtn_snte_txt_story_line_3_2
+0028CF  27	qtn_snte_txt_story_line_3_3
+002907  27	qtn_snte_txt_story_line_3_4
+00293F  27	qtn_snte_txt_story_line_3_5
+002977  27	qtn_snte_txt_story_line_3_6
+0029AF  27	qtn_snte_txt_story_line_3_7
+0029E7  27	qtn_snte_txt_story_line_3_8
+002A1F  27	qtn_snte_txt_story_line_3_9
+002A57  26	qtn_snte_txt_story_title_4
+002A8D  27	qtn_snte_txt_story_line_4_1
+002AC5  27	qtn_snte_txt_story_line_4_2
+002AFD  27	qtn_snte_txt_story_line_4_3
+002B35  27	qtn_snte_txt_story_line_4_4
+002B6D  27	qtn_snte_txt_story_line_4_5
+002BA5  27	qtn_snte_txt_story_line_4_6
+002BDD  27	qtn_snte_txt_story_line_4_7
+002C15  27	qtn_snte_txt_story_line_4_8
+002C4D  27	qtn_snte_txt_story_line_4_9
+002C85  26	qtn_snte_txt_story_title_5
+002CBB  27	qtn_snte_txt_story_line_5_1
+002CF3  27	qtn_snte_txt_story_line_5_2
+002D2B  27	qtn_snte_txt_story_line_5_3
+002D63  27	qtn_snte_txt_story_line_5_4
+002D9B  27	qtn_snte_txt_story_line_5_5
+002DD3  27	qtn_snte_txt_story_line_5_6
+002E0B  27	qtn_snte_txt_story_line_5_7
+002E43  27	qtn_snte_txt_story_line_5_8
+002E7B  27	qtn_snte_txt_story_line_5_9
+002EB3  26	qtn_snte_txt_story_title_6
+002EE9  27	qtn_snte_txt_story_line_6_1
+002F21  27	qtn_snte_txt_story_line_6_2
+002F59  27	qtn_snte_txt_story_line_6_3
+002F91  27	qtn_snte_txt_story_line_6_4
+002FC9  27	qtn_snte_txt_story_line_6_5
+003001  27	qtn_snte_txt_story_line_6_6
+003039  27	qtn_snte_txt_story_line_6_7
+003071  27	qtn_snte_txt_story_line_6_8
+0030A9  27	qtn_snte_txt_story_line_6_9
+0030E1  26	qtn_snte_txt_story_title_7
+003117  27	qtn_snte_txt_story_line_7_1
+00314F  27	qtn_snte_txt_story_line_7_2
+003187  27	qtn_snte_txt_story_line_7_3
+0031BF  27	qtn_snte_txt_story_line_7_4
+0031F7  27	qtn_snte_txt_story_line_7_5
+00322F  27	qtn_snte_txt_story_line_7_6
+003267  27	qtn_snte_txt_story_line_7_7
+00329F  27	qtn_snte_txt_story_line_7_8
+0032D7  27	qtn_snte_txt_story_line_7_9
+00330F   9	Hauptmenü
+003323  21	qtn_snte_clss_control
+00334F  22	qtn_snte_clss_ctrl_rel
+00337D  22	qtn_snte_clss_ctrl_abs
+0033AB  23	qtn_snte_clss_ctrl_help
+0033DB  24	qtn_snte_multi_viewpoint
+00340D  21	qtn_snte_view_classic
+003439  22	qtn_snte_view_infplane
+003467  25	qtn_snte_view_2sidedplane
+00349B  17	qtn_snte_cylinder
+0034BF  15	Nicht definiert
+0034DF  16	Steuerkreuz Hoch
+003501  17	SteuerkreuzRunter
+003525  17	Steuerkreuz Links
+003549  18	Steuerkreuz Rechts
+00356F  11	Feuer-Taste
+003587   1	0
+00358B   1	1
+00358F   1	2
+003593   1	3
+003597   1	4
+00359B   1	5
+00359F   1	6
+0035A3   1	7
+0035A7   1	8
+0035AB   1	9
+0035AF   1	*
+0035B3   1	#
+0035B7  18	Linke Auswahltaste
+0035DD  19	Rechte Auswahltaste
+003605  24	qtn_snte_txt_ctrl_method
+003637  13	Grundergebnis
+003653  26	qtn_snte_scoreSnakeEvolver
+003689  17	Level-Fortschritt
+0036AD  11	Endergebnis
+0036C5   8	Noch mal
+0036D7  24	qtn_snte_label_viewpoint
+003709  24	qtn_snte_label_timelimit
+00373B  24	qtn_snte_label_numrounds
+00376D  25	qtn_snte_label_numplayers
+0037A1  23	qtn_snte_label_gametype
+0037D1   7	FEHLER!
+0037E1  29	Kommunikation fehlgeschlagen.
+00381D  33	Verbindungsanfrage fehlgeschlagen
+003881  19	qtn_snte_floorStyle
+0038A9  23	qtn_snte_floorStyle_HEX
+0038D9  26	qtn_snte_floorStyle_SQUARE
+00390F  12	Level wählen
+003929   6	Wählen
+003938  11	Rasterboden
+003950  11	Quadratisch
+003968  18	Hexagonale Kacheln
+00398F  11	2D von oben
+0039A7  17	Unendliche Fläche
+0039CB  12	Flache Arena
+0039E5   9	Die Röhre
+0039F9   9	Die Welle
+003A0D  13	Die Halbröhre
+003A29  16	Unendliche Welle
+003A4B   8	Übergang
+003A5D  16	qtn_snte_vs_mult
+003A7F  15	qtn_snte_vs_CPU
+003A9F  15	qtn_snte_vs_plr
+003ABF  10	Highscores
+003AD5  10	Highscores
+003AEB   9	Evolution
+003AFF  13	Vorherrschaft
+003B1B   5	Kampf
+003B27  10	Ergebnisse
+003B3D  10	Entfernung
+003B53   4	Zeit
+003B5D   8	Dominanz
+003B6F   5	Siege
+003B7B   7	Schaden
+003B8B   5	Siege
+003B97  11	Volltreffer
+003BAF  18	Erster Volltreffer
+003BD5   8	Top Fünf
+003BE7   8	Top Fünf
+003BF9  13	N-Gage™ Arena
+003C15  20	qtn_snte_arena_login
+003C3F  24	Informationen überprüfen
+003C71  23	Informationen speichern
+003CA1  12	Benutzername
+003CBB   8	Passwort
+003CCD  16	Konto überprüft.
+003CEF  33	Fehler bei der Konto-Überprüfung.
+003D33  27	Terminal wird überprüft ...
+003D6B  25	Autorisierung erfolgt ...
+003D9F  35	Terminal nicht mit Konto verbunden.
+003DE7  37	Terminal mit anderem Konto verbunden.
+003E33  12	Autorisiert.
+003E4D  29	Autorisierung fehlgeschlagen.
+003E89  19	Konto-Informationen
+003EB1  22	qtn_snte_arena_hiscore
+003EDF   9	Rangliste
+003EF3   9	Evolution
+003F07  13	Vorherrschaft
+003F23   5	Kampf
+003F2F  19	Evolution-Rangliste
+003F57  10	Ergebnisse
+003F6D  10	Entfernung
+003F83   4	Zeit
+003F8D  23	Vorherrschaft-Rangliste
+003FBD   8	Dominanz
+003FCF   5	Siege
+003FDB   7	Schaden
+003FEB  15	Kampf-Rangliste
+00400B   5	Siege
+004017  11	Volltreffer
+00402F  18	Erster Volltreffer
+004055   8	Top Fünf
+004067  14	Top Fünf-Titel
+004085  18	Über N-Gage™ Arena
+0040AB  13	N-Gage™ Arena
+0040C7  11	Neues Konto
+0040DF   9	Rangliste
+0040F3  18	Über N-Gage™ Arena
+004119  17	Konto-Überprüfung
+00413D  28	Mit N-Gage™ Arena verbinden?
+004177  13	Aktualisieren
+004193   9	Mein Rang
+0041A7  14	Top-Ergebnisse
+0041C5  11	Wöchentlich
+0041DD  11	Alle Zeiten
+0041F5  31	Deine eigenen Punkte hochladen?
+004235  22	Hochladen erfolgreich.
+004263  23	Problem beim Hochladen.
+004293  26	Herunterladen erfolgreich.
+0042C9  27	Problem beim Herunterladen.
+004301  18	Über N-Gage™ Arena
+004327  27	Verbinden. Spielen. Siegen.
+00435F   1	 
+004363   1	 
+004367  29	Die N-Gage™ Arena bietet dir 
+0043A3  27	weltweiten Ruhm, weltweites
+0043DB  26	mobiles Spielen sowie eine
+004411  30	globale Spieler-Gemeinschaft.*
+00444F   1	 
+004453   1	 
+004457  18	Über N-Gage™ Arena
+00447D   1	 
+004481   1	 
+004485  30	Triff N-Gage-Spieler aus aller
+0044C3  30	Welt, zeig deine besten Moves,
+004501  31	bleib mit den neuesten N-Gage- 
+004541  29	News aktuell und vieles mehr!
+00457D   1	 
+004581   1	 
+004585   1	 
+004589  18	Über N-Gage™ Arena
+0045AF  22	Weitere Informationen 
+0045DD  16	erhältst du bei 
+0045FF  24	http://arena.n-gage.com.
+004631  27	*GPRS-Datendienst benötigt.
+004669  22	Einige Netzwerke haben
+004697  30	Einschränkungen, die sich auf 
+0046D5  30	deine Möglichkeit, die N-Gage™
+004713  25	Arena-Dienste zu nutzen, 
+004747  10	auswirken.
+00475D  15	Konto erstellen
+00477D   1	 
+004781  25	Ich stimme allen N-Gage™ 
+0047B5  25	Arena Service-Benutzungs-
+0047E9  25	bedingungen, Datenschutz-
+00481D  28	erklärungen und N-Gage.com- 
+004857  30	Site-Bedingungen, die ich auf 
+004895  25	http://ngage.com/support 
+0048C9  30	gefunden und gelesen habe, zu.
+004907  13	Ich stimme zu
+004923  13	Einstellungen
+00493F  13	Einstellungen
+00495B  19	Falsche Level-Daten
+004983   6	Weiter
+004991   6	Zurück
+00499F   6	Zurück
+0049AD   2	Ja
+0049B3   4	Nein
+0049BD  22	Konto-Infos einstellen
+0049EB  15	Konto erstellen
+004A0B   2	OK
+004A11   3	---
+004A19  10	--.--.----
+004A2F  10	TT.MM.JJJJ
+004A45  26	qtn_snte_arena_new_account
+004A7B   7	Vorname
+004A8B   8	Nachname
+004A9D   4	Land
+004AA7  12	Geburtsdatum
+004AC1  11	Geheimfrage
+004AD9  13	Geheimantwort
+004AF5   6	E-Mail
+004B03   6	Senden
+004B11  12	Glückwunsch!
+004B2C  25	Deine Konto-Informationen
+004B60  18	wurden erfolgreich
+004B86  12	registriert.
+004BA1  28	Konto-Erstellung misslungen.
+004BDD  30	Bitte später erneut versuchen.
+004C1D  29	Problem mit dem Benutzernamen
+004C59   1	 
+004C5D  27	N-Gage™ Arena Benutzername:
+004C95   1	 
+004C99  25	1) muss zwischen 4 und 15
+004CCD  18	Zeichen lang sein.
+004CF3  30	2) darf nur Buchstaben, Zahlen
+004D31  16	und _ enthalten.
+004D53  22	3) darf keine vulgären
+004D81  20	Ausdrücke enthalten.
+004DAB  24	Problem mit dem Passwort
+004DDD   1	 
+004DE1  26	N-Gage(tm) Arena Passwort:
+004E17   1	 
+004E1B  25	1) muss zwischen 4 und 15
+004E4F  18	Zeichen lang sein.
+004E75  27	2) darf nur ASCII Standard-
+004EAD  17	zeichen enthalten
+004ED1  22	3) darf keine vulgären
+004EFF  20	Ausdrücke enthalten.
+004F29  17	Altersüberprüfung
+004F4D   1	 
+004F51  29	Du musst mind. 16 Jahre sein,
+004F8D  24	um die N-Gage™ Arena zu 
+004FBF   7	nutzen.
+004FCF  27	Die Bedingungen können hier
+005007  18	eingesehen werden:
+00502D   1	 
+005031  25	http://n-gage.com/support
+005065  38	E-Mail-Adresse wird bereits verwendet.
+0050B3  29	Benutzername schon verwendet.
+0050EF  20	Spezifischer Fehler:
+005119  28	E-Mail-Adr. schon verwendet.
+005153  30	Benutzername nicht akzeptabel.
+005191  12	Benutzername
+0051AB   8	Passwort
+0051BD  21	Passwort (bestätigen)
+0051E9  32	Passwörter müssen übereinstimmen
+00522B  34	Das Geburtsdatum muss gültig sein.
+005271  36	Die E-Mail-Adresse muss gültig sein.
+0052BB  28	Mit N-Gage™ Arena verbinden?
+0052F5  13	Verbinden ...
+005311  20	Gastgeber suchen ...
+00533B  17	Client suchen ...
+00535F  13	Verbunden ...
+00537B  22	Verbindung trennen ...
+0053A9  16	Daten senden ...
+0053CB  19	Daten empfangen ...
+0053F3  20	N-Gage™ Arena-Fehler
+00541D  29	Ergebnis-Gastgeber suchen ...
+005459  25	Client-Adresse suchen ...
+00548D  22	Client-Name suchen ...
+0054BB  29	Ergebnisse initialisieren ...
+0054F7  33	Mit Ergebnis-Server verbinden ...
+00553B  33	Mit Ergebnis-Server verbunden ...
+00557F  42	Verbindung zum Ergebnis-Server trennen ...
+0055D5  28	Ergebnis-Sitzung beenden ...
+00560F  13	N-Gage™ Arena
+00562B  34	N-Gage™ Arena-Vorgang abgebrochen.
+005671  23	Identifizierungsproblem
+0056A1  44	Bitte Benutzernamen und Passwort überprüfen.
+0056FB  10	Bluetooth®
+005711  10	Bluetooth®
+005727  16	Aktueller Status
+005749  12	Terminalname
+005763   3	Ein
+00576B   3	Aus
+005773  26	qtn_snte_bluetooth_turn_ON
+0057A9  27	qtn_snte_bluetooth_turn_OFF
+0057E1  30	Bluetooth® Verbindung besetzt.
+00581F  10	Bluetooth®
+005836  21	Der gewählte Vorgang 
+005862  27	erfordert, dass Bluetooth® 
+00589A  22	Drahtlose Technologie 
+0058C8  14	aktiviert ist.
+0058E6  20	Bluetooth® Drahtlose
+005910  17	Technologie jetzt
+005934  11	aktivieren?
+00594D   9	verbinden
+005961   9	verbinden
+005975   9	verbunden
+005989   8	annehmen
+00599B   8	ablehnen
+0059AD  10	rauswerfen
+0059C3  27	Installer wird erstellt ...
+0059FB  36	Fehler beim Erstellen des Installers
+005A45  33	Mit Remote-Terminal verbinden ...
+005A89  56	Fehler oder Verbindung während Übertragung unterbrochen.
+005AFB  20	Installer senden ...
+005B25  26	Übertragung abgeschlossen.
+005B5B  23	Spieldateien senden ...
+005B8B  22	Auf Service warten ...
+005BB9  21	Erneuter Versuch ... 
+005BE5  25	Auf Verbindung warten ...
+005C19  17	Service gefunden.
+005C3D  27	qtn_snte_txt_intro_line_1_1
+005C75  27	qtn_snte_txt_intro_line_1_2
+005CAD  27	qtn_snte_txt_intro_line_1_3
+005CE5  27	qtn_snte_txt_intro_line_1_4
+005D1D  27	qtn_snte_txt_intro_line_1_5
+005D55  27	qtn_snte_txt_intro_line_1_6
+005D8D  27	qtn_snte_txt_intro_line_1_7
+005DC5  27	qtn_snte_txt_intro_line_1_8
+005DFD  27	qtn_snte_txt_intro_line_1_9
+005E35   8	Level %U
+005E47   5	BONUS
+005E53   5	LEVEL
+005E5F  17	Balken leeren, um
+005E83  15	weiterzukommen.
+005EA3   8	Sekunden
+005EB5  19	Level abgeschlossen
+005EDD  14	Bonus komplett
+005EFB   9	Zeitbonus
+005F0F  14	Gesamtergebnis
+005F2D  22	Ergebnis-Multiplikator
+005F5B   5	Level
+005F67  10	Entfernung
+005F7D   4	Zeit
+005F87  11	Endergebnis
+005F9F  11	Fortsetzen?
+005FB7   9	Leben: %U
+005FCB  11	Mitwirkende
+005FE3  11	Mitwirkende
+005FFB  10	Produktion
+006011  11	Entwicklung
+006029  15	Das Snakes-Team
+006049  26	Das Snakes-Marketing-Team:
+006080  17	Das Nokia-N-Gage-
+0060A4   8	QS-Team:
+0060B6  15	Test-Management
+0060D6  11	Testleitung
+0060EE   4	Test
+0060F8  18	Lokalisierungstest
+00611E  16	Besonderer Dank:
+006141  17	Das Nokia-N-Gage-
+006165  12	Support-Team
+006180  12	J. Dan Scott
+00619A   4	IOMO
+0061A4  11	Nick Slaven
+0061BC  15	Steve Longhurst
+0061DC  12	Andy Carvell
+0061F6   9	Nik Bowen
+00620A  12	Cameron Kerr
+006224  12	Ben Schroder
+00623E  11	Paul Zimmer
+006256  15	Chris Lipscombe
+006276  14	Glenn Broadway
+006294  12	Niall Fraser
+0062AE  11	Dave Gumble
+0062C6  11	Jussi Solja
+0062DE   9	Wini Wong
+0062F2  11	Todd Wilson
+00630A  12	Paul Breland
+006324  15	Brodie Buchanan
+006344  10	Irene Chan
+00635A  14	Julien Escueta
+006378  13	Trevor Record
+006394  12	Giulia Mauro
+0063AE  16	Luz Maria Pineda
+0063D0  19	Ingrid Schafmeister
+0063F8  18	Dr. Jonathan Sharp
+00641E  11	Chris Orton
+006436  13	Andersen Kang
+006452  10	Chris Love
+006468  10	Anuj Desai
+00647E   8	Jason Au
+006490  12	Jarmo Kuikka
+0064AA  16	Michael Folgmann
+0064CC   6	Van Ly
+0064DA  13	Amonn Phillip
+0064F6  13	Andy Rothfusz
+006512  12	Arto Joensuu
+00652C  20	1. Kampf-Volltreffer
+006556  17	Kampf-Volltreffer
+00657A  14	Kampf-Ergebnis
+006598  14	Kampf-Gewinner
+0065B6  19	Kampf unentschieden
+0065DE  21	Vorherrschaft-Schaden
+00660A  22	Vorherrschaft-Ergebnis
+006638  22	Vorherrschaft-Gewinner
+006666  27	Vorherrschaft unentschieden
+00669E  21	Deine Reise ist jetzt
+0066CA   8	zu Ende.
+0066DC  25	Nur wenige sind jemals so
+006710  25	weit in den Raum zwischen
+006744  27	aller Materie vorgedrungen.
+00677C  14	Du hast SNAKES
+00679A  11	gemeistert.
+0067B2  21	Jetzt kannst du deine
+0067DE  17	Reise fortsetzen.
+006802   1	1
+006806   1	2
+00680A   1	3
+00680E   1	4
+006812   1	5
+006816  16	Empfänger wählen
+006838  17	Herausgegeben von
+00685C  14	Entwickelt von

@@ -1,0 +1,4 @@
+# strings from 6r45_1_caption.r03 (36 bytes)
+# format: <hex offset> <length>\t<string>
+000004   6	SNAKES
+000012   6	SNAKES
