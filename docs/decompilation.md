@@ -13,13 +13,16 @@ how to read the output.
 | `6r45_1.app` — the game | `0x101FD3DB` | 643 176 | 598 | 31 | 2 130 (598 import thunks + 1 532 code) |
 | `6r45.app` — launcher shell | `0x101FD3F7` | 32 484 | 324 | 20 | 662 (324 import thunks + 338 code) |
 | `arenafoundation.dll` | `0x101FDE4E` | 22 132 | 77 | 9 | 288 |
-| `gamecomms.dll` | `0x101F5EE2` | 31 768 | 205 | 12 | 561 |
-| `gameutils.dll` | `0x101FB6F5` | 5 104 | 44 | 4 | 118 |
-| `lightdrv.dll` | `0x101FB6FD` | 2 112 | 26 | 3 | 62 |
-| `sc_lib.dll` | `0x101FDE44` | 35 176 | 77 | 4 | 300 |
+| `gamecomms.dll` | `0x101F5EE2` | 31 768 | 205 | 12 | 562 |
+| `gameutils.dll` | `0x101FB6F5` | 5 104 | 44 | 4 | 119 |
+| `lightdrv.dll` | `0x101FB6FD` | 2 112 | 26 | 3 | 63 |
+| `sc_lib.dll` | `0x101FDE44` | 35 176 | 77 | 4 | 306 |
 | `scxmlparser.dll` | `0x101FDE45` | 1 920 | 6 | 1 | 17 |
 | `snapcomm.dll` | `0x101FDE38` | 65 340 | 82 | 4 | 427 |
-| `sustandard.dll` | `0x101FDE47` | 1 752 | 20 | 1 | 48 |
+| `sustandard.dll` | `0x101FDE47` | 1 752 | 20 | 1 | 53 |
+
+Totals: **4 627 function records decompiled**, 3.4 MB of C, 1 459 imported
+function slots resolved by name and ordinal.
 
 Totals: **~4 200 decompiled functions** (≈1 300 KB of C), 1 459 imported
 function slots resolved by name and ordinal.

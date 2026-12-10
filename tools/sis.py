@@ -312,6 +312,11 @@ def iter_sisx_fields(buf, start, end, diag=None, ctx=""):
                  % (ctx or "buffer", end - pos, pos))
 
 
+def next_sisx_field(buf, pos, end):
+    ftype, pay_off, length, nxt = read_sisx_field_header(buf, pos, end)
+    return SisxField(ftype, pos, length, pay_off), nxt
+
+
 def sisx_array(buf, pay_off, length, diag=None, ctx=""):
     """Return (element_type, [(elem_payload_off, elem_length, elem_offset)])."""
     if length < 4:
@@ -372,57 +377,59 @@ def sisx_decompress_field(buf, field, diag=None, ctx=""):
 
 def sisx_parse_info(buf, field, diag):
     info = {}
-    fields = list(iter_sisx_fields(buf, field.pay_off,
-                                   field.pay_off + field.length, diag, "Info"))
-    idx = 0
-    if idx < len(fields) and fields[idx].ftype == 9:
-        f = fields[idx]
-        info["uid"] = u32(buf, f.pay_off) if f.length >= 4 else None
-        idx += 1
-    if idx < len(fields) and fields[idx].ftype == 1:
-        f = fields[idx]
-        info["vendor"] = sisx_string(buf, f.pay_off, f.length)
-        idx += 1
+    p = field.pay_off
+    end = field.pay_off + field.length
+
+    def take():
+        nonlocal p
+        f, p = next_sisx_field(buf, p, end)
+        return f
+
+    if p + 8 <= end:
+        f = take()
+        if f.ftype == 9:
+            info["uid"] = u32(buf, f.pay_off) if f.length >= 4 else None
+    if p + 8 <= end:
+        f = take()
+        if f.ftype == 1:
+            info["vendor"] = sisx_string(buf, f.pay_off, f.length)
     for key in ("names", "vendor_names"):
-        if idx < len(fields) and fields[idx].ftype == 2:
-            f = fields[idx]
-            etype, elems = sisx_array(buf, f.pay_off, f.length, diag, "Info." + key)
-            vals = []
-            if etype == 1:
-                for (po, ln, _) in elems:
-                    vals.append(sisx_string(buf, po, ln))
-            else:
-                diag.add("Info.%s: unexpected element type %d" % (key, etype))
-            info[key] = vals
-            idx += 1
-    if idx < len(fields) and fields[idx].ftype == 4:
-        f = fields[idx]
-        if f.length >= 12:
+        if p + 8 <= end:
+            f = take()
+            if f.ftype == 2:
+                etype, elems = sisx_array(buf, f.pay_off, f.length, diag,
+                                          "Info." + key)
+                vals = []
+                if etype == 1:
+                    for (po, ln, _) in elems:
+                        vals.append(sisx_string(buf, po, ln))
+                else:
+                    diag.add("Info.%s: unexpected element type %d"
+                             % (key, etype))
+                info[key] = vals
+    if p + 8 <= end:
+        f = take()
+        if f.ftype == 4 and f.length >= 12:
             info["version"] = [u32(buf, f.pay_off),
                                u32(buf, f.pay_off + 4),
                                u32(buf, f.pay_off + 8)]
-        idx += 1
-    if idx < len(fields) and fields[idx].ftype == 8:
-        f = fields[idx]
-        dt = list(iter_sisx_fields(buf, f.pay_off, f.pay_off + f.length,
-                                   diag, "Info.date"))
-        date = None
-        time = None
-        if dt and dt[0].ftype == 6 and dt[0].length >= 6:
-            date = [u16(buf, dt[0].pay_off), u16(buf, dt[0].pay_off + 2),
-                    u16(buf, dt[0].pay_off + 4)]
-        if len(dt) > 1 and dt[1].ftype == 7 and dt[1].length >= 6:
-            time = [u16(buf, dt[1].pay_off), u16(buf, dt[1].pay_off + 2),
-                    u16(buf, dt[1].pay_off + 4)]
-        info["creation_date"] = date
-        info["creation_time"] = time
-        idx += 1
+    if p + 8 <= end:
+        f = take()
+        if f.ftype == 8:
+            dt = list(iter_sisx_fields(buf, f.pay_off, f.pay_off + f.length,
+                                       diag, "Info.date"))
+            if dt and dt[0].ftype == 6 and dt[0].length >= 6:
+                info["creation_date"] = [u16(buf, dt[0].pay_off),
+                                         u16(buf, dt[0].pay_off + 2),
+                                         u16(buf, dt[0].pay_off + 4)]
+            if len(dt) > 1 and dt[1].ftype == 7 and dt[1].length >= 6:
+                info["creation_time"] = [u16(buf, dt[1].pay_off),
+                                         u16(buf, dt[1].pay_off + 2),
+                                         u16(buf, dt[1].pay_off + 4)]
     # Two trailing raw bytes: install type / install flags.
-    consumed = fields[idx - 1].pay_off + fields[idx - 1].length if idx else field.pay_off
-    rest = field.pay_off + field.length - consumed
-    if rest >= 2:
-        info["install_type"] = u8(buf, consumed)
-        info["install_flags"] = u8(buf, consumed + 1)
+    if end - p >= 2:
+        info["install_type"] = u8(buf, p)
+        info["install_flags"] = u8(buf, p + 1)
     return info
 
 
@@ -457,45 +464,58 @@ def sisx_parse_dependency(buf, field, diag):
 
 
 def sisx_parse_file_description(buf, field, diag):
+    """SISFileDescription payload:
+
+        SISString  target            destination path (UTF-16LE)
+        SISString  mime              usually empty
+        [SISCapabilities]            only for EXE/DLL files
+        SISHash    hash              SHA-1 of the uncompressed file
+        u32        operation         EOpInstall/EOpRun/EOpText/EOpNull
+        u32        operationOptions
+        u64        compressedLength  byte length of the SISCompressed field
+        u64        uncompressedLength
+        u32        fileIndex         index into the flattened SISFileData list
+
+    The trailing block is raw, so it must not be parsed as fields.
+    """
     fd = {}
-    fields = list(iter_sisx_fields(buf, field.pay_off,
-                                   field.pay_off + field.length,
-                                   diag, "FileDescription"))
-    i = 0
+    p = field.pay_off
+    end = field.pay_off + field.length
+    fixed = end - 28
+    if fixed < p:
+        raise SisError("SISFileDescription too small (%d bytes)" % field.length)
 
-    def take_string():
-        nonlocal i
-        if i < len(fields) and fields[i].ftype == 1:
-            s = sisx_string(buf, fields[i].pay_off, fields[i].length)
-            i += 1
-            return s
-        return None
+    def take():
+        nonlocal p
+        if p >= fixed:
+            return None
+        f, p = next_sisx_field(buf, p, fixed)
+        return f
 
-    fd["target"] = take_string() or ""
-    fd["mime"] = take_string() or ""
-    if i < len(fields) and fields[i].ftype == 41:  # capabilities
-        fd["capabilities"] = bytes(buf[fields[i].pay_off:
-                                       fields[i].pay_off + fields[i].length])
-        i += 1
-    if i < len(fields) and fields[i].ftype == 25:  # SISHash
-        hf = fields[i]
-        i += 1
-        algo = None
+    f = take()
+    fd["target"] = sisx_string(buf, f.pay_off, f.length) if f and f.ftype == 1 else ""
+    f = take()
+    fd["mime"] = sisx_string(buf, f.pay_off, f.length) if f and f.ftype == 1 else ""
+    f = take()
+    if f is not None and f.ftype == 41:
+        fd["capabilities"] = bytes(buf[f.pay_off:f.pay_off + f.length])
+        f = take()
+    if f is not None and f.ftype == 25:
+        hf = f
+        # SISHash payload is: u32 hashAlgorithm, then one SISBlob field.
+        algo = u32(buf, hf.pay_off) if hf.length >= 4 else None
         blob = b""
-        hfields = list(iter_sisx_fields(buf, hf.pay_off,
-                                        hf.pay_off + hf.length, diag, "Hash"))
-        if hfields:
-            algo = u32(buf, hfields[0].pay_off)
-            if len(hfields) > 1 and hfields[1].ftype == 37:
-                blob = bytes(buf[hfields[1].pay_off:
-                                 hfields[1].pay_off + hfields[1].length])
+        if hf.length > 4:
+            bf, _ = next_sisx_field(buf, hf.pay_off + 4,
+                                    hf.pay_off + hf.length)
+            if bf.ftype == 37:
+                blob = bytes(buf[bf.pay_off:bf.pay_off + bf.length])
+            else:
+                diag.add("SISHash: expected SISBlob, saw type %d" % bf.ftype)
         fd["hash_algorithm"] = algo
         fd["hash_hex"] = blob.hex()
-    # Remaining fixed fields (read defensively by offset, not by field index).
-    p = field.pay_off + field.length
-    fixed = field.pay_off + field.length - 28
-    if fixed < field.pay_off:
-        raise SisError("SISFileDescription too small")
+    elif f is not None:
+        diag.add("FileDescription: expected SISHash, saw type %d" % f.ftype)
     fd["operation"] = u32(buf, fixed)
     fd["operation_options"] = u32(buf, fixed + 4)
     fd["compressed_length"] = u64(buf, fixed + 8)
@@ -893,8 +913,8 @@ def parse_legacy_pkg_line(data, off, nlang, diag):
         line["file_option"] = u32(data, off + 8)
         line["source"] = utf16(data, u32(data, off + 0x10),
                               u32(data, off + 0x0C)) if u32(data, off + 0x0C) else ""
-        line["target"] = utf16(data, u32(data, off + 0x1C),
-                              u32(data, off + 0x18)) if u32(data, off + 0x18) else ""
+        line["target"] = utf16(data, u32(data, off + 0x18),
+                              u32(data, off + 0x14)) if u32(data, off + 0x14) else ""
         base = off + 0x1C
         if line_type == 0:
             line["variants"] = [{
@@ -1223,7 +1243,9 @@ def parse_legacy(data, outdir, diag, verbose=False):
     manifest["files"] = files
     manifest["summary"] = {
         "package_lines": len(lines),
+        "package_lines_parsed": len(lines),
         "files_with_payloads": sum(1 for f in files if f["extracted"]),
+        "extracted": sum(1 for f in files if f["extracted"]),
         "skipped": sum(1 for f in files if not f["extracted"]),
         "extracted_bytes": total,
         "sizes_ok": all(f.get("size_ok", True) for f in files),
